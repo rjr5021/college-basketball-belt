@@ -1527,28 +1527,11 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 378135,2026-11-27,22:30,2027,regular,,final,Omaha,Jacksonville State,221,128,78,69,1,Summit,CUSA,,,Resorts World Event Center,Las Vegas,NV,Resorts World Classic
 378735,2026-11-27,23:15,2027,regular,,final,Gonzaga,Creighton,102,61,89,97,1,Pac-12,Big East,,,T-Mobile Arena,Las Vegas,NV,Players Era 16 - Bracket Final
 378736,2026-11-27,23:30,2027,regular,,final,San Diego State,Texas Tech,257,298,75,78,1,Pac-12,Big 12,,,Michelob ULTRA Arena,Las Vegas,NV,Players Era 16 - Fifth Place Game
-372961,2026-11-28,,2027,regular,,scheduled,Nevada,Humboldt State,189,1234,0,0,,Mountain West,,,,Lawlor Events Center,Reno,NV,
-372963,2026-11-28,,2027,regular,,scheduled,Charleston Southern,Morehead State,47,181,0,0,1,Big South,OVC,,,Freedom Hall (TN),Johnson City,TN,ETSU MTE
-372964,2026-11-28,,2027,regular,,scheduled,Richmond,VMI,242,334,0,0,,A-10,SoCon,,,Robins Center,Richmond,VA,
-372966,2026-11-28,,2027,regular,,scheduled,Towson,Buffalo,301,33,0,0,,CAA,MAC,,,TU Arena,Towson,MD,
 375384,2026-11-28,,2027,regular,,scheduled,Tulsa,Bowling Green,304,28,0,0,1,American,MAC,,,Reynolds Center,Tulsa,OK,
-375386,2026-11-28,,2027,regular,,scheduled,Duquesne,South Carolina State,73,267,0,0,,A-10,MEAC,,,UPMC Cooper Fieldhouse,Pittsburgh,PA,
-375392,2026-11-28,,2027,regular,,scheduled,San Francisco,Bethune-Cookman,259,23,0,0,,WCC,SWAC,,,The Sobrato Center,San Francisco,CA,
-375394,2026-11-28,,2027,regular,,scheduled,Southern Illinois,Portland State,273,231,0,0,,MVC,Big Sky,,,Banterra Center,Carbondale,IL,
-375396,2026-11-28,,2027,regular,,scheduled,Stony Brook,Delaware,285,66,0,0,,CAA,CUSA,,,Stony Brook Arena,Stony Brook,NY,
-375398,2026-11-28,,2027,regular,,scheduled,Jacksonville,Trinity Baptist,127,521,0,0,,ASUN,,,,Swisher Gymnasium,Jacksonville,FL,
-375403,2026-11-28,,2027,regular,,scheduled,Monmouth,Saint Joseph's,178,251,0,0,,CAA,A-10,,,OceanFirst Bank Center,West Long Branch,NJ,
-375405,2026-11-28,,2027,regular,,scheduled,Notre Dame,Stonehill,213,284,0,0,,ACC,NEC,,,Purcell Pavilion,South Bend,IN,
-375409,2026-11-28,,2027,regular,,scheduled,Abilene Christian,Dallas,1,554,0,0,,UAC,,,,Moody Coliseum (Abilene),Abilene,TX,
-375410,2026-11-28,,2027,regular,,scheduled,Furman,Austin Peay,93,17,0,0,,SoCon,UAC,,,Timmons Arena,Greenville,SC,
-375411,2026-11-28,,2027,regular,,scheduled,Santa Clara,Utah Tech,261,330,0,0,,WCC,Big Sky,,,Leavey Center,Santa Clara,CA,
-375412,2026-11-28,,2027,regular,,scheduled,San Diego,Northern Colorado,258,207,0,0,,WCC,Big Sky,,,Jenny Craig Pavilion,San Diego,CA,
-378137,2026-11-28,,2027,regular,,scheduled,Middle Tennessee,Toccoa Falls,171,577,0,0,,CUSA,,,,Murphy Center,Murfreesboro,TN,
-375397,2026-11-28,12:00,2027,regular,,scheduled,Seton Hall,Siena,263,264,0,0,,Big East,Metro,,,Prudential Center,Newark,NJ,
-375400,2026-11-28,12:00,2027,regular,,scheduled,St. Thomas-Minnesota,Princeton,280,234,0,0,1,Summit,Ivy,,,Trask Coliseum,Wilmington,NC,Seahawk Classic
-375408,2026-11-28,12:00,2027,regular,,scheduled,NC State,Elon,185,81,0,0,,ACC,CAA,,,Lenovo Center,Raleigh,NC,
+375397,2026-11-28,12:00,2027,regular,,in_progress,Seton Hall,Siena,263,264,0,0,,Big East,Metro,,,Prudential Center,Newark,NJ,
+375400,2026-11-28,12:00,2027,regular,,in_progress,St. Thomas-Minnesota,Princeton,280,234,0,0,1,Summit,Ivy,,,Trask Coliseum,Wilmington,NC,Seahawk Classic
+375408,2026-11-28,12:00,2027,regular,,in_progress,NC State,Elon,185,81,0,0,,ACC,CAA,,,Lenovo Center,Raleigh,NC,
 372962,2026-11-28,13:00,2027,regular,,scheduled,Gardner-Webb,North Carolina Central,94,199,0,0,,Big South,MEAC,,,Paul Porter Arena,Boiling Springs,NC,
-372968,2026-11-28,13:00,2027,regular,,scheduled,Army,Rider,15,243,0,0,,Patriot,Metro,,,Christl Arena,West Point,NY,
 375391,2026-11-28,13:00,2027,regular,,scheduled,Radford,Hampton,239,106,0,0,1,Big South,CAA,,,Bender Arena,Washington,DC,Capital Thanksgiving Classic
 375402,2026-11-28,13:00,2027,regular,,scheduled,Georgia Tech,Alcorn State,101,7,0,0,,ACC,SWAC,,,McCamish Pavilion,Atlanta,GA,
 375414,2026-11-28,13:00,2027,regular,,scheduled,Purdue Fort Wayne,Wofford,237,356,0,0,,Horizon,SoCon,,,Memorial Coliseum (IN),Fort Wayne,IN,
@@ -1584,25 +1567,42 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 378143,2026-11-28,15:00,2027,regular,,scheduled,Valparaiso,Toledo,335,300,0,0,,MVC,MAC,,,Athletics-Recreation Center,Valparaiso,IN,
 378144,2026-11-28,15:00,2027,regular,,scheduled,UNC Wilmington,Liberty,321,142,0,0,,CAA,CUSA,,,Trask Coliseum,Wilmington,NC,Live Oak Bank Holiday Classic
 378145,2026-11-28,15:00,2027,regular,,scheduled,UT Martin,Kentucky Christian,325,590,0,0,,OVC,,,,Kathleen and Tom Elam Center,Martin,TN,
+372966,2026-11-28,15:30,2027,regular,,scheduled,Towson,Buffalo,301,33,0,0,,CAA,MAC,,,TU Arena,Towson,MD,
 375389,2026-11-28,15:30,2027,regular,,scheduled,Hofstra,Merrimack,110,166,0,0,,CAA,Metro,,,David S. Mack Sports and Exhibition Complex,Hempstead,NY,The Island Invitational
 378136,2026-11-28,15:30,2027,regular,,scheduled,Boise State,North Texas,25,204,0,0,1,Pac-12,American,,,Mountain America Center,Idaho Falls,ID,Snake River Invitational
 378146,2026-11-28,15:30,2027,regular,,scheduled,Sam Houston,Paul Quinn,255,550,0,0,,CUSA,,,,Bernard G. Johnson Coliseum,Huntsville,TX,
 372970,2026-11-28,16:00,2027,regular,,scheduled,American University,UMass Lowell,8,318,0,0,,Patriot,Am. East,,,Bender Arena,Washington,DC,Capital Thanksgiving Classic
 375383,2026-11-28,16:00,2027,regular,,scheduled,Eastern Kentucky,Tennessee Tech,78,291,0,0,,UAC,SoCon,,,Baptist Health Arena,Richmond,KY,
+375396,2026-11-28,16:00,2027,regular,,scheduled,Stony Brook,Delaware,285,66,0,0,,CAA,CUSA,,,Stony Brook Arena,Stony Brook,NY,
+375410,2026-11-28,16:00,2027,regular,,scheduled,Furman,Austin Peay,93,17,0,0,,SoCon,UAC,,,Timmons Arena,Greenville,SC,
+375412,2026-11-28,16:00,2027,regular,,scheduled,San Diego,Northern Colorado,258,207,0,0,,WCC,Big Sky,,,Jenny Craig Pavilion,San Diego,CA,
 375427,2026-11-28,16:00,2027,regular,,scheduled,Louisiana,McNeese,148,162,0,0,,Sun Belt,Southland,,,Cajundome,Lafayette,LA,
 375428,2026-11-28,16:00,2027,regular,,scheduled,Idaho State,Azusa Pacific,116,1563,0,0,,Big Sky,,,,Reed Gym,Pocatello,ID,
 375429,2026-11-28,16:00,2027,regular,,scheduled,Mount St. Mary's,Drexel,183,71,0,0,,Metro,CAA,,,Knott Arena,Emmitsburg,MD,
 375430,2026-11-28,16:00,2027,regular,,scheduled,Utah Valley,San José State,332,260,0,0,,Big West,Mountain West,,,UCCU Center,Orem,UT,
 375431,2026-11-28,16:30,2027,regular,,scheduled,Lafayette,Maine,138,154,0,0,,Patriot,Am. East,,,Kirby Sports Center,Easton,PA,Lafayette Classic
+372961,2026-11-28,17:00,2027,regular,,scheduled,Nevada,Humboldt State,189,1234,0,0,,Mountain West,,,,Lawlor Events Center,Reno,NV,
 375413,2026-11-28,17:00,2027,regular,,scheduled,Seattle U,UC Irvine,262,308,0,0,,WCC,Big West,,,Redhawk Center,Seattle,WA,
 375432,2026-11-28,17:00,2027,regular,,scheduled,Cal State Fullerton,Weber State,37,345,0,0,,Big West,Big Sky,,,Titan Gym,Fullerton,CA,
 375433,2026-11-28,17:00,2027,regular,,scheduled,Cal State Bakersfield,Northern Arizona,36,206,0,0,,Big West,Big Sky,,,Icardo Center,Bakersfield,CA,
-378147,2026-11-28,17:00,2027,regular,,scheduled,North Dakota State,Drake,202,70,0,0,1,Summit,MVC,,,Mountain America Center,Idaho Falls,ID,Snake River Invitational
 378148,2026-11-28,17:00,2027,regular,,scheduled,UC Riverside,Lincoln University (CA),309,754,0,0,,Big West,,,,SRC Arena,Riverside,CA,
+372964,2026-11-28,18:00,2027,regular,,scheduled,Richmond,VMI,242,334,0,0,,A-10,SoCon,,,Robins Center,Richmond,VA,
+375398,2026-11-28,18:00,2027,regular,,scheduled,Jacksonville,Trinity Baptist,127,521,0,0,,ASUN,,,,Swisher Gymnasium,Jacksonville,FL,
 375434,2026-11-28,18:00,2027,regular,,scheduled,Pennsylvania,Bucknell,227,32,0,0,,Ivy,Patriot,,,The Palestra,Philadelphia,PA,Cathedral Classic
+378147,2026-11-28,18:00,2027,regular,,scheduled,North Dakota State,Drake,202,70,0,0,1,Summit,MVC,,,Mountain America Center,Idaho Falls,ID,Snake River Invitational
 378149,2026-11-28,18:00,2027,regular,,scheduled,South Dakota State,South Alabama,270,265,0,0,1,Summit,Sun Belt,,,Convocation Center (LA),New Orleans,LA,Second Line Showcase
+378137,2026-11-28,18:30,2027,regular,,scheduled,Middle Tennessee,Toccoa Falls,171,577,0,0,,CUSA,,,,Murphy Center,Murfreesboro,TN,
+372963,2026-11-28,19:00,2027,regular,,scheduled,Charleston Southern,Morehead State,47,181,0,0,1,Big South,OVC,,,Freedom Hall (TN),Johnson City,TN,ETSU MTE
+372968,2026-11-28,19:00,2027,regular,,scheduled,Army,Rider,15,243,0,0,,Patriot,Metro,,,Christl Arena,West Point,NY,
+375392,2026-11-28,19:00,2027,regular,,scheduled,San Francisco,Bethune-Cookman,259,23,0,0,,WCC,SWAC,,,The Sobrato Center,San Francisco,CA,
+375394,2026-11-28,19:00,2027,regular,,scheduled,Southern Illinois,Portland State,273,231,0,0,,MVC,Big Sky,,,Banterra Center,Carbondale,IL,
+375403,2026-11-28,19:00,2027,regular,,scheduled,Monmouth,Saint Joseph's,178,251,0,0,,CAA,A-10,,,OceanFirst Bank Center,West Long Branch,NJ,
+375411,2026-11-28,19:00,2027,regular,,scheduled,Santa Clara,Utah Tech,261,330,0,0,,WCC,Big Sky,,,Leavey Center,Santa Clara,CA,
 375435,2026-11-28,19:00,2027,regular,,scheduled,Cornell,St. Lawrence,60,1564,0,0,,Ivy,,,,Newman Arena,Ithaca,NY,
+375386,2026-11-28,19:30,2027,regular,,scheduled,Duquesne,South Carolina State,73,267,0,0,,A-10,MEAC,,,UPMC Cooper Fieldhouse,Pittsburgh,PA,
 372960,2026-11-28,20:00,2027,regular,,scheduled,Minnesota,California,173,40,0,0,1,Big Ten,ACC,,,Sanford Pentagon,Sioux Falls,SD,
+375405,2026-11-28,20:00,2027,regular,,scheduled,Notre Dame,Stonehill,213,284,0,0,,ACC,NEC,,,Purcell Pavilion,South Bend,IN,
+375409,2026-11-28,20:00,2027,regular,,scheduled,Abilene Christian,Dallas,1,554,0,0,,UAC,,,,Moody Coliseum (Abilene),Abilene,TX,
 375436,2026-11-28,22:00,2027,regular,,scheduled,UC San Diego,Loyola Marymount,310,153,0,0,,Big West,WCC,,,LionTree Arena,San Diego,CA,
 378737,2026-11-28,22:30,2027,regular,,scheduled,Louisville,Creighton,150,61,0,0,1,ACC,Big East,,,Michelob ULTRA Arena,Las Vegas,NV,Players Era 16 - Championship
 375385,2026-11-29,,2027,regular,,scheduled,North Texas,Drake,204,70,0,0,1,American,MVC,,,Mountain America Center,Idaho Falls,ID,Snake River Invitational

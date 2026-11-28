@@ -1451,11 +1451,11 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401903575,2026-11-27,21:20,2027,regular,,final,Minnesota,Cincinnati,135,2132,69,50,1,Big Ten,Big 12,,,Hard Rock Hotel Riviera Maya,Cancun,Mexico,Cancun Challenge - Riviera Division
 401931130,2026-11-28,,2027,regular,,scheduled,California,East Carolina,25,151,,,,ACC,American,,,Haas Pavilion,Berkeley,CA,Raising the B.A.R. Invitational
 401903576,2026-11-28,11:00,2027,regular,,scheduled,Maryland Eastern Shore,Colorado,2379,38,,,1,MEAC,Big 12,,,Hard Rock Hotel Riviera Maya,Cancun,Mexico,Cancun Challenge - Mayan Division
-401915879,2026-11-28,11:00,2027,regular,,scheduled,Maine,Tulane,311,2655,,,1,Am. East,American,,,Ocean Center,Daytona Beach,FL,Daytona Beach Classic
+401915879,2026-11-28,11:00,2027,regular,,final,Tulane,Maine,2655,311,70,62,1,American,Am. East,,,Ocean Center,Daytona Beach,FL,Daytona Beach Classic
 401918005,2026-11-28,11:00,2027,regular,,scheduled,Mississippi State,TCU,344,2628,,,1,SEC,Big 12,,,Suncoast Credit Union Arena,Fort Myers,FL,Fort Myers Tip-Off - Shell Division
 401918545,2026-11-28,11:00,2027,regular,,scheduled,Abilene Christian,South Dakota,2000,233,,,1,UAC,Summit,,,UNF Arena,Jacksonville,FL,North Florida Invitational
 401926030,2026-11-28,11:00,2027,regular,,scheduled,Tulsa,Bowling Green,202,189,,,1,American,MAC,,,Community School of Naples,Naples,FL,Florida Gulf Classic
-401930115,2026-11-28,11:00,2027,regular,,scheduled,Iona,Drexel,314,2182,,,,Metro,CAA,,,Hynes Athletics Center,New Rochelle,NY,Iona Turkey Tip-Off - Consolation
+401930115,2026-11-28,11:00,2027,regular,,final,Iona,Drexel,314,2182,39,58,,Metro,CAA,,,Hynes Athletics Center,New Rochelle,NY,Iona Turkey Tip-Off - Consolation
 401913041,2026-11-28,12:00,2027,regular,,scheduled,Providence,George Mason,2507,2244,,,1,Big East,A10,,,Ruben Rodriguez Coliseum,Bayamon,Puerto Rico,Puerto Rico Clasico
 401915787,2026-11-28,12:00,2027,regular,,scheduled,Ohio State,VCU,194,2670,,,1,Big Ten,A10,,,Henrico Sports & Events Center,Glen Allen,VA,4 Tha Culture Holiday Classic
 401918532,2026-11-28,12:00,2027,regular,,scheduled,Austin Peay,Evansville,2046,339,,,,UAC,MVC,,,F&M Bank Arena,Clarksville,TN,
@@ -1512,7 +1512,7 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401919426,2026-11-28,17:00,2027,regular,,scheduled,Coppin State,Richmond,2154,257,,,1,MEAC,A10,,,Henrico Sports & Events Center,Glen Allen,VA,4 Tha Culture Holiday Classic
 401920501,2026-11-28,17:00,2027,regular,,scheduled,Wyoming,Jacksonville State,2751,55,,,1,Mountain West,CUSA,,,Bren Events Center,Irvine,CA,UC Irvine Thanksgiving Classic
 401928089,2026-11-28,17:00,2027,regular,,scheduled,Texas State,UTEP,326,2638,,,,Pac-12,Mountain West,,,Strahan Arena at the University Events Center,San Marcos,TX,Texas State Tournament
-401921213,2026-11-28,17:30,2027,regular,,scheduled,Penn State,South Florida,213,58,,,1,Big Ten,American,,,Elridge Blake Sports and Fitness Center,Charlotte Amalie,Virgin Islands,Paradise Jam - Reef Division - Consolation
+401921213,2026-11-28,17:30,2027,regular,,scheduled,South Florida,Penn State,58,213,,,1,American,Big Ten,,,Elridge Blake Sports and Fitness Center,Charlotte Amalie,Virgin Islands,Paradise Jam - Reef Division - Consolation
 401921549,2026-11-28,17:30,2027,regular,,scheduled,Idaho,Cal State Northridge,70,2463,,,1,Big Sky,Big West,,,Dale E. and Sarah Ann Fowler Events Center,Riverside,CA,CBU Classic
 401930136,2026-11-28,17:30,2027,regular,,scheduled,Delaware,Gardner-Webb,48,2241,,,1,CUSA,Big South,,,Haas Pavilion,Berkeley,CA,Raising the B.A.R. Invitational - Consolation
 401915882,2026-11-28,17:45,2027,regular,,scheduled,Georgetown,Rutgers,46,164,,,1,Big East,Big Ten,,,Ocean Center,Daytona Beach,FL,Daytona Beach Classic
@@ -1527,7 +1527,7 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401923133,2026-11-28,19:00,2027,regular,,scheduled,Idaho State,Utah Valley,304,3084,,,,Big Sky,Big West,,,Reed Gym,Pocatello,ID,
 401915985,2026-11-28,19:30,2027,regular,,scheduled,Stanford,San Diego State,24,21,,,1,ACC,Pac-12,,,Stan Sheriff Center,Honolulu,HI,Rainbow Wahine Showdown
 401921618,2026-11-28,19:30,2027,regular,,scheduled,UC Irvine,Utah State,300,328,,,,Big West,Pac-12,,,Bren Events Center,Irvine,CA,UC Irvine Thanksgiving Classic
-401921214,2026-11-28,20:00,2027,regular,,scheduled,Baylor,Seton Hall,239,2550,,,1,Big 12,Big East,,,Elridge Blake Sports and Fitness Center,Charlotte Amalie,Virgin Islands,Paradise Jam - Reef Division - Championship
+401921214,2026-11-28,20:00,2027,regular,,scheduled,Seton Hall,Baylor,2550,239,,,1,Big East,Big 12,,,Elridge Blake Sports and Fitness Center,Charlotte Amalie,Virgin Islands,Paradise Jam - Reef Division - Championship
 401913923,2026-11-29,,2027,regular,,scheduled,Harvard,TBD,108,-2,,,1,Ivy,,,,Lavietes Pavilion,Cambridge,MA,Christmas City Classic
 401915695,2026-11-29,,2027,regular,,scheduled,TBD,Manhattan,-1,2363,,,,,Metro,,,,,,FIU Tournament
 401925789,2026-11-29,,2027,regular,,scheduled,Lehigh,Harvard,2329,108,,,,Patriot,Ivy,,,Stabler Arena,Bethlehem,PA,Christmas City Classic
@@ -1539,6 +1539,7 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401916216,2026-11-29,12:00,2027,regular,,scheduled,Quinnipiac,Cal State Bakersfield,2514,2934,,,1,Metro,Big West,,,Desert Financial Arena,Tempe,AZ,ASU Classic
 401921455,2026-11-29,12:00,2027,regular,,scheduled,Purdue,UT Martin,2509,2630,,,,Big Ten,OVC,,,Mackey Arena,West Lafayette,IN,
 401929637,2026-11-29,12:00,2027,regular,,scheduled,TBD,TBD,-1,-2,,,1,,,,,Stabler Arena,Bethlehem,PA,Christmas City Classic
+401930979,2026-11-29,12:00,2027,regular,,scheduled,TBD,TBD,-1,-2,,,1,,,,,Colonial Life Arena,Columbia,SC,PowHER Player Classic - Consolation
 401911770,2026-11-29,13:00,2027,regular,,scheduled,Canisius,St. Bonaventure,2099,179,,,,Metro,A10,,,Koessler Athletic Center,Buffalo,NY,
 401913760,2026-11-29,13:00,2027,regular,,scheduled,Bryant,Boston University,2803,104,,,,Am. East,Patriot,,,Chace Athletic Center,Smithfield,RI,
 401913779,2026-11-29,13:00,2027,regular,,scheduled,Central Connecticut,New Hampshire,2115,160,,,,NEC,Am. East,,,Detrick Gymnasium,New Britain,CT,
@@ -1552,7 +1553,6 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401927978,2026-11-29,13:00,2027,regular,,scheduled,UNC Wilmington,Mount Olive,350,2418,,,,CAA,,,,Trask Coliseum,Wilmington,NC,
 401929111,2026-11-29,13:00,2027,regular,,scheduled,Ball State,Robert Morris,2050,2523,,,,MAC,Horizon,,,Worthen Arena,Muncie,IN,
 401929140,2026-11-29,13:00,2027,regular,,scheduled,Kent State,Youngstown State,2309,2754,,,,MAC,Horizon,,,M.A.C. Center,Kent,OH,
-401930979,2026-11-29,13:00,2027,regular,,scheduled,TBD,TBD,-1,-2,,,1,,,,,Colonial Life Arena,Columbia,SC,PowHER Player Classic - Consolation
 401917934,2026-11-29,13:30,2027,regular,,scheduled,USC,Iowa State,30,66,,,1,Big Ten,Big 12,,,Baha Mar Convention Center,Nassau,Bahamas,Baha Mar Nassau Championship
 401920469,2026-11-29,13:30,2027,regular,,scheduled,UC Davis,New Mexico State,302,166,,,1,Mountain West,CUSA,,,Lawlor Events Center,Reno,NV,Nugget Classic
 401930120,2026-11-29,13:30,2027,regular,,scheduled,Florida International,Manhattan,2229,2363,,,,CUSA,Metro,,,Ocean Bank Convocation Center,Miami,FL,FIU Thanksgiving Tournament
@@ -1576,6 +1576,7 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401927077,2026-11-29,14:00,2027,regular,,scheduled,Michigan State,Eastern Michigan,127,2199,,,,Big Ten,MAC,,,Breslin Center,East Lansing,MI,
 401906110,2026-11-29,14:30,2027,regular,,scheduled,Arizona State,Wake Forest,9,154,,,,Big 12,ACC,,,Desert Financial Arena,Tempe,AZ,ASU Classic
 401929638,2026-11-29,14:30,2027,regular,,scheduled,TBD,TBD,-1,-2,,,1,,,,,Stabler Arena,Bethlehem,PA,Christmas City Classic
+401930980,2026-11-29,14:30,2027,regular,,scheduled,TBD,TBD,-1,-2,,,1,,,,,Colonial Life Arena,Columbia,SC,PowHER Player Classic - Championship
 401913051,2026-11-29,15:00,2027,regular,,scheduled,DePaul,Bucknell,305,2083,,,,Big East,Patriot,,,Wintrust Arena,Chicago,IL,
 401918822,2026-11-29,15:00,2027,regular,,scheduled,Kansas City,Park (MO),140,131726,,,,Summit,,,,Swinney Center,Kansas City,MO,
 401918846,2026-11-29,15:00,2027,regular,,scheduled,Southeast Missouri State,Texas,2546,251,,,,OVC,SEC,,,Show Me Center,Cape Girardeau,MO,
@@ -1583,7 +1584,6 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401924635,2026-11-29,15:00,2027,regular,,scheduled,Ole Miss,Memphis,145,235,,,,SEC,American,,,The Sandy and John Black Pavilion at Ole Miss,Oxford,MS,
 401928005,2026-11-29,15:00,2027,regular,,scheduled,Arkansas,Louisiana Tech,8,2348,,,,SEC,Sun Belt,,,Bud Walton Arena,Fayetteville,AR,
 401929028,2026-11-29,15:00,2027,regular,,scheduled,Milwaukee,Toledo,270,2649,,,,Horizon,MAC,,,Klotsche Center,Milwaukee,WI,
-401930980,2026-11-29,15:30,2027,regular,,scheduled,TBD,TBD,-1,-2,,,1,,,,,Colonial Life Arena,Columbia,SC,PowHER Player Classic - Championship
 401906096,2026-11-29,16:00,2027,regular,,scheduled,North Carolina,Brown,153,225,,,,ACC,Ivy,,,Carmichael Arena,Chapel Hill,NC,
 401911748,2026-11-29,16:00,2027,regular,,scheduled,Fordham,Hofstra,2230,2275,,,,A10,CAA,,,Rose Hill Gym,Bronx,NY,
 401913061,2026-11-29,16:00,2027,regular,,scheduled,Arizona,Sacramento State,12,16,,,,Big 12,Big West,,,McKale Center at ALKEME Arena,Tucson,AZ,
