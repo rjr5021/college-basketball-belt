@@ -1529,8 +1529,8 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401913923,2026-11-29,,2027,regular,,scheduled,Harvard,TBD,108,-2,,,1,Ivy,,,,Lavietes Pavilion,Cambridge,MA,Christmas City Classic
 401915695,2026-11-29,,2027,regular,,scheduled,TBD,Manhattan,-1,2363,,,,,Metro,,,,,,FIU Tournament
 401925789,2026-11-29,,2027,regular,,scheduled,Lehigh,Harvard,2329,108,,,,Patriot,Ivy,,,Stabler Arena,Bethlehem,PA,Christmas City Classic
-401921244,2026-11-29,11:00,2027,regular,,scheduled,Saint Joseph's,Illinois,2603,356,,,1,A10,Big Ten,,,Baha Mar Convention Center,Nassau,Bahamas,Baha Mar Nassau Championship
-401930119,2026-11-29,11:00,2027,regular,,scheduled,North Dakota,Northern Illinois,155,2459,,,1,Summit,Horizon,,,Ocean Bank Convocation Center,Miami,FL,FIU Thanksgiving Tournament
+401921244,2026-11-29,11:00,2027,regular,,final,Saint Joseph's,Illinois,2603,356,59,73,1,A10,Big Ten,,,Baha Mar Convention Center,Nassau,Bahamas,Baha Mar Nassau Championship
+401930119,2026-11-29,11:00,2027,regular,,final,North Dakota,Northern Illinois,155,2459,78,71,1,Summit,Horizon,,,Ocean Bank Convocation Center,Miami,FL,FIU Thanksgiving Tournament
 401906083,2026-11-29,12:00,2027,regular,,scheduled,Louisville,East Tennessee State,97,2193,,,,ACC,SoCon,,,KFC Yum! Center,Louisville,KY,
 401913878,2026-11-29,12:00,2027,regular,,scheduled,Wichita State,Charleston Southern,2724,2127,,,1,American,Big South,,,Mitchell Center,Mobile,AL,Jaguar Classic
 401915788,2026-11-29,12:00,2027,regular,,scheduled,VCU,Florida State,2670,52,,,1,A10,ACC,,,Henrico Sports & Events Center,Glen Allen,VA,4 Tha Culture Holiday Classic
@@ -1624,8 +1624,8 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401927015,2026-11-30,21:00,2027,regular,,scheduled,Utah Tech,Park University Gilbert,3101,116420,,,,Big Sky,,,,Burns Arena,St. George,UT,
 401927841,2026-11-30,21:00,2027,regular,,scheduled,Long Beach State,Hope International,299,3091,,,,Big West,,,,LBS Financial Credit Union Pyramid,Long Beach,CA,
 401928313,2026-11-30,21:00,2027,regular,,scheduled,Oregon State,Southern,204,2582,,,,Pac-12,SWAC,,,Gill Coliseum,Corvallis,OR,
-401930571,2026-12-01,,2027,regular,,scheduled,Delaware State,Washington Adventist,2169,408,,,,MEAC,,,,Memorial Hall (DE),Dover,DE,
 401923472,2026-12-01,11:00,2027,regular,,scheduled,Temple,Villanova,218,222,,,,American,Big East,,,Liacouras Center,Philadelphia,PA,Big 5 Classic - Campus Game
+401930571,2026-12-01,11:00,2027,regular,,scheduled,Delaware State,Washington Adventist,2169,408,,,,MEAC,,,,Memorial Hall (DE),Dover,DE,
 401917935,2026-12-01,12:00,2027,regular,,scheduled,Iowa State,Norfolk State,66,2450,,,,Big 12,MEAC,,,Hilton Coliseum,Ames,IA,
 401918546,2026-12-01,12:00,2027,regular,,scheduled,Abilene Christian,McMurry,2000,241,,,,UAC,,,,Moody Coliseum (Abilene),Abilene,TX,
 401919713,2026-12-01,12:00,2027,regular,,scheduled,UAB,Murray State,5,93,,,,American,MVC,,,Bartow Arena,Birmingham,AL,
@@ -2086,7 +2086,6 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401918853,2026-12-12,12:00,2027,regular,,scheduled,South Carolina,Wofford,2579,2747,,,,SEC,SoCon,,,Colonial Life Arena,Columbia,SC,
 401921438,2026-12-12,12:00,2027,regular,,scheduled,Nebraska,Texas A&M,158,245,,,,Big Ten,SEC,,,Pinnacle Bank Arena,Lincoln,NE,
 401913043,2026-12-12,13:00,2027,regular,,scheduled,Providence,UMass Lowell,2507,2349,,,,Big East,Am. East,,,Alumni Hall (RI),Providence,RI,
-401915673,2026-12-12,13:00,2027,regular,,scheduled,Iona,La Salle,314,2325,,,,Metro,A10,,,Hynes Athletics Center,New Rochelle,NY,
 401917192,2026-12-12,13:00,2027,regular,,scheduled,Northeastern,Yale,111,43,,,,CAA,Ivy,,,Cabot Center,Boston,MA,
 401918692,2026-12-12,13:00,2027,regular,,scheduled,Georgia Southern,Florida International,290,2229,,,,Sun Belt,CUSA,,,Jack and Ruth Ann Hill Convocation Center,Statesboro,GA,
 401919629,2026-12-12,13:00,2027,regular,,scheduled,Maryland Eastern Shore,Virginia Lynchburg,2379,3229,,,,MEAC,,,,Hytche Center,Princess Anne,MD,
@@ -2095,6 +2094,7 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401913672,2026-12-12,14:00,2027,regular,,scheduled,George Washington,Rider,45,2520,,,,A10,Metro,,,Charles E. Smith Center,Washington,DC,
 401913807,2026-12-12,14:00,2027,regular,,scheduled,Hofstra,UAlbany,2275,399,,,,CAA,Am. East,,,David S. Mack Sports and Exhibition Complex,Hempstead,NY,
 401913828,2026-12-12,14:00,2027,regular,,scheduled,East Carolina,UNC Asheville,151,2427,,,,American,Big South,,,Williams Arena at Minges Coliseum,Greenville,NC,
+401915673,2026-12-12,14:00,2027,regular,,scheduled,Iona,La Salle,314,2325,,,,Metro,A10,,,Hynes Athletics Center,New Rochelle,NY,
 401916041,2026-12-12,14:00,2027,regular,,scheduled,UMBC,Notre Dame (MD),2378,109716,,,,Am. East,,,,Chesapeake Employers Insurance Arena,Baltimore,MD,
 401916193,2026-12-12,14:00,2027,regular,,scheduled,Cincinnati,IU Indianapolis,2132,85,,,,Big 12,Horizon,,,Fifth Third Arena (OH),Cincinnati,OH,
 401917752,2026-12-12,14:00,2027,regular,,scheduled,San Diego,Oral Roberts,301,198,,,,WCC,Summit,,,Jenny Craig Pavilion,San Diego,CA,
