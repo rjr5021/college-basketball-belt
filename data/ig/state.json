@@ -28,7 +28,23 @@
   "2026-11-25 00:08 result wcbb|UCLA|St. John's|2026-11-24 https://www.instagram.com/p/DgJvsCUgEh2/",
   "2026-11-25 17:03 result cbb|Arizona|Ole Miss|2026-11-25 https://www.instagram.com/p/DgLjyTjn3r4/"
  ],
- "pending": {},
+ "pending": {
+  "wcbb|UCLA|Pennsylvania|2026-11-29": {
+   "belt_name": "The Women's College Basketball Belt",
+   "date": "2026-11-29",
+   "defenses": 7,
+   "espn_id": "401918899",
+   "espn_path": "basketball/womens-college-basketball",
+   "game_no": 1427,
+   "holder": "UCLA",
+   "holder_short": "UCLA",
+   "lg": "wcbb",
+   "opponent": "Pennsylvania",
+   "opponent_short": "Pennsylvania",
+   "reign_no": 4,
+   "since": "2026-04-05"
+  }
+ },
  "previews": [
   "wcbb|UCLA|UC Irvine|2026-11-05",
   "cbb|Michigan|UConn|2026-11-06",
