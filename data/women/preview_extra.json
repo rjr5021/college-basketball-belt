@@ -1,51 +1,50 @@
 {
- "key": "26|219|2026-11-29",
- "updated": "2026-11-25T00:06Z",
- "start_utc": "2026-11-29T22:00Z",
+ "key": "26|2483|2026-12-06",
+ "updated": "2026-11-30T00:44Z",
+ "start_utc": "2026-12-06T23:00Z",
  "espn": {
-  "event_id": "401918899",
-  "start_utc": "2026-11-29T22:00Z",
+  "event_id": "401921854",
+  "start_utc": "2026-12-06T23:00Z",
   "state": "pre",
   "tv": [
-   "B1G+"
+   "BTN"
   ],
   "odds": null,
   "teams": {
+   "2483": {
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
+    "abbr": "ORE",
+    "record": "8-2",
+    "rank": null,
+    "home_away": "home"
+   },
    "26": {
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
     "abbr": "UCLA",
-    "record": "7-0",
+    "record": "8-0",
     "rank": 10,
-    "home_away": "home"
-   },
-   "219": {
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/219.png",
-    "abbr": "PENN",
-    "record": "7-1",
-    "rank": null,
     "home_away": "away"
    }
   },
   "venue": {
-   "name": "Pauley Pavilion",
-   "city": "Los Angeles",
-   "state": "CA",
+   "name": "Matthew Knight Arena",
+   "city": "Eugene",
+   "state": "OR",
    "indoor": true
   }
  },
  "weather": null,
  "ai": {
-  "overview": "UCLA puts their perfect 7-0 record and the Women's College Basketball Belt on the line when they host Pennsylvania at Pauley Pavilion. The Bruins have defended the belt 7 times in this reign, while the Quakers seek their first-ever taste of championship hardware in this lineal format.",
+  "overview": "UCLA brings the Women's College Basketball Belt to Eugene for a December showdown with Oregon. The Bruins have defended the belt 8 times in their current reign and remain undefeated at 8-0, while Oregon has never held the belt in its history. This marks only the second time these programs have met with the championship on the line.",
   "key_matchups": [
-   "UCLA's perfect season and 5-game winning streak against Pennsylvania's 6-1 record and 3-game win streak",
-   "UCLA's dominant home performance, including a 96\u201334 rout of Cal Poly, versus Pennsylvania's road resilience shown in wins at Maine and Saint Joseph's",
-   "Pennsylvania's first-ever shot at belt glory against a UCLA program that has successfully defended 7 times already this season"
+   "UCLA's perfect 8-0 record and 5-game winning streak against Oregon's recent stumble to Colorado",
+   "Oregon seeking their first-ever belt possession after UCLA has already defended 8 times this reign"
   ],
-  "betting_angles": "UCLA enters as the Elo favorite with a flawless 7-0 record and momentum from five straight wins, including an impressive 69\u201356 road victory at St. John's. Pennsylvania's only blemish this season was a 60\u201371 loss to North Carolina, but they've bounced back with three consecutive victories. The Bruins have shown both offensive firepower and defensive discipline across their recent stretch.",
+  "betting_angles": "UCLA enters as a clear Elo favorite with an unblemished 8-0 record and winners of their last 5 games. The Bruins have controlled this head-to-head matchup historically at 29-18 and have won the last five meetings, including an 80-59 victory last December. Oregon's 8-2 record is solid, but their recent loss to Colorado and lack of success against UCLA in recent years raises questions about their ability to compete.",
   "predicted_winner": "UCLA",
-  "predicted_score": "UCLA 73, Pennsylvania 58",
-  "prediction_writeup": "UCLA's undefeated record and status as the Elo favorite suggest they should retain the belt at home. The Bruins have demonstrated versatility, from the 96\u201334 demolition of Cal Poly to grinding out a 55\u201334 win over Princeton. Pennsylvania has played well with wins at Maine and Saint Joseph's, but their 60\u201371 loss to North Carolina shows they can be vulnerable against elite competition. UCLA's 7 successful belt defenses this season indicate a team that knows how to protect what's theirs, and that trend should continue on their home court.",
-  "written": "2026-11-25",
+  "predicted_score": "UCLA 76, Oregon 62",
+  "prediction_writeup": "UCLA's perfect record and dominant recent form against Oregon makes them the clear choice to retain the belt. The Bruins have won their last 5 games and are undefeated at 8-0 this season. Their 80-59 victory over Oregon last December and five consecutive wins in this series demonstrate clear superiority. While Oregon has bounced back with a win over Georgia, their loss to Colorado and historical struggles against UCLA suggest the belt stays with the Bruins.",
+  "written": "2026-11-30",
   "model": "claude-sonnet-4-5",
   "factcheck": {
    "attempts": 2,
