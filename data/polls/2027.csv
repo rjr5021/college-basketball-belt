@@ -1,5 +1,4 @@
 season,week,date,poll,team_id,team,rank,points,first
-2027,1,2026-10-19,AP Top 25,329,Utah State,,2,0
 2027,1,2026-10-19,AP Top 25,177,Missouri,,167,0
 2027,1,2026-10-19,AP Top 25,188,Nebraska,,70,0
 2027,1,2026-10-19,AP Top 25,236,Purdue,,53,0
@@ -17,6 +16,7 @@ season,week,date,poll,team_id,team,rank,points,first
 2027,1,2026-10-19,AP Top 25,157,Marquette,,3,0
 2027,1,2026-10-19,AP Top 25,189,Nevada,,2,0
 2027,1,2026-10-19,AP Top 25,104,Grand Canyon,,2,0
+2027,1,2026-10-19,AP Top 25,329,Utah State,,2,0
 2027,1,2026-10-19,AP Top 25,261,Santa Clara,,1,0
 2027,1,2026-10-19,AP Top 25,87,Florida,1,1461,47
 2027,1,2026-10-19,AP Top 25,72,Duke,2,1411,10
@@ -43,10 +43,6 @@ season,week,date,poll,team_id,team,rank,points,first
 2027,1,2026-10-19,AP Top 25,135,Kentucky,23,243,0
 2027,1,2026-10-19,AP Top 25,336,Vanderbilt,24,241,0
 2027,1,2026-10-19,AP Top 25,18,BYU,25,179,0
-2027,2,2026-11-09,AP Top 25,61,Creighton,,1,0
-2027,2,2026-11-09,AP Top 25,261,Santa Clara,,2,0
-2027,2,2026-11-09,AP Top 25,109,High Point,,3,0
-2027,2,2026-11-09,AP Top 25,293,Texas A&M,,5,0
 2027,2,2026-11-09,AP Top 25,189,Nevada,,5,0
 2027,2,2026-11-09,AP Top 25,121,Indiana,,7,0
 2027,2,2026-11-09,AP Top 25,157,Marquette,,10,0
@@ -57,8 +53,12 @@ season,week,date,poll,team_id,team,rank,points,first
 2027,2,2026-11-09,AP Top 25,125,Iowa State,,57,0
 2027,2,2026-11-09,AP Top 25,252,Saint Louis,,67,0
 2027,2,2026-11-09,AP Top 25,163,Memphis,,97,0
-2027,2,2026-11-09,AP Top 25,76,East Texas A&M,,1,0
+2027,2,2026-11-09,AP Top 25,61,Creighton,,1,0
 2027,2,2026-11-09,AP Top 25,329,Utah State,,1,0
+2027,2,2026-11-09,AP Top 25,76,East Texas A&M,,1,0
+2027,2,2026-11-09,AP Top 25,261,Santa Clara,,2,0
+2027,2,2026-11-09,AP Top 25,109,High Point,,3,0
+2027,2,2026-11-09,AP Top 25,293,Texas A&M,,5,0
 2027,2,2026-11-09,AP Top 25,87,Florida,1,1490,53
 2027,2,2026-11-09,AP Top 25,72,Duke,2,1432,7
 2027,2,2026-11-09,AP Top 25,118,Illinois,3,1366,0
@@ -84,20 +84,20 @@ season,week,date,poll,team_id,team,rank,points,first
 2027,2,2026-11-09,AP Top 25,18,BYU,23,272,0
 2027,2,2026-11-09,AP Top 25,135,Kentucky,24,249,0
 2027,2,2026-11-09,AP Top 25,188,Nebraska,25,101,0
-2027,3,2026-11-16,AP Top 25,261,Santa Clara,,3,0
+2027,3,2026-11-16,AP Top 25,20,Baylor,,11,0
+2027,3,2026-11-16,AP Top 25,109,High Point,,9,0
+2027,3,2026-11-16,AP Top 25,173,Minnesota,,2,0
 2027,3,2026-11-16,AP Top 25,163,Memphis,,172,0
 2027,3,2026-11-16,AP Top 25,293,Texas A&M,,31,0
 2027,3,2026-11-16,AP Top 25,125,Iowa State,,30,0
 2027,3,2026-11-16,AP Top 25,135,Kentucky,,17,0
 2027,3,2026-11-16,AP Top 25,287,TCU,,14,0
-2027,3,2026-11-16,AP Top 25,20,Baylor,,11,0
-2027,3,2026-11-16,AP Top 25,109,High Point,,9,0
+2027,3,2026-11-16,AP Top 25,200,North Carolina,,1,0
 2027,3,2026-11-16,AP Top 25,252,Saint Louis,,8,0
 2027,3,2026-11-16,AP Top 25,359,Xavier,,6,0
+2027,3,2026-11-16,AP Top 25,261,Santa Clara,,3,0
 2027,3,2026-11-16,AP Top 25,213,Notre Dame,,3,0
 2027,3,2026-11-16,AP Top 25,329,Utah State,,2,0
-2027,3,2026-11-16,AP Top 25,173,Minnesota,,2,0
-2027,3,2026-11-16,AP Top 25,200,North Carolina,,1,0
 2027,3,2026-11-16,AP Top 25,87,Florida,1,1472,56
 2027,3,2026-11-16,AP Top 25,169,Michigan State,2,1391,3
 2027,3,2026-11-16,AP Top 25,314,UConn,3,1368,0
@@ -123,9 +123,8 @@ season,week,date,poll,team_id,team,rank,points,first
 2027,3,2026-11-16,AP Top 25,150,Louisville,23,263,0
 2027,3,2026-11-16,AP Top 25,188,Nebraska,24,236,0
 2027,3,2026-11-16,AP Top 25,136,LSU,25,229,0
-2027,4,2026-11-23,AP Top 25,97,Georgetown,,1,0
-2027,4,2026-11-23,AP Top 25,293,Texas A&M,,96,0
 2027,4,2026-11-23,AP Top 25,173,Minnesota,,25,0
+2027,4,2026-11-23,AP Top 25,293,Texas A&M,,96,0
 2027,4,2026-11-23,AP Top 25,125,Iowa State,,20,0
 2027,4,2026-11-23,AP Top 25,12,Arkansas,,16,0
 2027,4,2026-11-23,AP Top 25,20,Baylor,,13,0
@@ -137,6 +136,7 @@ season,week,date,poll,team_id,team,rank,points,first
 2027,4,2026-11-23,AP Top 25,170,Michigan,,2,0
 2027,4,2026-11-23,AP Top 25,213,Notre Dame,,2,0
 2027,4,2026-11-23,AP Top 25,297,Texas State,,1,0
+2027,4,2026-11-23,AP Top 25,97,Georgetown,,1,0
 2027,4,2026-11-23,AP Top 25,113,Houston,1,1466,55
 2027,4,2026-11-23,AP Top 25,339,Virginia,2,1316,4
 2027,4,2026-11-23,AP Top 25,87,Florida,3,1262,0
@@ -162,3 +162,47 @@ season,week,date,poll,team_id,team,rank,points,first
 2027,4,2026-11-23,AP Top 25,121,Indiana,23,237,0
 2027,4,2026-11-23,AP Top 25,163,Memphis,24,203,0
 2027,4,2026-11-23,AP Top 25,150,Louisville,25,183,0
+2027,5,2026-11-30,AP Top 25,329,Utah State,,38,0
+2027,5,2026-11-30,AP Top 25,297,Texas State,,1,0
+2027,5,2026-11-30,AP Top 25,124,Iowa,,2,0
+2027,5,2026-11-30,AP Top 25,263,Seton Hall,,2,0
+2027,5,2026-11-30,AP Top 25,177,Missouri,,3,0
+2027,5,2026-11-30,AP Top 25,347,West Virginia,,3,0
+2027,5,2026-11-30,AP Top 25,51,Cincinnati,,3,0
+2027,5,2026-11-30,AP Top 25,213,Notre Dame,,5,0
+2027,5,2026-11-30,AP Top 25,287,TCU,,6,0
+2027,5,2026-11-30,AP Top 25,20,Baylor,,7,0
+2027,5,2026-11-30,AP Top 25,109,High Point,,7,0
+2027,5,2026-11-30,AP Top 25,352,Wichita State,,8,0
+2027,5,2026-11-30,AP Top 25,224,Oregon State,,10,0
+2027,5,2026-11-30,AP Top 25,293,Texas A&M,,38,0
+2027,5,2026-11-30,AP Top 25,12,Arkansas,,1,0
+2027,5,2026-11-30,AP Top 25,253,Saint Mary's,,41,0
+2027,5,2026-11-30,AP Top 25,163,Memphis,,86,0
+2027,5,2026-11-30,AP Top 25,102,Gonzaga,,109,0
+2027,5,2026-11-30,AP Top 25,61,Creighton,,111,0
+2027,5,2026-11-30,AP Top 25,113,Houston,1,1497,58
+2027,5,2026-11-30,AP Top 25,339,Virginia,2,1375,2
+2027,5,2026-11-30,AP Top 25,87,Florida,3,1335,0
+2027,5,2026-11-30,AP Top 25,118,Illinois,4,1325,0
+2027,5,2026-11-30,AP Top 25,295,Texas,5,1226,0
+2027,5,2026-11-30,AP Top 25,11,Arizona,6,1176,0
+2027,5,2026-11-30,AP Top 25,150,Louisville,7,1123,0
+2027,5,2026-11-30,AP Top 25,169,Michigan State,8,990,0
+2027,5,2026-11-30,AP Top 25,298,Texas Tech,9,962,0
+2027,5,2026-11-30,AP Top 25,131,Kansas,10,949,0
+2027,5,2026-11-30,AP Top 25,292,Tennessee,11,898,0
+2027,5,2026-11-30,AP Top 25,336,Vanderbilt,12,842,0
+2027,5,2026-11-30,AP Top 25,72,Duke,13,772,0
+2027,5,2026-11-30,AP Top 25,313,UCLA,14,744,0
+2027,5,2026-11-30,AP Top 25,279,St. John's,15,697,0
+2027,5,2026-11-30,AP Top 25,314,UConn,16,640,0
+2027,5,2026-11-30,AP Top 25,136,LSU,17,508,0
+2027,5,2026-11-30,AP Top 25,188,Nebraska,18,475,0
+2027,5,2026-11-30,AP Top 25,121,Indiana,19,394,0
+2027,5,2026-11-30,AP Top 25,168,Miami,20,353,0
+2027,5,2026-11-30,AP Top 25,18,BYU,21,226,0
+2027,5,2026-11-30,AP Top 25,323,USC,22,151,0
+2027,5,2026-11-30,AP Top 25,220,Ole Miss,23,136,0
+2027,5,2026-11-30,AP Top 25,5,Alabama,24,113,0
+2027,5,2026-11-30,AP Top 25,229,Pittsburgh,25,112,0
