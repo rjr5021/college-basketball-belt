@@ -29,23 +29,7 @@
   "2026-11-25 17:03 result cbb|Arizona|Ole Miss|2026-11-25 https://www.instagram.com/p/DgLjyTjn3r4/",
   "2026-11-29 21:41 result wcbb|UCLA|Pennsylvania|2026-11-29 https://www.instagram.com/p/DgWWwwhG6Fj/"
  ],
- "pending": {
-  "cbb|Arizona|New Orleans|2026-12-01": {
-   "belt_name": "The College Basketball Belt",
-   "date": "2026-12-01",
-   "defenses": 3,
-   "espn_id": "401909744",
-   "espn_path": "basketball/mens-college-basketball",
-   "game_no": 2549,
-   "holder": "Arizona",
-   "holder_short": "Arizona",
-   "lg": "cbb",
-   "opponent": "New Orleans",
-   "opponent_short": "New Orleans",
-   "reign_no": 16,
-   "since": "2026-11-18"
-  }
- },
+ "pending": {},
  "previews": [
   "wcbb|UCLA|UC Irvine|2026-11-05",
   "cbb|Michigan|UConn|2026-11-06",
