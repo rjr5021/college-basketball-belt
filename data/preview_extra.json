@@ -1,35 +1,35 @@
 {
- "key": "11|279|2026-12-05",
- "updated": "2026-12-02T03:27Z",
- "start_utc": "2026-12-05T17:00Z",
+ "key": "11|291|2026-12-12",
+ "updated": "2026-12-05T18:22Z",
+ "start_utc": "2026-12-12T19:30Z",
  "espn": {
-  "event_id": "401909745",
-  "start_utc": "2026-12-05T17:00Z",
+  "event_id": "401909746",
+  "start_utc": "2026-12-12T19:30Z",
   "state": "pre",
   "tv": [
-   "Fox"
+   "CBSSN"
   ],
   "odds": null,
   "teams": {
-   "279": {
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2599.png",
-    "abbr": "SJU",
-    "record": "8-1",
-    "rank": 15,
-    "home_away": "home"
-   },
    "11": {
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
     "abbr": "ARIZ",
-    "record": "7-1",
+    "record": "8-1",
     "rank": 6,
+    "home_away": "home"
+   },
+   "291": {
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2635.png",
+    "abbr": "TNTC",
+    "record": "8-2",
+    "rank": null,
     "home_away": "away"
    }
   },
   "venue": {
-   "name": "Madison Square Garden",
-   "city": "New York",
-   "state": "NY",
+   "name": "McKale Center at ALKEME Arena",
+   "city": "Tucson",
+   "state": "AZ",
    "indoor": true
   }
  },
