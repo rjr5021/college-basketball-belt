@@ -44,6 +44,21 @@
    "opponent_short": "St. John's",
    "reign_no": 16,
    "since": "2026-11-18"
+  },
+  "wcbb|UCLA|Oregon|2026-12-06": {
+   "belt_name": "The Women's College Basketball Belt",
+   "date": "2026-12-06",
+   "defenses": 8,
+   "espn_id": "401921854",
+   "espn_path": "basketball/womens-college-basketball",
+   "game_no": 1428,
+   "holder": "UCLA",
+   "holder_short": "UCLA",
+   "lg": "wcbb",
+   "opponent": "Oregon",
+   "opponent_short": "Oregon",
+   "reign_no": 4,
+   "since": "2026-04-05"
   }
  },
  "previews": [
