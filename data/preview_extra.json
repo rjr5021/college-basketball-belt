@@ -1,35 +1,35 @@
 {
- "key": "11|291|2026-12-12",
- "updated": "2026-12-05T18:22Z",
- "start_utc": "2026-12-12T19:30Z",
+ "key": "279|341|2026-12-08",
+ "updated": "2026-12-06T00:31Z",
+ "start_utc": "2026-12-08T23:30Z",
  "espn": {
-  "event_id": "401909746",
-  "start_utc": "2026-12-12T19:30Z",
+  "event_id": "401920684",
+  "start_utc": "2026-12-08T23:30Z",
   "state": "pre",
   "tv": [
-   "CBSSN"
+   "ESPN+"
   ],
   "odds": null,
   "teams": {
-   "11": {
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
-    "abbr": "ARIZ",
-    "record": "8-1",
-    "rank": 6,
+   "279": {
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2599.png",
+    "abbr": "SJU",
+    "record": "9-1",
+    "rank": 15,
     "home_away": "home"
    },
-   "291": {
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2635.png",
-    "abbr": "TNTC",
-    "record": "8-2",
+   "341": {
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2681.png",
+    "abbr": "WAG",
+    "record": "2-7",
     "rank": null,
     "home_away": "away"
    }
   },
   "venue": {
-   "name": "McKale Center at ALKEME Arena",
-   "city": "Tucson",
-   "state": "AZ",
+   "name": "Carnesecca Arena",
+   "city": "Queens",
+   "state": "NY",
    "indoor": true
   }
  },
