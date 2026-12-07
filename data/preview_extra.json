@@ -1,6 +1,6 @@
 {
  "key": "279|341|2026-12-08",
- "updated": "2026-12-06T00:31Z",
+ "updated": "2026-12-07T20:00Z",
  "start_utc": "2026-12-08T23:30Z",
  "espn": {
   "event_id": "401920684",
@@ -15,7 +15,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2599.png",
     "abbr": "SJU",
     "record": "9-1",
-    "rank": 15,
+    "rank": 7,
     "home_away": "home"
    },
    "341": {
@@ -34,5 +34,22 @@
   }
  },
  "weather": null,
- "ai": null
+ "ai": {
+  "overview": "St. John's puts the belt on the line at home against a Wagner team that has never held it. The Red Storm sit at 9-1 and have won their last 3 games, while Wagner is 0-7. If Wagner pulls the upset, it would claim the belt for the first time.",
+  "key_matchups": [
+   "St. John's recent form: wins over Arizona (64-62), Columbia (92-57) and Iowa State (80-75) against a Wagner team that has lost its last 5 games.",
+   "Wagner's offense: the Seahawks scored 41, 45, 46 and 47 points in four of their last five games, and St. John's has to avoid letting them hang around in a low-scoring game.",
+   "The history: St. John's is 11-0 all-time against Wagner, most recently winning 66-45 on 2024-11-13, and the two have never met with the belt at stake."
+  ],
+  "betting_angles": "The numbers all point one way: St. John's is 9-1 and has won 3 straight, while Wagner is 0-7 and has lost 5 straight, with every one of those losses coming away from home. St. John's has won all 11 meetings, and our Elo model makes the Red Storm a clear favorite. The main caveat is that St. John's closest recent results were a 64-62 win over Arizona and a 90-93 loss to Louisville, so the margin could vary.",
+  "predicted_winner": "St. John's",
+  "predicted_score": "St. John's 79, Wagner 53",
+  "prediction_writeup": "St. John's looks like the clear pick. The Red Storm are 9-1, have won their last 3, and beat Columbia 92-57 in that stretch. Wagner is 0-7 and has lost by large margins, including 79-46 at High Point and 83-41 at UConn. St. John's has also won all 11 meetings, including 66-45 in 2024. Expect the belt to stay put, with St. John's winning comfortably at home.",
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5",
+  "factcheck": {
+   "attempts": 1,
+   "dropped": []
+  }
+ }
 }
