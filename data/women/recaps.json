@@ -455,5 +455,234 @@
   ],
   "written": "2026-12-07",
   "model": "claude-sonnet-5-5"
+ },
+ "26|2599|2026-11-24": {
+  "date": "2026-11-24",
+  "holder": "26",
+  "opponent": "2599",
+  "outcome": "retained",
+  "headline": "UCLA Beats St. John's 69-56 and Keeps the Women's College Basketball Belt",
+  "recap": [
+   "UCLA held onto the belt with a 69-56 win over St. John's at Mohegan Sun Arena, a neutral site. The Bruins took control right away, scoring 23 points in the first quarter and 19 in the second to build a big halftime cushion over a Red Storm team that managed just 10 in each of the first two periods.",
+   "St. John's made its push in the third quarter, scoring 21 points to UCLA's 9 and cutting into the deficit. The Bruins steadied themselves in the fourth, outscoring the Red Storm 18-15 to close it out. Yohana Fami led St. John's with 16 points, Ny'Ceara Pryor handed out 6 assists, and Daniela Abies grabbed 7 rebounds.",
+   "For UCLA, Sienna Betts did a little of everything with 12 points, 8 rebounds and 4 assists. The win keeps the belt with the Bruins, and the next challenger will have to beat them to take it."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Yohana Fami",
+    "line": "16"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Ny'Ceara Pryor",
+    "line": "6"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Daniela Abies",
+    "line": "7"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Sienna Betts",
+    "line": "12"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Sienna Betts",
+    "line": "4"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Sienna Betts",
+    "line": "8"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "St. John's Red Storm",
+    "home_away": "home",
+    "periods": [
+     "10",
+     "10",
+     "21",
+     "15"
+    ],
+    "score": "56"
+   },
+   {
+    "team": "UCLA Bruins",
+    "home_away": "away",
+    "periods": [
+     "23",
+     "19",
+     "9",
+     "18"
+    ],
+    "score": "69"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "26|219|2026-11-29": {
+  "date": "2026-11-29",
+  "holder": "26",
+  "opponent": "219",
+  "outcome": "retained",
+  "headline": "UCLA Beats Pennsylvania 67-56 at Pauley Pavilion, Keeps the Belt",
+  "recap": [
+   "UCLA took the Women's College Basketball Belt into Pauley Pavilion and left with it still in hand, beating Pennsylvania 67-56. The Bruins' second quarter made the difference. They outscored the Quakers 26-18 in that period after a 11-9 opening quarter, and that built the cushion they needed.",
+   "Pennsylvania did not go quietly. The Quakers won the third quarter 16-13 and kept pressing, but UCLA answered with 17 in the fourth to close it out. Sienna Betts led the Bruins with 18 points and 7 rebounds, and Elina Aarnisalo added 5 assists.",
+   "For Pennsylvania, Mataya Gayle scored a game-high 21 points, Tina Njike pulled down 10 rebounds, and Rachel Thatcher handed out 5 assists. It was not enough to take the belt. UCLA remains the holder, and the next challenger will have to come get it."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Sienna Betts",
+    "line": "18"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Elina Aarnisalo",
+    "line": "5"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Sienna Betts",
+    "line": "7"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Mataya Gayle",
+    "line": "21"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Rachel Thatcher",
+    "line": "5"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Tina Njike",
+    "line": "10"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "UCLA Bruins",
+    "home_away": "home",
+    "periods": [
+     "11",
+     "26",
+     "13",
+     "17"
+    ],
+    "score": "67"
+   },
+   {
+    "team": "Pennsylvania Quakers",
+    "home_away": "away",
+    "periods": [
+     "9",
+     "18",
+     "16",
+     "13"
+    ],
+    "score": "56"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "26|2483|2026-12-06": {
+  "date": "2026-12-06",
+  "holder": "26",
+  "opponent": "2483",
+  "outcome": "retained",
+  "headline": "UCLA Beats Oregon 81-70 on the Road, Keeps the Belt",
+  "recap": [
+   "UCLA went into Matthew Knight Arena with the Women's College Basketball Belt on the line and left with it, beating Oregon 81-70. As the holder, the Bruins kept the belt by winning on the road.",
+   "UCLA led from the start, taking the first quarter 19-14 and the second 21-14 to build a 40-28 halftime lead. Oregon outscored the Bruins 21-19 in the third and 21-22 in the fourth, but it never got the deficit down enough to threaten the lead.",
+   "Sienna Betts led UCLA with 22 points, Elina Aarnisalo dished out 7 assists, and Bonnie Deas grabbed 14 rebounds. For Oregon, Ari Long scored 25 points, Katie Fiso had 5 assists, and Ehis Etute pulled down 6 rebounds.",
+   "The belt stays with UCLA, and the next team to beat the Bruins will take it."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Ari Long",
+    "line": "25"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Katie Fiso",
+    "line": "5"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Ehis Etute",
+    "line": "6"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Sienna Betts",
+    "line": "22"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Elina Aarnisalo",
+    "line": "7"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Bonnie Deas",
+    "line": "14"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Oregon Ducks",
+    "home_away": "home",
+    "periods": [
+     "14",
+     "14",
+     "21",
+     "21"
+    ],
+    "score": "70"
+   },
+   {
+    "team": "UCLA Bruins",
+    "home_away": "away",
+    "periods": [
+     "19",
+     "21",
+     "19",
+     "22"
+    ],
+    "score": "81"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
  }
 }

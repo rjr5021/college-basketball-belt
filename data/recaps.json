@@ -430,5 +430,293 @@
   ],
   "written": "2026-12-07",
   "model": "claude-sonnet-5-5"
+ },
+ "11|235|2026-11-24": {
+  "date": "2026-11-24",
+  "holder": "11",
+  "opponent": "235",
+  "outcome": "retained",
+  "headline": "Arizona Beats Providence 84-66, Keeps the College Basketball Belt",
+  "recap": [
+   "Arizona held onto the belt with an 84-66 win over Providence at the Lahaina Civic Center. The Wildcats did the damage early, putting up 48 points in the first half to Providence's 26 and building a lead that the Friars never seriously threatened.",
+   "Providence outscored Arizona 40-36 in the second half, but the deficit was too large to erase. Ryan Mela led all scorers with 22 points for the Friars, and Malik Mack filled the stat sheet with 8 rebounds and 6 assists. Arizona got 21 points from Caleb Holt, 8 assists from Ivan Kharchenkov and 7 rebounds from Motiejus Krivas.",
+   "The result keeps the belt with Arizona, which stays the lineal champion. Providence leaves without it, and the Wildcats will wait to see who takes the next shot at it."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Caleb Holt",
+    "line": "21"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Ivan Kharchenkov",
+    "line": "8"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Motiejus Krivas",
+    "line": "7"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Ryan Mela",
+    "line": "22"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Malik Mack",
+    "line": "6"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Malik Mack",
+    "line": "8"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Arizona Wildcats",
+    "home_away": "home",
+    "periods": [
+     "48",
+     "36"
+    ],
+    "score": "84"
+   },
+   {
+    "team": "Providence Friars",
+    "home_away": "away",
+    "periods": [
+     "26",
+     "40"
+    ],
+    "score": "66"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "11|220|2026-11-25": {
+  "date": "2026-11-25",
+  "holder": "11",
+  "opponent": "220",
+  "outcome": "retained",
+  "headline": "Arizona Beats Ole Miss 84-73 and Keeps the College Basketball Belt",
+  "recap": [
+   "Arizona held onto the College Basketball Belt with an 84-73 win over Ole Miss at the Lahaina Civic Center, a neutral site. The Rebels led 40-33 at halftime, but the Wildcats took over after the break and outscored them 51-33 in the second half.",
+   "Motiejus Krivas powered the comeback with 31 points and 17 rebounds. Ivan Kharchenkov led Arizona with 5 assists. For Ole Miss, Adam Clark scored 17 points and Ben Henshall had 5 rebounds and 3 assists, but the Rebels could not keep up after the break.",
+   "The belt stays with Arizona, and Ole Miss's bid to take it ends in defeat. The Wildcats will carry it into their next defense."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Motiejus Krivas",
+    "line": "31"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Ivan Kharchenkov",
+    "line": "5"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Motiejus Krivas",
+    "line": "17"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Adam Clark",
+    "line": "17"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Ben Henshall",
+    "line": "3"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Ben Henshall",
+    "line": "5"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Arizona Wildcats",
+    "home_away": "home",
+    "periods": [
+     "33",
+     "51"
+    ],
+    "score": "84"
+   },
+   {
+    "team": "Ole Miss Rebels",
+    "home_away": "away",
+    "periods": [
+     "40",
+     "33"
+    ],
+    "score": "73"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "11|193|2026-12-01": {
+  "date": "2026-12-01",
+  "holder": "11",
+  "opponent": "193",
+  "outcome": "retained",
+  "headline": "Arizona Routs New Orleans 97-63 to Keep the Belt",
+  "recap": [
+   "Arizona held onto The College Basketball Belt with a 97-63 win over New Orleans at McKale Center at ALKEME Arena. The Wildcats set the tone early, putting up 60 points in the first half to New Orleans' 28, and the game was effectively decided before the break.",
+   "Caleb Holt led the way with 31 points for Arizona. JJ Mandaquit handed out 9 assists, and Motiejus Krivas grabbed 10 rebounds. New Orleans got 20 points from Yohandry Ortiz, along with 5 assists from Nick Jones and 6 rebounds from Walter Campbell. The Privateers outscored Arizona 35-37 in the second half, but the deficit was too large to overcome.",
+   "The result means the belt stays with Arizona, which turned back the challenger and remains the team to beat in the lineal chain that began with 1949 champion Kentucky."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Caleb Holt",
+    "line": "31"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "JJ Mandaquit",
+    "line": "9"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Motiejus Krivas",
+    "line": "10"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Yohandry Ortiz",
+    "line": "20"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Nick Jones",
+    "line": "5"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Walter Campbell",
+    "line": "6"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Arizona Wildcats",
+    "home_away": "home",
+    "periods": [
+     "60",
+     "37"
+    ],
+    "score": "97"
+   },
+   {
+    "team": "LSU New Orleans Privateers",
+    "home_away": "away",
+    "periods": [
+     "28",
+     "35"
+    ],
+    "score": "63"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "11|279|2026-12-05": {
+  "date": "2026-12-05",
+  "holder": "11",
+  "opponent": "279",
+  "outcome": "changed",
+  "headline": "St. John's edges Arizona 64-62 at the Garden and takes the belt",
+  "recap": [
+   "St. John's won a two-point game at Madison Square Garden, 64-62 over Arizona, and took the College Basketball Belt. Arizona came in as holder and left without it.",
+   "Arizona led 30-28 at halftime. St. John's outscored the Wildcats 36-32 in the second half to turn the deficit into the win. Caleb Holt had a game-high 24 points, and Keyshawn Hall added 20. Ivan Kharchenkov grabbed a game-high 12 rebounds, Tounde Yessoufou had 9, Quinn Ellis handed out 9 assists, and JJ Mandaquit had 5.",
+   "The belt now moves to St. John's, who will carry it into their next game as the team everyone else has to beat."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Keyshawn Hall",
+    "line": "20"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Quinn Ellis",
+    "line": "9"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Tounde Yessoufou",
+    "line": "9"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Caleb Holt",
+    "line": "24"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "JJ Mandaquit",
+    "line": "5"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Ivan Kharchenkov",
+    "line": "12"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "St. John's Red Storm",
+    "home_away": "home",
+    "periods": [
+     "28",
+     "36"
+    ],
+    "score": "64"
+   },
+   {
+    "team": "Arizona Wildcats",
+    "home_away": "away",
+    "periods": [
+     "30",
+     "32"
+    ],
+    "score": "62"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
  }
 }
