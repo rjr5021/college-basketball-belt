@@ -1,0 +1,459 @@
+{
+ "26|2329|2026-11-02": {
+  "date": "2026-11-02",
+  "holder": "26",
+  "opponent": "2329",
+  "outcome": "retained",
+  "headline": "UCLA Routs Lehigh 73-53 at Pauley Pavilion, Keeps Belt",
+  "recap": [
+   "UCLA defended the Women's College Basketball Belt at Pauley Pavilion, beating Lehigh 73-53. The Bruins and Mountain Hawks were tied at 17 after the first quarter, but UCLA pulled ahead in the second, winning it 15-10 to lead at the half.",
+   "The third quarter decided it. UCLA scored 23 points while holding Lehigh to just 9, and the Bruins carried a big lead into the fourth. Lehigh won the final quarter 17-18 in the sense of a near-even fight, but the gap was too wide to close, and UCLA finished with an 18-point quarter of its own.",
+   "Sienna Betts led UCLA with 15 points and 7 rebounds, and Donovyn Hunter added 4 assists. For Lehigh, Leia Edwards had 14 points and 8 rebounds, and Ryann Jennings handed out 4 assists. The win keeps the belt with UCLA, and the next challenger will have to beat the Bruins to take it."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Sienna Betts",
+    "line": "15"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Donovyn Hunter",
+    "line": "4"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Sienna Betts",
+    "line": "7"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Leia Edwards",
+    "line": "14"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Ryann Jennings",
+    "line": "4"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Leia Edwards",
+    "line": "8"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "UCLA Bruins",
+    "home_away": "home",
+    "periods": [
+     "17",
+     "15",
+     "23",
+     "18"
+    ],
+    "score": "73"
+   },
+   {
+    "team": "Lehigh Mountain Hawks",
+    "home_away": "away",
+    "periods": [
+     "17",
+     "10",
+     "9",
+     "17"
+    ],
+    "score": "53"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "26|300|2026-11-05": {
+  "date": "2026-11-05",
+  "holder": "26",
+  "opponent": "300",
+  "outcome": "retained",
+  "headline": "UCLA routs UC Irvine 78-42 at Pauley Pavilion, keeps the belt",
+  "recap": [
+   "UCLA defended the Women's College Basketball Belt at home, beating UC Irvine 78-42 at Pauley Pavilion. The Bruins took control early with a 23-8 first quarter and added 19 in the second to build a commanding lead.",
+   "Sienna Betts led UCLA with 17 points, and Elina Aarnisalo handed out 5 assists. Addy Brown grabbed 8 rebounds. For UC Irvine, Delaney White scored 12 points, Lauryn Madsen had 4 assists, and Ahrray Young pulled down 10 rebounds. The Anteaters matched UCLA closely in the third quarter, 21-22, but could not close the gap.",
+   "UCLA put the game away in the fourth, outscoring UC Irvine 14-0 as the Anteaters failed to score in the final period. The result keeps the belt with the Bruins, who remain the holders as the lineal title chase continues."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Sienna Betts",
+    "line": "17"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Elina Aarnisalo",
+    "line": "5"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Addy Brown",
+    "line": "8"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Delaney White",
+    "line": "12"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Lauryn Madsen",
+    "line": "4"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Ahrray Young",
+    "line": "10"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "UCLA Bruins",
+    "home_away": "home",
+    "periods": [
+     "23",
+     "19",
+     "22",
+     "14"
+    ],
+    "score": "78"
+   },
+   {
+    "team": "UC Irvine Anteaters",
+    "home_away": "away",
+    "periods": [
+     "8",
+     "13",
+     "21",
+     "0"
+    ],
+    "score": "42"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "26|12|2026-11-12": {
+  "date": "2026-11-12",
+  "holder": "26",
+  "opponent": "12",
+  "outcome": "retained",
+  "headline": "UCLA Routs Arizona 76-44 at Pauley Pavilion, Keeps Women's College Basketball Belt",
+  "recap": [
+   "UCLA defended the belt at home, beating Arizona 76-44 at Pauley Pavilion. The Bruins led from the start, scoring 19 in the first quarter and 18 in the second against 11 and 13 for the Wildcats.",
+   "The game was decided in the third quarter. UCLA outscored Arizona 25-15 in that period and then 14-5 in the fourth, which turned a comfortable lead into a rout. Addy Brown led the Bruins with 18 points and 4 assists, and Sienna Betts grabbed 10 rebounds.",
+   "Arizona got 8 points, 4 assists and 5 rebounds from Makayla Presser-Palmer, who led the Wildcats in all three categories. It was not enough to take the belt. UCLA remains the holder, and the next challenger will have to beat the Bruins to take it."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Addy Brown",
+    "line": "18"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Addy Brown",
+    "line": "4"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Sienna Betts",
+    "line": "10"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Makayla Presser-Palmer",
+    "line": "8"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Makayla Presser-Palmer",
+    "line": "4"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Makayla Presser-Palmer",
+    "line": "5"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "UCLA Bruins",
+    "home_away": "home",
+    "periods": [
+     "19",
+     "18",
+     "25",
+     "14"
+    ],
+    "score": "76"
+   },
+   {
+    "team": "Arizona Wildcats",
+    "home_away": "away",
+    "periods": [
+     "11",
+     "13",
+     "15",
+     "5"
+    ],
+    "score": "44"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "26|163|2026-11-15": {
+  "date": "2026-11-15",
+  "holder": "26",
+  "opponent": "163",
+  "outcome": "retained",
+  "headline": "UCLA Beats Princeton 55-34 at Pauley, Keeps Women's College Basketball Belt",
+  "recap": [
+   "UCLA held onto the Women's College Basketball Belt with a 55-34 win over Princeton at Pauley Pavilion. The Bruins led from the opening quarter, going up 14-7, and never let the Tigers close the gap.",
+   "UCLA followed with 11 points in the second quarter, 17 in the third and 13 in the fourth. Princeton scored 10, 9 and 8 in those periods. KK Bransford led the Bruins with 14 points, and Donovyn Hunter filled the stat sheet with 8 rebounds and 4 assists. For Princeton, Fadima Tall had 9 points, 6 rebounds and 2 assists.",
+   "The belt stays with UCLA, and Princeton's bid to take it ends short. The Bruins remain the team to beat in the lineal chain that began with 1986 champion Texas."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "KK Bransford",
+    "line": "14"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Donovyn Hunter",
+    "line": "4"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Donovyn Hunter",
+    "line": "8"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Fadima Tall",
+    "line": "9"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Fadima Tall",
+    "line": "2"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Fadima Tall",
+    "line": "6"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "UCLA Bruins",
+    "home_away": "home",
+    "periods": [
+     "14",
+     "11",
+     "17",
+     "13"
+    ],
+    "score": "55"
+   },
+   {
+    "team": "Princeton Tigers",
+    "home_away": "away",
+    "periods": [
+     "7",
+     "10",
+     "9",
+     "8"
+    ],
+    "score": "34"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "26|13|2026-11-19": {
+  "date": "2026-11-19",
+  "holder": "26",
+  "opponent": "13",
+  "outcome": "retained",
+  "headline": "UCLA routs Cal Poly 96-34 at Pauley Pavilion, keeps the belt",
+  "recap": [
+   "UCLA put the Women's College Basketball Belt on the line at Pauley Pavilion and left no doubt about who would hold it. The Bruins beat Cal Poly 96-34 and kept the belt.",
+   "The Bruins took control right away with a 24-6 first quarter, then added 16 in the second, 28 in the third and 28 in the fourth. Timea Gardiner led the way with 29 points. Sienna Betts filled the stat sheet with 9 assists and 8 rebounds.",
+   "Cal Poly managed 11 points in the second quarter and 13 in the third, but only 4 in the fourth. Maddy Tauro led the Mustangs with 7 points and 4 rebounds, and Lena Most had 3 assists.",
+   "The belt stays with UCLA, and the Bruins remain the team to beat."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Timea Gardiner",
+    "line": "29"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Sienna Betts",
+    "line": "9"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Sienna Betts",
+    "line": "8"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Maddy Tauro",
+    "line": "7"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Lena Most",
+    "line": "3"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Maddy Tauro",
+    "line": "4"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "UCLA Bruins",
+    "home_away": "home",
+    "periods": [
+     "24",
+     "16",
+     "28",
+     "28"
+    ],
+    "score": "96"
+   },
+   {
+    "team": "Cal Poly Mustangs",
+    "home_away": "away",
+    "periods": [
+     "6",
+     "11",
+     "13",
+     "4"
+    ],
+    "score": "34"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "26|2633|2026-11-22": {
+  "date": "2026-11-22",
+  "holder": "26",
+  "opponent": "2633",
+  "outcome": "retained",
+  "headline": "UCLA Beats Tennessee 90-80 on the Road, Keeps the Belt",
+  "recap": [
+   "UCLA went into Food City Center with the Women's College Basketball Belt on the line and left with a 90-80 win over Tennessee, keeping the belt. The Bruins had arrived as the holder, and the road win means they stay on top.",
+   "UCLA's lead came mostly from the first quarter, which it won 30-20. Tennessee answered in the second, winning it 21-18, and the third went to UCLA 25-20. The Bruins then took the fourth 17-19 to lose it by two but still finish ten ahead overall. KK Bransford scored 25 points for UCLA, Donovyn Hunter handed out 6 assists, and Sienna Betts grabbed 12 rebounds.",
+   "Tennessee got a big night from Kaylene Smikle, who had 27 points and 10 rebounds, and Jada Eads led the Lady Volunteers with 3 assists. It was not enough to take the belt. UCLA's title stays intact, and the next challenger will have to beat the Bruins to take it."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Kaylene Smikle",
+    "line": "27"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Jada Eads",
+    "line": "3"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Kaylene Smikle",
+    "line": "10"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "KK Bransford",
+    "line": "25"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Donovyn Hunter",
+    "line": "6"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Sienna Betts",
+    "line": "12"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Tennessee Lady Volunteers",
+    "home_away": "home",
+    "periods": [
+     "20",
+     "21",
+     "20",
+     "19"
+    ],
+    "score": "80"
+   },
+   {
+    "team": "UCLA Bruins",
+    "home_away": "away",
+    "periods": [
+     "30",
+     "18",
+     "25",
+     "17"
+    ],
+    "score": "90"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ }
+}

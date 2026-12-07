@@ -1,0 +1,434 @@
+{
+ "170|214|2026-11-02": {
+  "date": "2026-11-02",
+  "holder": "170",
+  "opponent": "214",
+  "outcome": "retained",
+  "headline": "Michigan Routs Oakland 84-68 at Crisler, Keeps the Belt",
+  "recap": [
+   "Michigan held onto The College Basketball Belt with an 84-68 win over Oakland at Crisler Center. The Wolverines came out strong, scoring 47 points in the first half to take control against a Golden Grizzlies team that had 36.",
+   "Trey McKenney led Michigan with 17 points, Elliot Cadeau handed out 6 assists, and J.P. Estrella grabbed 12 rebounds. Oakland got a big effort from Chris Fields Jr., who had 18 points, 10 rebounds and an assist, but he didn't get enough help to close the gap. Michigan added 37 more in the second half, and Oakland scored 32.",
+   "The belt stays in Ann Arbor with Michigan, and Oakland's bid to take the lineal title fell short. Michigan's next opponent will have a chance to take it from the Wolverines."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Trey McKenney",
+    "line": "17"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Elliot Cadeau",
+    "line": "6"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "J.P. Estrella",
+    "line": "12"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Chris Fields Jr.",
+    "line": "18"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Chris Fields Jr.",
+    "line": "1"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Chris Fields Jr.",
+    "line": "10"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Michigan Wolverines",
+    "home_away": "home",
+    "periods": [
+     "47",
+     "37"
+    ],
+    "score": "84"
+   },
+   {
+    "team": "Oakland Golden Grizzlies",
+    "home_away": "away",
+    "periods": [
+     "36",
+     "32"
+    ],
+    "score": "68"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "170|314|2026-11-06": {
+  "date": "2026-11-06",
+  "holder": "170",
+  "opponent": "314",
+  "outcome": "changed",
+  "headline": "UConn Beats Michigan 85-77 and Takes the College Basketball Belt",
+  "recap": [
+   "UConn took the lineal belt from Michigan with an 85-77 win at TD Garden in a neutral-site game. The Huskies built their edge early, outscoring the Wolverines 43-30 in the first half.",
+   "Michigan fought back after the break and won the second half 47-42, but it could not fully close the gap. Trey McKenney led the Wolverines with 22 points, and J.P. Estrella added 9 rebounds and 3 assists. Braylon Mullins paced UConn with 23 points. Silas Demary Jr. had 4 assists and Colben Landrew grabbed 8 rebounds.",
+   "The belt changes hands and now belongs to UConn, which holds the title until someone beats the Huskies on the court."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Trey McKenney",
+    "line": "22"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "J.P. Estrella",
+    "line": "3"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "J.P. Estrella",
+    "line": "9"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Braylon Mullins",
+    "line": "23"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Silas Demary Jr.",
+    "line": "4"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Colben Landrew",
+    "line": "8"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Michigan Wolverines",
+    "home_away": "home",
+    "periods": [
+     "30",
+     "47"
+    ],
+    "score": "77"
+   },
+   {
+    "team": "UConn Huskies",
+    "home_away": "away",
+    "periods": [
+     "43",
+     "42"
+    ],
+    "score": "85"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "314|341|2026-11-09": {
+  "date": "2026-11-09",
+  "holder": "314",
+  "opponent": "341",
+  "outcome": "retained",
+  "headline": "UConn Routs Wagner 83-41 to Keep the College Basketball Belt",
+  "recap": [
+   "UConn defended its place as belt holder with a lopsided 83-41 win over Wagner at the M&T Bank Center at Gampel Pavilion. The Huskies led 44-18 at halftime and kept control through the second half, which they won 39-23.",
+   "Silas Demary Jr. led the way for UConn with 18 points and 4 assists. Na'jai Hines added 8 rebounds. For Wagner, AJ Rodriguez had 10 points and 7 rebounds, and Taj Bryant dished out 3 assists, but the Seahawks could not keep pace.",
+   "The result means the belt stays with UConn. Wagner's challenge ended with the Huskies still holding the lineal title that started with Kentucky in 1949."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Silas Demary Jr.",
+    "line": "18"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Silas Demary Jr.",
+    "line": "4"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Na'jai Hines",
+    "line": "8"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "AJ Rodriguez",
+    "line": "10"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Taj Bryant",
+    "line": "3"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "AJ Rodriguez",
+    "line": "7"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "UConn Huskies",
+    "home_away": "home",
+    "periods": [
+     "44",
+     "39"
+    ],
+    "score": "83"
+   },
+   {
+    "team": "Wagner Seahawks",
+    "home_away": "away",
+    "periods": [
+     "18",
+     "23"
+    ],
+    "score": "41"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "314|216|2026-11-13": {
+  "date": "2026-11-13",
+  "holder": "314",
+  "opponent": "216",
+  "outcome": "retained",
+  "headline": "UConn Tops Ohio State 84-68 at Home, Keeps the Belt",
+  "recap": [
+   "UConn held the College Basketball Belt on its home floor at PeoplesBank Arena, beating Ohio State 84-68. The Huskies were the holder coming in, and they stay the holder after a double-digit win.",
+   "The first half was close, with UConn up 42-40 at the break. The Huskies scored another 42 after halftime while Ohio State managed only 28, and that second-half gap decided the game. Braylon Mullins led UConn with 22 points, Silas Demary Jr. handed out 9 assists, and Oskar Giltay pulled down 6 rebounds.",
+   "For Ohio State, Jimmie Williams scored 17 points, John Mobley Jr. had 4 assists, and Amare Bynum grabbed 5 rebounds. It was not enough to take the belt, which stays with UConn and its place in the lineage that began with 1949 champion Kentucky."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Braylon Mullins",
+    "line": "22"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Silas Demary Jr.",
+    "line": "9"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Oskar Giltay",
+    "line": "6"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Jimmie Williams",
+    "line": "17"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "John Mobley Jr.",
+    "line": "4"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Amare Bynum",
+    "line": "5"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "UConn Huskies",
+    "home_away": "home",
+    "periods": [
+     "42",
+     "42"
+    ],
+    "score": "84"
+   },
+   {
+    "team": "Ohio State Buckeyes",
+    "home_away": "away",
+    "periods": [
+     "40",
+     "28"
+    ],
+    "score": "68"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "314|11|2026-11-18": {
+  "date": "2026-11-18",
+  "holder": "314",
+  "opponent": "11",
+  "outcome": "changed",
+  "headline": "Arizona Beats UConn 85-79 at McKale, Takes the Belt",
+  "recap": [
+   "Arizona took the College Basketball Belt from UConn with an 85-79 win at McKale Center at ALKEME Arena. The Wildcats beat the holder on the floor, so the belt changes hands.",
+   "Arizona came out strong, scoring 47 in the first half to UConn's 29. UConn answered with 50 in the second half, but Arizona's 38 was enough to hold on.",
+   "Ivan Kharchenkov led Arizona with 20 points and 7 assists, and Motiejus Krivas grabbed 12 rebounds. For UConn, Braylon Mullins scored 29, Silas Demary Jr. had 6 assists, and Colben Landrew pulled down 10 rebounds. It wasn't enough to keep the belt, which now goes to Arizona."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Ivan Kharchenkov",
+    "line": "20"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Ivan Kharchenkov",
+    "line": "7"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Motiejus Krivas",
+    "line": "12"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Braylon Mullins",
+    "line": "29"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Silas Demary Jr.",
+    "line": "6"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Colben Landrew",
+    "line": "10"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Arizona Wildcats",
+    "home_away": "home",
+    "periods": [
+     "47",
+     "38"
+    ],
+    "score": "85"
+   },
+   {
+    "team": "UConn Huskies",
+    "home_away": "away",
+    "periods": [
+     "29",
+     "50"
+    ],
+    "score": "79"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "11|57|2026-11-23": {
+  "date": "2026-11-23",
+  "holder": "11",
+  "opponent": "57",
+  "outcome": "retained",
+  "headline": "Arizona Beats Colorado State 96-83, Keeps the College Basketball Belt",
+  "recap": [
+   "Arizona held on to the belt with a 96-83 win over Colorado State at the Lahaina Civic Center. The Wildcats led 50-34 at halftime and never gave the belt a real chance to change hands.",
+   "Ivan Kharchenkov led Arizona with 24 points and 6 assists, and Caleb Holt grabbed 9 rebounds. Colorado State won the second half 49-46, with Carey Booth putting up 19 points and 8 rebounds and Jase Butler dishing out 9 assists. The Rams could not erase the 16-point gap from the first half.",
+   "The belt stays with Arizona, which now waits to see who steps up to challenge it next."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Ivan Kharchenkov",
+    "line": "24"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Ivan Kharchenkov",
+    "line": "6"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Caleb Holt",
+    "line": "9"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Carey Booth",
+    "line": "19"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Jase Butler",
+    "line": "9"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Carey Booth",
+    "line": "8"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Arizona Wildcats",
+    "home_away": "home",
+    "periods": [
+     "50",
+     "46"
+    ],
+    "score": "96"
+   },
+   {
+    "team": "Colorado State Rams",
+    "home_away": "away",
+    "periods": [
+     "34",
+     "49"
+    ],
+    "score": "83"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ }
+}
