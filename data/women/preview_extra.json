@@ -1,6 +1,6 @@
 {
  "key": "26|2934|2026-12-11",
- "updated": "2026-12-07T00:36Z",
+ "updated": "2026-12-07T19:56Z",
  "start_utc": "2026-12-12T03:00Z",
  "espn": {
   "event_id": "401918900",
@@ -14,7 +14,7 @@
    "26": {
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
     "abbr": "UCLA",
-    "record": "8-0",
+    "record": "9-0",
     "rank": 10,
     "home_away": "home"
    },
@@ -34,5 +34,24 @@
   }
  },
  "weather": null,
- "ai": null
+ "ai": {
+  "overview": "Cal State Bakersfield, 1-6 on the season, have never held the belt and are looking for their first title in a program-defining upset. The two have never met with the belt at stake.",
+  "key_matchups": [
+   "UCLA's scoring run: 96\u201334 vs Cal Poly, 90\u201380 at Tennessee and 81\u201370 at Oregon against a Bakersfield side that gave up 81 at San Francisco and 77 at Arizona State.",
+   "Bakersfield's offense: 41 points in each of its losses at Arizona State and at UC Santa Barbara, against a UCLA team that held Cal Poly to 34 and Pennsylvania to 56.",
+   "Bakersfield's one bright spot, a 57\u201349 win at Quinnipiac, shows they can win a low-scoring game, but UCLA has won all of its last 5 games by double digits."
+  ],
+  "betting_angles": "UCLA come in 9-0 and have won their last 5 games, while Cal State Bakersfield are 1-6 and have lost their last 2, most recently 56\u201367 at Cal State Northridge. UCLA lead the all-time head to head 4-0, including a 75-47 win on 2022-12-17. Our Elo model makes UCLA a clear favorite, and the form and history point the same way.",
+  "predicted_winner": "UCLA",
+  "predicted_score": "UCLA 80, Cal State Bakersfield 52",
+  "prediction_writeup": "UCLA are 9-0 and have won their last 5 games, including 81\u201370 at Oregon, and they are at home. Cal State Bakersfield are 1-6 and have lost their last 2, scoring just 41 in a loss at UC Santa Barbara and 56 at Cal State Northridge. UCLA have won all 4 previous meetings, including 75-47 in the most recent one in 2022. The Elo model agrees that UCLA are a clear favorite. We expect UCLA to defend the belt for the 10th time with a comfortable win.",
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5",
+  "factcheck": {
+   "attempts": 2,
+   "dropped": [
+    "11"
+   ]
+  }
+ }
 }
