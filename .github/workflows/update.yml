@@ -87,8 +87,8 @@ jobs:
               if (old.get("key"), old.get("ai")) != (new.get("key"), new.get("ai")):
                   print(p)
           PY
-          git add -- $(cat /tmp/keep.txt) $(git ls-files -m -o --exclude-standard data | grep lean_ledger.json || true)
-          git diff --cached --quiet && echo "no new previews or picks" && exit 0
+          git add -- $(cat /tmp/keep.txt) $(git ls-files -m -o --exclude-standard data | grep -E 'lean_ledger.json|recaps.json' || true)
+          git diff --cached --quiet && echo "no new previews, picks or recaps" && exit 0
           git commit -m "Update preview data [skip ci]"
           for i in 1 2 3 4; do git pull --rebase --autostash -X theirs && git push && break; git rebase --abort 2>/dev/null; sleep $((i * 7)); done
         continue-on-error: true
