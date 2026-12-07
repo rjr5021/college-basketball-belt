@@ -44,7 +44,7 @@ ESPN = {"nfl": "football/nfl", "nba": "basketball/nba", "nhl": "hockey/nhl", "ml
         "intl": "soccer/fifa.friendly", "cfl": "football/cfl"}
 OUTDOOR_SPORTS = ("nfl", "mlb", "mls", "nwsl", "epl", "laliga", "seriea", "bundesliga", "ligue1", "eredivisie", "intl", "cfl")
 MODEL = "claude-sonnet-5-5"   # accurate with numbers; was claude-sonnet-4-5 until it was retired 2026-11-30
-MAX_TOKENS = 900
+MAX_TOKENS = 4000   # Sonnet 5.5 always thinks, and thinking counts toward this cap (the answer itself is ~900)
 SITE_BLURB = {
     "cbb": ("The College Basketball Belt", "a lineal championship belt that has passed from team to team on the court "
             "since the 1949 NCAA champion, Kentucky: beat the holder and it's yours"),
@@ -338,6 +338,7 @@ Output ONLY the JSON object, no other text, no markdown code fence.'''
 
 def call_claude(prompt, api_key, retries=4):
     body = json.dumps({"model": MODEL, "max_tokens": MAX_TOKENS,
+                       "output_config": {"effort": "low"},   # keep thinking short: the stats are all in the prompt
                        "messages": [{"role": "user", "content": prompt}]}).encode()
     req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=body, headers={
         "x-api-key": api_key, "anthropic-version": "2023-06-01", "content-type": "application/json"})
@@ -346,7 +347,7 @@ def call_claude(prompt, api_key, retries=4):
         try:
             with urllib.request.urlopen(req, timeout=90) as r:
                 resp = json.loads(r.read().decode())
-            return "".join(b.get("text", "") for b in resp.get("content", []))
+            return "".join(b.get("text", "") for b in resp.get("content", []) if b.get("type") == "text")
         except urllib.error.HTTPError as e:
             if e.code in (429, 500, 529) and attempt < retries:
                 time.sleep(delay)

@@ -79,7 +79,7 @@ PREVIEW_UNTIL_BEFORE = timedelta(hours=1)
 FB_GRAPH = "https://graph.facebook.com/v25.0"
 IG_GRAPH = "https://graph.instagram.com"
 ANTHROPIC_URL = "https://api.anthropic.com/v1/messages"
-CAPTION_MODELS = ["claude-sonnet-5-5", "claude-haiku-4-5-20251001"]
+CAPTION_MODELS = ["claude-sonnet-5-5", "claude-haiku-5-5"]
 W, H = 1080, 1350
 
 ESPN = {"nfl": "football/nfl", "nba": "basketball/nba", "nhl": "hockey/nhl", "mlb": "baseball/mlb",
@@ -849,7 +849,8 @@ Rules:
 - Also a two-line italic note for the bottom of the card: a bold first sentence of at most 45 characters, then at most 115 more characters.
 
 Reply with JSON only: {{"caption": "...", "note_bold": "...", "note_rest": "..."}}"""
-    body = {"max_tokens": 1500, "messages": [{"role": "user", "content": prompt}]}
+    body = {"max_tokens": 4000, "output_config": {"effort": "low"},   # 5.5 models think first; thinking counts toward max_tokens
+            "messages": [{"role": "user", "content": prompt}]}
     for model in CAPTION_MODELS:
         body["model"] = model
         try:
