@@ -20,6 +20,7 @@ on:
 
 permissions:
   contents: write
+  issues: write     # ig_posts.py opens an issue when the Instagram token needs attention
 
 concurrency:
   group: ig-posts
@@ -42,5 +43,8 @@ jobs:
           IG_BUSINESS_ACCOUNT_ID: ${{ secrets.IG_BUSINESS_ACCOUNT_ID }}
           IG_LIVE: ${{ vars.IG_LIVE || '1' }}
           IG_LEAGUES: ${{ vars.IG_LEAGUES || '' }}
+          # renews the 60-day Instagram token weekly and saves it back to IG_ACCESS_TOKEN
+          # (fine-grained token, Secrets: Read and write); without it ig_posts.py opens an issue
+          GH_SECRETS_PAT: ${{ secrets.GH_SECRETS_PAT }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python -u ig_posts.py ${{ github.event.inputs.check == '1' && '--check' || '' }}

@@ -1231,8 +1231,8 @@ def gh_token():
     return None
 
 
-def gh_api(method, path, body=None):
-    tok = gh_token()
+def gh_api(method, path, body=None, token=None):
+    tok = token or gh_token()
     if not tok:
         raise RuntimeError("no GitHub token (not running in Actions?)")
     req = urllib.request.Request(f"https://api.github.com{path}", method=method,
@@ -1381,10 +1381,135 @@ def do_post(label, built):
         print(f"  (not live -- not posted; image {built['image']})")
         return None
     url = host_image(built["image"], IMAGES_REL, f"IG card: {os.path.basename(built['image'])}")
-    mid, link = publish(os.environ["IG_ACCESS_TOKEN"].strip(), os.environ["IG_BUSINESS_ACCOUNT_ID"].strip(), url, built)
+    try:
+        mid, link = publish(os.environ["IG_ACCESS_TOKEN"].strip(), os.environ["IG_BUSINESS_ACCOUNT_ID"].strip(), url, built)
+    except RuntimeError as e:
+        if "code 190" in str(e):
+            token_alert(None, f"Instagram rejected the access token while posting {label}: {e}")
+        raise
     print(f"  POSTED {label}: {link or mid}")
     summary(f"Posted to Instagram: {label} {link or mid}")
     return link or mid
+
+
+# ------------------------------------------------------------ token upkeep --
+# 2026-12-07: every account's 60-day Instagram token ran out around Nov 30 and posting
+# stopped without anyone noticing. Instagram-login tokens can be renewed once they're a
+# day old, for another 60 days. So: renew weekly, save the new token back to the
+# IG_ACCESS_TOKEN secret with GH_SECRETS_PAT (a fine-grained GitHub token with
+# "Secrets: Read and write" on this repo), and if that can't happen, open a GitHub
+# issue -- GitHub emails the repo owner -- instead of failing quietly.
+TOKEN_ISSUE = "Instagram token needs attention"
+RENEW_EVERY_DAYS = 7
+WARN_DAYS = 10
+
+
+def store_secret(name, value):
+    pat = os.environ.get("GH_SECRETS_PAT")
+    if not pat:
+        return False
+    try:
+        try:
+            from nacl import encoding, public
+        except ImportError:
+            subprocess.run([sys.executable, "-m", "pip", "install", "-q", "pynacl"], check=True)
+            from nacl import encoding, public
+        key = gh_api("GET", f"/repos/{gh_repo()}/actions/secrets/public-key", token=pat)
+        box = public.SealedBox(public.PublicKey(key["key"].encode(), encoding.Base64Encoder()))
+        enc = base64.b64encode(box.encrypt(value.encode())).decode()
+        gh_api("PUT", f"/repos/{gh_repo()}/actions/secrets/{name}",
+               {"encrypted_value": enc, "key_id": key["key_id"]}, token=pat)
+        return True
+    except Exception as e:  # noqa: BLE001
+        print(f"  (couldn't save the renewed token: {e})")
+        return False
+
+
+def _token_issue():
+    for i in gh_api("GET", f"/repos/{gh_repo()}/issues?state=open&per_page=100") or []:
+        if i.get("title") == TOKEN_ISSUE and "pull_request" not in i:
+            return i
+    return None
+
+
+def token_alert(st, why):
+    """Open (once a day at most) a GitHub issue saying what to do."""
+    print(f"  !! {why}")
+    summary(why)
+    today = date.today().isoformat()
+    if st is not None and st.get("token_alerted") == today:
+        return
+    body = (f"{why}\n\n**To fix:** Meta app -> Use cases -> Instagram API -> API setup with Instagram login -> "
+            f"Generate access tokens -> **Generate token** for {HANDLE}, then paste it into this repo's "
+            f"`IG_ACCESS_TOKEN` secret (Settings -> Secrets and variables -> Actions).\n\n"
+            f"Renewal is automatic once the repo also has a `GH_SECRETS_PAT` secret: a fine-grained GitHub "
+            f"token with **Secrets: Read and write** on this repo. This issue closes itself after the next "
+            f"successful renewal.")
+    try:
+        cur = _token_issue()
+        if cur:
+            if st is not None:   # with no state to rate-limit by, an open issue is enough
+                gh_api("POST", f"/repos/{gh_repo()}/issues/{cur['number']}/comments", {"body": why})
+        else:
+            gh_api("POST", f"/repos/{gh_repo()}/issues", {"title": TOKEN_ISSUE, "body": body})
+        if st is not None:
+            st["token_alerted"] = today
+    except Exception as e:  # noqa: BLE001
+        print(f"  (couldn't open the token issue: {e})")
+
+
+def token_ok(note):
+    try:
+        cur = _token_issue()
+        if cur:
+            gh_api("POST", f"/repos/{gh_repo()}/issues/{cur['number']}/comments", {"body": note})
+            gh_api("PATCH", f"/repos/{gh_repo()}/issues/{cur['number']}", {"state": "closed"})
+    except Exception as e:  # noqa: BLE001
+        print(f"  (couldn't close the token issue: {e})")
+
+
+def token_upkeep(st):
+    before = json.dumps({k: st.get(k) for k in ("token_refreshed", "token_expires", "token_alerted")})
+    _token_upkeep(st)
+    if json.dumps({k: st.get(k) for k in ("token_refreshed", "token_expires", "token_alerted")}) != before:
+        save_state(st, "IG: token renewal state")
+
+
+def _token_upkeep(st):
+    tok = (os.environ.get("IG_ACCESS_TOKEN") or "").strip()
+    if not LIVE or not tok.startswith("IG"):
+        return
+    today = date.today()
+    last = st.get("token_refreshed")
+    if last and (today - date.fromisoformat(last)).days < RENEW_EVERY_DAYS:
+        return
+    if not os.environ.get("GH_SECRETS_PAT"):
+        # a renewed token would have nowhere to go -- leave the saved one alone and say so
+        token_alert(st, "The Instagram token can't renew itself: this repo has no GH_SECRETS_PAT secret, "
+                        "so it will stop working about 60 days after it was generated.")
+        return
+    try:
+        res = graph("GET", "/refresh_access_token", tok, {"grant_type": "ig_refresh_token"})
+    except RuntimeError as e:
+        exp = st.get("token_expires")
+        if "code 190" in str(e):
+            token_alert(st, f"Instagram says the access token is no longer valid ({e}). Nothing will post until it's replaced.")
+        elif exp and (date.fromisoformat(exp) - today).days <= WARN_DAYS:
+            token_alert(st, f"Renewing the Instagram token keeps failing ({e}) and it runs out on {exp}.")
+        else:
+            print(f"  (token renewal skipped for now: {e})")
+        return
+    new = (res.get("access_token") or tok).strip()
+    exp = (today + timedelta(seconds=int(res.get("expires_in") or 0))).isoformat()
+    if new != tok and not store_secret("IG_ACCESS_TOKEN", new):
+        token_alert(st, "Instagram renewed the token, but saving it to the IG_ACCESS_TOKEN secret failed "
+                        "(check that GH_SECRETS_PAT is valid and has Secrets: Read and write).")
+        st["token_refreshed"] = (today - timedelta(days=RENEW_EVERY_DAYS - 1)).isoformat()   # try again tomorrow
+        return
+    os.environ["IG_ACCESS_TOKEN"] = new
+    st["token_refreshed"], st["token_expires"] = today.isoformat(), exp
+    print(f"  Instagram token renewed and saved (good until {exp}).")
+    token_ok(f"Renewed automatically on {today}; good until {exp}.")
 
 
 # --------------------------------------------------------------------- run --
@@ -1426,6 +1551,9 @@ def remote_state(st):
             for k, v in (remote.get("pending") or {}).items():
                 st["pending"].setdefault(k, v)
             st["log"] = list(dict.fromkeys((remote.get("log") or []) + st.get("log", [])))
+            for k in ("token_refreshed", "token_expires", "token_alerted"):
+                if (remote.get(k) or "") > (st.get(k) or ""):
+                    st[k] = remote[k]
     except Exception as e:  # noqa: BLE001
         print(f"  (couldn't read the state on main: {e})")
     return st
@@ -1436,6 +1564,10 @@ def one_pass(workdir):
         print("Instagram: IG secrets not set (or IG_LIVE=0) -- nothing to do. Run with IG_DRY_RUN=1 to test.")
         return
     st = remote_state(load_state())
+    try:
+        token_upkeep(st)
+    except Exception as e:  # noqa: BLE001
+        print(f"  (token upkeep failed: {e})")
     n = now_et()
     today = n.date()
     for lg in all_leagues():
