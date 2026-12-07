@@ -79,7 +79,7 @@ PREVIEW_UNTIL_BEFORE = timedelta(hours=1)
 FB_GRAPH = "https://graph.facebook.com/v25.0"
 IG_GRAPH = "https://graph.instagram.com"
 ANTHROPIC_URL = "https://api.anthropic.com/v1/messages"
-CAPTION_MODELS = ["claude-sonnet-4-5", "claude-haiku-4-5-20251001"]
+CAPTION_MODELS = ["claude-sonnet-5-5", "claude-haiku-4-5-20251001"]
 W, H = 1080, 1350
 
 ESPN = {"nfl": "football/nfl", "nba": "basketball/nba", "nhl": "hockey/nhl", "mlb": "baseball/mlb",

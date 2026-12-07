@@ -43,7 +43,7 @@ ESPN = {"nfl": "football/nfl", "nba": "basketball/nba", "nhl": "hockey/nhl", "ml
         "wcbb": "basketball/womens-college-basketball", "women": "basketball/womens-college-basketball",
         "intl": "soccer/fifa.friendly", "cfl": "football/cfl"}
 OUTDOOR_SPORTS = ("nfl", "mlb", "mls", "nwsl", "epl", "laliga", "seriea", "bundesliga", "ligue1", "eredivisie", "intl", "cfl")
-MODEL = "claude-sonnet-4-5"   # accurate with numbers; ~1-2 cents per preview
+MODEL = "claude-sonnet-5-5"   # accurate with numbers; was claude-sonnet-4-5 until it was retired 2026-11-30
 MAX_TOKENS = 900
 SITE_BLURB = {
     "cbb": ("The College Basketball Belt", "a lineal championship belt that has passed from team to team on the court "
