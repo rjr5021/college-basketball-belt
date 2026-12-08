@@ -31,7 +31,23 @@
   "2026-12-07 21:41 result cbb|Arizona|St. John's|2026-12-05 https://www.instagram.com/p/Dgq9Kg5l0mQ/",
   "2026-12-07 21:41 result wcbb|UCLA|Oregon|2026-12-06 https://www.instagram.com/p/Dgq9NI-l6nY/"
  ],
- "pending": {},
+ "pending": {
+  "cbb|St. John's|Wagner|2026-12-08": {
+   "belt_name": "The College Basketball Belt",
+   "date": "2026-12-08",
+   "defenses": 0,
+   "espn_id": "401920684",
+   "espn_path": "basketball/mens-college-basketball",
+   "game_no": 2551,
+   "holder": "St. John's",
+   "holder_short": "St. John's",
+   "lg": "cbb",
+   "opponent": "Wagner",
+   "opponent_short": "Wagner",
+   "reign_no": 8,
+   "since": "2026-12-05"
+  }
+ },
  "previews": [
   "wcbb|UCLA|UC Irvine|2026-11-05",
   "cbb|Michigan|UConn|2026-11-06",
