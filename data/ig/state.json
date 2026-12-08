@@ -92,5 +92,7 @@
   "wcbb|UCLA|St. John's|2026-11-24",
   "cbb|Arizona|Ole Miss|2026-11-25",
   "wcbb|UCLA|Pennsylvania|2026-11-29"
- ]
+ ],
+ "token_expires": "2027-02-05",
+ "token_refreshed": "2026-12-08"
 }
