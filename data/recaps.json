@@ -718,5 +718,77 @@
   ],
   "written": "2026-12-07",
   "model": "claude-sonnet-5-5"
+ },
+ "279|341|2026-12-08": {
+  "date": "2026-12-08",
+  "holder": "279",
+  "opponent": "341",
+  "outcome": "retained",
+  "headline": "St. John's Routs Wagner 85-55, Keeps College Basketball Belt",
+  "recap": [
+   "St. John's held onto the College Basketball Belt with an 85-55 win over Wagner at Carnesecca Arena. The Red Storm made the lineal title a defensive and offensive one-sided affair from the start, putting up 46 points in the first half to Wagner's 25.",
+   "Keyshawn Hall led St. John's with 20 points. Quinn Ellis handed out 8 assists, and Tounde Yessoufou grabbed 8 rebounds. The Red Storm scored another 39 in the second half and never let the Seahawks close the gap.",
+   "Wagner got 13 points from Kareem Watson, and Taj Bryant filled the stat sheet with 10 rebounds and 4 assists. Wagner scored 30 in the second half, but it was not enough to challenge the holder. The belt stays with St. John's, and the next challenger will have to try to take it from them."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Keyshawn Hall",
+    "line": "20"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Quinn Ellis",
+    "line": "8"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Tounde Yessoufou",
+    "line": "8"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Kareem Watson",
+    "line": "13"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Taj Bryant",
+    "line": "4"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Taj Bryant",
+    "line": "10"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "St. John's Red Storm",
+    "home_away": "home",
+    "periods": [
+     "46",
+     "39"
+    ],
+    "score": "85"
+   },
+   {
+    "team": "Wagner Seahawks",
+    "home_away": "away",
+    "periods": [
+     "25",
+     "30"
+    ],
+    "score": "55"
+   }
+  ],
+  "written": "2026-12-09",
+  "model": "claude-sonnet-5-5"
  }
 }
