@@ -1986,48 +1986,48 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401903562,2026-12-08,21:00,2027,regular,,final,Washington State,Eastern Washington,265,331,69,81,,Pac-12,Big Sky,,,Beasley Coliseum,Pullman,WA,
 401917745,2026-12-08,21:30,2027,regular,,final,Sacramento State,San Francisco,16,2539,53,64,,Big West,WCC,,,Hornet Pavilion,Sacramento,CA,
 401927109,2026-12-08,22:00,2027,regular,,final,USC,Grambling,30,2755,120,55,,Big Ten,SWAC,,,Galen Center,Los Angeles,CA,
-401906099,2026-12-09,11:00,2027,regular,,scheduled,North Carolina,Winthrop,153,2737,,,,ACC,Big South,,,Carmichael Arena,Chapel Hill,NC,
-401919328,2026-12-09,11:00,2027,regular,,scheduled,Saint Joseph's,Columbia,2603,171,,,,A10,Ivy,,,Michael J. Hagan '85 Arena,Philadelphia,PA,
-401929144,2026-12-09,11:00,2027,regular,,scheduled,Ball State,IU Indianapolis,2050,85,,,,MAC,Horizon,,,Worthen Arena,Muncie,IN,
-401929174,2026-12-09,11:00,2027,regular,,scheduled,Kent State,Hiram,2309,2274,,,,MAC,,,,M.A.C. Center,Kent,OH,
-401918471,2026-12-09,12:00,2027,regular,,scheduled,Baylor,Texas Southern,239,2640,,,,Big 12,SWAC,,,Foster Pavilion,Waco,TX,
-401913063,2026-12-09,13:00,2027,regular,,scheduled,Arizona,Southeast Missouri State,12,2546,,,,Big 12,OVC,,,McKale Center at ALKEME Arena,Tucson,AZ,
-401920011,2026-12-09,14:00,2027,regular,,scheduled,Southern Illinois,Little Rock,79,2031,,,,MVC,UAC,,,Banterra Center,Carbondale,IL,
-401916158,2026-12-09,16:00,2027,regular,,scheduled,BYU,Southern Utah,252,253,,,,Big 12,Big Sky,,,Marriott Center,Provo,UT,
-401917191,2026-12-09,16:30,2027,regular,,scheduled,Yale,Saint Peter's,43,2612,,,,Ivy,Metro,,,John J. Lee Amphitheater,New Haven,CT,
-401917746,2026-12-09,17:00,2027,regular,,scheduled,Saint Mary's,San Diego State,2608,21,,,,WCC,Pac-12,,,University Credit Union Pavilion,Moraga,CA,
-401918836,2026-12-09,17:00,2027,regular,,scheduled,Davidson,Vanderbilt,2166,238,,,,A10,SEC,,,John M. Belk Arena,Davidson,NC,
-401911666,2026-12-09,18:00,2027,regular,,scheduled,New Hampshire,Brown,160,225,,,,Am. East,Ivy,,,Lundholm Gymnasium,Durham,NH,
-401913770,2026-12-09,18:00,2027,regular,,scheduled,Maine,Fairfield,311,2217,,,1,Am. East,Metro,,,Portland Expo Center (ME),Portland,ME,
-401913819,2026-12-09,18:00,2027,regular,,scheduled,UMass Lowell,Dartmouth,2349,159,,,,Am. East,Ivy,,,Kennedy Family Athletic Complex,Lowell,MA,
-401915771,2026-12-09,18:00,2027,regular,,scheduled,Duquesne,Eastern Michigan,2184,2199,,,,A10,MAC,,,UPMC Cooper Fieldhouse,Pittsburgh,PA,
-401916010,2026-12-09,18:00,2027,regular,,scheduled,Virginia,American University,258,44,,,,ACC,Patriot,,,John Paul Jones Arena,Charlottesville,VA,
-401916021,2026-12-09,18:00,2027,regular,,scheduled,Virginia Tech,App State,259,2026,,,,ACC,Sun Belt,,,Cassell Coliseum,Blacksburg,VA,
-401919519,2026-12-09,18:00,2027,regular,,scheduled,Boston University,New Haven,104,2441,,,,Patriot,NEC,,,Case Gym,Boston,MA,
-401927042,2026-12-09,18:00,2027,regular,,scheduled,Presbyterian,Southern Wesleyan,2506,2576,,,,Big South,,,,Templeton Center,Clinton,SC,
-401929629,2026-12-09,18:00,2027,regular,,scheduled,Hofstra,Wilmington (DE),2275,7994,,,,CAA,,,,David S. Mack Sports and Exhibition Complex,Hempstead,NY,
-401918535,2026-12-09,18:30,2027,regular,,scheduled,Bellarmine,Austin Peay,91,2046,,,,Atlantic Sun,UAC,,,Knights Hall,Louisville,KY,
-401927079,2026-12-09,18:30,2027,regular,,scheduled,Michigan State,Milwaukee,127,270,,,,Big Ten,Horizon,,,Breslin Center,East Lansing,MI,
-401927084,2026-12-09,18:30,2027,regular,,scheduled,Ohio State,Grand Valley State,194,125,,,,Big Ten,,,,Schottenstein Center,Columbus,OH,
-401911744,2026-12-09,19:00,2027,regular,,scheduled,Notre Dame,UConn,87,41,,,,ACC,Big East,,,Purcell Pavilion,South Bend,IN,Jimmy V Women's Classic presented by Modelo
-401913742,2026-12-09,19:00,2027,regular,,scheduled,NC State,Jacksonville,152,294,,,,ACC,Atlantic Sun,,,Reynolds Coliseum,Raleigh,NC,
-401913794,2026-12-09,19:00,2027,regular,,scheduled,Fairleigh Dickinson,NJIT,161,2885,,,,NEC,Am. East,,,Bogota Savings Bank Center,Hackensack,NJ,
-401919428,2026-12-09,19:00,2027,regular,,scheduled,Long Island University,Coppin State,112358,2154,,,,NEC,MEAC,,,Brooklyn Athletic Center,Brooklyn,NY,
-401919706,2026-12-09,19:00,2027,regular,,scheduled,Eastern Illinois,Indiana State,2197,282,,,,OVC,MVC,,,Groniger Arena,Charleston,IL,
-401928017,2026-12-09,19:00,2027,regular,,scheduled,Oklahoma,SIU Edwardsville,201,2565,,,,SEC,OVC,,,Lloyd Noble Center,Norman,OK,
-401929033,2026-12-09,19:00,2027,regular,,scheduled,Indiana,Northern Kentucky,84,94,,,,Big Ten,Horizon,,,Simon Skjodt Assembly Hall,Bloomington,IN,
-401929117,2026-12-09,19:00,2027,regular,,scheduled,UNC Greensboro,Virginia Lynchburg,2430,3229,,,,SoCon,,,,Bodford Arena,Greensboro,NC,
-401915968,2026-12-09,19:30,2027,regular,,scheduled,Tulsa,SMU,202,2567,,,,American,ACC,,,Reynolds Center,Tulsa,OK,
-401918673,2026-12-09,19:30,2027,regular,,scheduled,McNeese,Louisiana,2377,309,,,,Southland,Sun Belt,,,Townsley Law Arena,Lake Charles,LA,
-401929024,2026-12-09,19:30,2027,regular,,scheduled,Green Bay,Wisconsin Stout,2739,2744,,,,Horizon,,,,Kress Center,Green Bay,WI,
-401916062,2026-12-09,20:00,2027,regular,,scheduled,Tulane,SE Louisiana,2655,2545,,,,American,Southland,,,Avron B. Fogelman Arena in the Devlin Fieldhouse,New Orleans,LA,
-401917936,2026-12-09,20:00,2027,regular,,scheduled,Iowa,Iowa State,2294,66,,,,Big Ten,Big 12,,,Carver-Hawkeye Arena,Iowa City,IA,Iowa Corn Cy-Hawk Series
-401918912,2026-12-09,20:00,2027,regular,,scheduled,Minnesota,Northern Iowa,135,2460,,,,Big Ten,MVC,,,The Barn by Blue Cross and Blue Shield of Minnesota,Minneapolis,MN,
-401920273,2026-12-09,20:00,2027,regular,,scheduled,Denver,Nevada,2172,2440,,,,WCC,Mountain West,,,Hamilton Gymnasium,Denver,CO,
-401923135,2026-12-09,20:00,2027,regular,,scheduled,Utah Valley,Utah State,3084,328,,,,Big West,Pac-12,,,UCCU Center,Orem,UT,
-401929332,2026-12-09,20:00,2027,regular,,scheduled,South Dakota State,Dakota State,2571,512,,,,Summit,,,,First Bank & Trust Arena,Brookings,SD,
-401918823,2026-12-09,20:30,2027,regular,,scheduled,Air Force,Kansas City,2005,140,,,,Mountain West,Summit,,,Clune Arena,Colorado Springs,CO,
-401925984,2026-12-09,20:30,2027,regular,,scheduled,Colorado State,South Carolina State,36,2569,,,,Pac-12,MEAC,,,Moby Arena,Fort Collins,CO,
+401906099,2026-12-09,11:00,2027,regular,,final,North Carolina,Winthrop,153,2737,88,53,,ACC,Big South,,,Carmichael Arena,Chapel Hill,NC,
+401919328,2026-12-09,11:00,2027,regular,,final,Saint Joseph's,Columbia,2603,171,60,62,,A10,Ivy,,,Michael J. Hagan '85 Arena,Philadelphia,PA,
+401929144,2026-12-09,11:00,2027,regular,,final,Ball State,IU Indianapolis,2050,85,78,56,,MAC,Horizon,,,Worthen Arena,Muncie,IN,
+401929174,2026-12-09,11:00,2027,regular,,final,Kent State,Hiram,2309,2274,109,39,,MAC,,,,M.A.C. Center,Kent,OH,
+401918471,2026-12-09,12:00,2027,regular,,final,Baylor,Texas Southern,239,2640,115,51,,Big 12,SWAC,,,Foster Pavilion,Waco,TX,
+401913063,2026-12-09,13:00,2027,regular,,final,Arizona,Southeast Missouri State,12,2546,82,50,,Big 12,OVC,,,McKale Center at ALKEME Arena,Tucson,AZ,
+401920011,2026-12-09,14:00,2027,regular,,final,Southern Illinois,Little Rock,79,2031,68,50,,MVC,UAC,,,Banterra Center,Carbondale,IL,
+401916158,2026-12-09,16:00,2027,regular,,final,BYU,Southern Utah,252,253,70,57,,Big 12,Big Sky,,,Marriott Center,Provo,UT,
+401917191,2026-12-09,16:30,2027,regular,,final,Yale,Saint Peter's,43,2612,72,56,,Ivy,Metro,,,John J. Lee Amphitheater,New Haven,CT,
+401917746,2026-12-09,17:00,2027,regular,,final,Saint Mary's,San Diego State,2608,21,59,87,,WCC,Pac-12,,,University Credit Union Pavilion,Moraga,CA,
+401918836,2026-12-09,17:00,2027,regular,,final,Davidson,Vanderbilt,2166,238,66,82,,A10,SEC,,,John M. Belk Arena,Davidson,NC,
+401911666,2026-12-09,18:00,2027,regular,,final,New Hampshire,Brown,160,225,70,62,,Am. East,Ivy,,,Lundholm Gymnasium,Durham,NH,
+401913770,2026-12-09,18:00,2027,regular,,final,Maine,Fairfield,311,2217,32,62,1,Am. East,Metro,,,Portland Expo Center (ME),Portland,ME,
+401913819,2026-12-09,18:00,2027,regular,,final,UMass Lowell,Dartmouth,2349,159,52,51,,Am. East,Ivy,,,Kennedy Family Athletic Complex,Lowell,MA,
+401915771,2026-12-09,18:00,2027,regular,,final,Duquesne,Eastern Michigan,2184,2199,75,69,,A10,MAC,,,UPMC Cooper Fieldhouse,Pittsburgh,PA,
+401916010,2026-12-09,18:00,2027,regular,,final,Virginia,American University,258,44,98,50,,ACC,Patriot,,,John Paul Jones Arena,Charlottesville,VA,
+401916021,2026-12-09,18:00,2027,regular,,final,Virginia Tech,App State,259,2026,96,50,,ACC,Sun Belt,,,Cassell Coliseum,Blacksburg,VA,
+401919519,2026-12-09,18:00,2027,regular,,final,Boston University,New Haven,104,2441,61,53,,Patriot,NEC,,,Case Gym,Boston,MA,
+401927042,2026-12-09,18:00,2027,regular,,final,Presbyterian,Southern Wesleyan,2506,2576,80,40,,Big South,,,,Templeton Center,Clinton,SC,
+401929629,2026-12-09,18:00,2027,regular,,final,Hofstra,Wilmington (DE),2275,7994,76,40,,CAA,,,,David S. Mack Sports and Exhibition Complex,Hempstead,NY,
+401927079,2026-12-09,18:30,2027,regular,,final,Michigan State,Milwaukee,127,270,86,28,,Big Ten,Horizon,,,Breslin Center,East Lansing,MI,
+401927084,2026-12-09,18:30,2027,regular,,final,Ohio State,Grand Valley State,194,125,93,57,,Big Ten,,,,Schottenstein Center,Columbus,OH,
+401911744,2026-12-09,19:00,2027,regular,,final,Notre Dame,UConn,87,41,74,70,,ACC,Big East,,,Purcell Pavilion,South Bend,IN,Jimmy V Women's Classic presented by Modelo
+401913742,2026-12-09,19:00,2027,regular,,final,NC State,Jacksonville,152,294,86,50,,ACC,Atlantic Sun,,,Reynolds Coliseum,Raleigh,NC,
+401913794,2026-12-09,19:00,2027,regular,,final,Fairleigh Dickinson,NJIT,161,2885,46,48,,NEC,Am. East,,,Bogota Savings Bank Center,Hackensack,NJ,
+401919428,2026-12-09,19:00,2027,regular,,final,Long Island University,Coppin State,112358,2154,61,63,,NEC,MEAC,,,Brooklyn Athletic Center,Brooklyn,NY,
+401919706,2026-12-09,19:00,2027,regular,,final,Eastern Illinois,Indiana State,2197,282,76,50,,OVC,MVC,,,Groniger Arena,Charleston,IL,
+401928017,2026-12-09,19:00,2027,regular,,final,Oklahoma,SIU Edwardsville,201,2565,99,43,,SEC,OVC,,,Lloyd Noble Center,Norman,OK,
+401929033,2026-12-09,19:00,2027,regular,,final,Indiana,Northern Kentucky,84,94,74,29,,Big Ten,Horizon,,,Simon Skjodt Assembly Hall,Bloomington,IN,
+401929117,2026-12-09,19:00,2027,regular,,final,UNC Greensboro,Virginia Lynchburg,2430,3229,80,36,,SoCon,,,,Bodford Arena,Greensboro,NC,
+401915968,2026-12-09,19:30,2027,regular,,final,Tulsa,SMU,202,2567,74,55,,American,ACC,,,Reynolds Center,Tulsa,OK,
+401918535,2026-12-09,19:30,2027,regular,,final,Bellarmine,Austin Peay,91,2046,34,68,,Atlantic Sun,UAC,,,Knights Hall,Louisville,KY,
+401918673,2026-12-09,19:30,2027,regular,,final,McNeese,Louisiana,2377,309,73,76,,Southland,Sun Belt,,,Townsley Law Arena,Lake Charles,LA,
+401929024,2026-12-09,19:30,2027,regular,,final,Green Bay,Wisconsin Stout,2739,2744,100,44,,Horizon,,,,Kress Center,Green Bay,WI,
+401916062,2026-12-09,20:00,2027,regular,,final,Tulane,SE Louisiana,2655,2545,65,49,,American,Southland,,,Avron B. Fogelman Arena in the Devlin Fieldhouse,New Orleans,LA,
+401917936,2026-12-09,20:00,2027,regular,,final,Iowa,Iowa State,2294,66,65,51,,Big Ten,Big 12,,,Carver-Hawkeye Arena,Iowa City,IA,Iowa Corn Cy-Hawk Series
+401918912,2026-12-09,20:00,2027,regular,,final,Minnesota,Northern Iowa,135,2460,84,46,,Big Ten,MVC,,,The Barn by Blue Cross and Blue Shield of Minnesota,Minneapolis,MN,
+401920273,2026-12-09,20:00,2027,regular,,final,Denver,Nevada,2172,2440,64,52,,WCC,Mountain West,,,Hamilton Gymnasium,Denver,CO,
+401923135,2026-12-09,20:00,2027,regular,,final,Utah Valley,Utah State,3084,328,63,53,,Big West,Pac-12,,,UCCU Center,Orem,UT,
+401929332,2026-12-09,20:00,2027,regular,,final,South Dakota State,Dakota State,2571,512,106,41,,Summit,,,,First Bank & Trust Arena,Brookings,SD,
+401918823,2026-12-09,20:30,2027,regular,,final,Air Force,Kansas City,2005,140,67,60,,Mountain West,Summit,,,Clune Arena,Colorado Springs,CO,
+401925984,2026-12-09,20:30,2027,regular,,final,Colorado State,South Carolina State,36,2569,74,60,,Pac-12,MEAC,,,Moby Arena,Fort Collins,CO,
 401906086,2026-12-09,21:00,2027,regular,,scheduled,Kentucky,Louisville,96,97,,,,SEC,ACC,,,Rupp Arena,Lexington,KY,
 401921583,2026-12-09,21:00,2027,regular,,scheduled,California Baptist,Pepperdine,2856,2492,,,,Big West,WCC,,,Dale E. and Sarah Ann Fowler Events Center,Riverside,CA,
 401926981,2026-12-09,21:00,2027,regular,,scheduled,Long Beach State,Idaho,299,70,,,,Big West,Big Sky,,,LBS Financial Credit Union Pyramid,Long Beach,CA,
@@ -2322,6 +2322,7 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401922661,2026-12-17,18:00,2027,regular,,scheduled,Houston Christian,Nicholls,2277,2447,,,,Southland,Southland,,,Sharp Gymnasium,Houston,TX,
 401923122,2026-12-17,18:00,2027,regular,,scheduled,Lafayette,Penn State Brandywine,322,131806,,,,Patriot,,,,Kirby Sports Center,Easton,PA,
 401929063,2026-12-17,18:00,2027,regular,,scheduled,Oklahoma,Southern,201,2582,,,,SEC,SWAC,,,Lloyd Noble Center,Norman,OK,
+401940406,2026-12-17,18:00,2027,regular,,scheduled,Central Arkansas,Lyon,2110,2358,,,,UAC,,,,Farris Center,Conway,AR,
 401926056,2026-12-17,18:30,2027,regular,,scheduled,Temple,Cheyney (PA),218,2129,,,,American,,,,Liacouras Center,Philadelphia,PA,
 401929013,2026-12-17,18:30,2027,regular,,scheduled,Furman,Bob Jones,231,109546,,,,SoCon,,,,Timmons Arena,Greenville,SC,
 401931636,2026-12-17,18:30,2027,regular,,scheduled,Florida A&M,Thomas,50,2645,,,,SWAC,,,,Al Lawson Center,Tallahassee,FL,
@@ -5145,7 +5146,7 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401923010,2027-02-18,19:00,2027,regular,,scheduled,Houston Christian,East Texas A&M,2277,2837,,,,Southland,Southland,,,Sharp Gymnasium,Houston,TX,
 401923096,2027-02-18,19:00,2027,regular,,scheduled,St. John's,Butler,2599,2086,,,,Big East,Big East,,,Carnesecca Arena,Queens,NY,
 401923099,2027-02-18,19:00,2027,regular,,scheduled,Georgetown,UConn,46,41,,,,Big East,Big East,,,McDonough Arena,Washington,DC,
-401927483,2027-02-18,19:00,2027,regular,,scheduled,Prairie View A&M,Arkansas-Pine Bluff,2504,2029,,,,SWAC,SWAC,,,William J. Nicks Building,Prairie View,TX,
+401927483,2027-02-18,19:00,2027,regular,,scheduled,Prairie View A&M,Mississippi Valley State,2504,2400,,,,SWAC,SWAC,,,William J. Nicks Building,Prairie View,TX,
 401905579,2027-02-18,19:30,2027,regular,,scheduled,Middle Tennessee,Missouri State,2393,2623,,,,CUSA,CUSA,,,Murphy Center,Murfreesboro,TN,
 401912174,2027-02-18,19:30,2027,regular,,scheduled,UL Monroe,South Alabama,2433,6,,,,Sun Belt,Sun Belt,,,b1Bank Fant Coliseum,Monroe,LA,
 401919406,2027-02-18,19:30,2027,regular,,scheduled,Southeast Missouri State,Lindenwood,2546,2815,,,,OVC,OVC,,,Show Me Center,Cape Girardeau,MO,
@@ -5304,8 +5305,9 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401921514,2027-02-20,17:00,2027,regular,,scheduled,Cal State Bakersfield,Cal State Northridge,2934,2463,,,,Big West,Big West,,,Icardo Center,Bakersfield,CA,
 401921539,2027-02-20,17:00,2027,regular,,scheduled,Cal State Fullerton,Long Beach State,2239,299,,,,Big West,Big West,,,Titan Gym,Fullerton,CA,
 401922841,2027-02-20,17:00,2027,regular,,scheduled,Houston Christian,Northwestern State,2277,2466,,,,Southland,Southland,,,Sharp Gymnasium,Houston,TX,
-401923430,2027-02-20,17:00,2027,regular,,scheduled,Prairie View A&M,Mississippi Valley State,2504,2400,,,,SWAC,SWAC,,,William J. Nicks Building,Prairie View,TX,
+401923430,2027-02-20,17:00,2027,regular,,scheduled,Prairie View A&M,Arkansas-Pine Bluff,2504,2029,,,,SWAC,SWAC,,,William J. Nicks Building,Prairie View,TX,
 401928258,2027-02-20,17:00,2027,regular,,scheduled,Gonzaga,Boise State,2250,68,,,,Pac-12,Pac-12,,,McCarthey Athletic Center,Spokane,WA,
+401923356,2027-02-20,18:30,2027,regular,,scheduled,Texas Southern,Mississippi Valley State,2640,2400,,,,SWAC,SWAC,,,H&PE Arena,Houston,TX,
 401917849,2027-02-20,19:00,2027,regular,,scheduled,Pacific,Denver,279,2172,,,,WCC,WCC,,,Alex G. Spanos Center,Stockton,CA,
 401920487,2027-02-20,19:00,2027,regular,,scheduled,UC Davis,New Mexico,302,167,,,,Mountain West,Mountain West,,,University Credit Union Center,Davis,CA,
 401928973,2027-02-20,19:00,2027,regular,,scheduled,Saint Louis,Davidson,139,2166,,,,A10,A10,,,Chaifetz Arena,St. Louis,MO,
@@ -5740,6 +5742,7 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401928297,2027-03-03,21:00,2027,regular,,scheduled,Fresno State,Oregon State,278,204,,,,Pac-12,Pac-12,,,Save Mart Center,Fresno,CA,
 401928579,2027-03-03,21:00,2027,regular,,scheduled,Washington State,Utah State,265,328,,,,Pac-12,Pac-12,,,Beasley Coliseum,Pullman,WA,
 401927482,2027-03-04,,2027,regular,,scheduled,Prairie View A&M,Texas Southern,2504,2640,,,,SWAC,SWAC,,,William J. Nicks Building,Prairie View,TX,
+401940156,2027-03-04,17:00,2027,regular,,scheduled,Prairie View A&M,Texas Southern,2504,2640,,,,SWAC,SWAC,,,William J. Nicks Building,Prairie View,TX,
 401918607,2027-03-04,17:30,2027,regular,,scheduled,Bethune-Cookman,Florida A&M,2065,50,,,,SWAC,SWAC,,,Moore Gymnasium (FL),Daytona Beach,FL,
 401919613,2027-03-04,17:30,2027,regular,,scheduled,Coppin State,Morgan State,2154,2415,,,,MEAC,MEAC,,,Physical Education Complex,Baltimore,MD,
 401919642,2027-03-04,17:30,2027,regular,,scheduled,Delaware State,Maryland Eastern Shore,2169,2379,,,,MEAC,MEAC,,,Memorial Hall (DE),Dover,DE,
@@ -5809,4 +5812,78 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401921518,2027-03-06,17:00,2027,regular,,scheduled,UC Irvine,Cal State Bakersfield,300,2934,,,,Big West,Big West,,,Bren Events Center,Irvine,CA,
 401921567,2027-03-06,19:00,2027,regular,,scheduled,UC San Diego,Cal State Northridge,28,2463,,,,Big West,Big West,,,LionTree Arena,San Diego,CA,
 401928310,2027-03-06,22:00,2027,regular,,scheduled,Gonzaga,Washington State,2250,265,,,,Pac-12,Pac-12,,,McCarthey Athletic Center,Spokane,WA,
-401923356,2027-03-20,18:30,2027,postseason,,scheduled,Texas Southern,Mississippi Valley State,2640,2400,,,,SWAC,SWAC,,,H&PE Arena,Houston,TX,
+401940176,2027-03-17,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,1,,,,,,,,NCAA Women's Basketball Championship - Opening Round
+401940177,2027-03-17,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,1,,,,,,,,NCAA Women's Basketball Championship - Opening Round
+401940178,2027-03-17,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,1,,,,,,,,NCAA Women's Basketball Championship - Opening Round
+401940179,2027-03-17,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,1,,,,,,,,NCAA Women's Basketball Championship - Opening Round
+401940180,2027-03-17,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,1,,,,,,,,NCAA Women's Basketball Championship - Opening Round
+401940181,2027-03-17,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,1,,,,,,,,NCAA Women's Basketball Championship - Opening Round
+401940182,2027-03-18,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,1,,,,,,,,NCAA Women's Basketball Championship - Opening Round
+401940183,2027-03-18,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,1,,,,,,,,NCAA Women's Basketball Championship - Opening Round
+401940184,2027-03-18,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,1,,,,,,,,NCAA Women's Basketball Championship - Opening Round
+401940185,2027-03-18,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,1,,,,,,,,NCAA Women's Basketball Championship - Opening Round
+401940186,2027-03-18,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,1,,,,,,,,NCAA Women's Basketball Championship - Opening Round
+401940187,2027-03-18,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,1,,,,,,,,NCAA Women's Basketball Championship - Opening Round
+401940174,2027-03-19,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940175,2027-03-19,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940188,2027-03-19,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940196,2027-03-19,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940197,2027-03-19,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940198,2027-03-19,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940200,2027-03-19,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940202,2027-03-19,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940204,2027-03-19,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940206,2027-03-19,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940207,2027-03-19,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940209,2027-03-19,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940211,2027-03-19,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940213,2027-03-19,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940215,2027-03-19,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940216,2027-03-19,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940223,2027-03-20,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940226,2027-03-20,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940227,2027-03-20,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940229,2027-03-20,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940231,2027-03-20,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940232,2027-03-20,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940233,2027-03-20,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940234,2027-03-20,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940235,2027-03-20,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940236,2027-03-20,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940237,2027-03-20,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940238,2027-03-20,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940239,2027-03-20,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940241,2027-03-20,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940243,2027-03-20,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940245,2027-03-20,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 1st Round
+401940250,2027-03-21,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 2nd Round
+401940254,2027-03-21,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 2nd Round
+401940257,2027-03-21,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 2nd Round
+401940259,2027-03-21,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 2nd Round
+401940261,2027-03-21,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 2nd Round
+401940262,2027-03-21,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 2nd Round
+401940265,2027-03-21,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 2nd Round
+401940267,2027-03-21,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 2nd Round
+401940272,2027-03-22,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 2nd Round
+401940274,2027-03-22,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 2nd Round
+401940275,2027-03-22,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 2nd Round
+401940278,2027-03-22,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 2nd Round
+401940281,2027-03-22,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 2nd Round
+401940283,2027-03-22,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 2nd Round
+401940285,2027-03-22,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 2nd Round
+401940288,2027-03-22,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,,,,,,,,,NCAA Women's Basketball Championship - 2nd Round
+401940289,2027-03-26,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,1,,,,,,,,NCAA Women's Basketball Championship - Sweet 16
+401940290,2027-03-26,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,1,,,,,,,,NCAA Women's Basketball Championship - Sweet 16
+401940291,2027-03-26,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,1,,,,,,,,NCAA Women's Basketball Championship - Sweet 16
+401940292,2027-03-26,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,1,,,,,,,,NCAA Women's Basketball Championship - Sweet 16
+401940293,2027-03-27,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,1,,,,,,,,NCAA Women's Basketball Championship - Sweet 16
+401940294,2027-03-27,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,1,,,,,,,,NCAA Women's Basketball Championship - Sweet 16
+401940295,2027-03-27,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,1,,,,,,,,NCAA Women's Basketball Championship - Sweet 16
+401940296,2027-03-27,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,1,,,,,,,,NCAA Women's Basketball Championship - Sweet 16
+401940301,2027-03-28,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,1,,,,,,,,NCAA Women's Basketball Championship - Elite 8
+401940303,2027-03-28,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,1,,,,,,,,NCAA Women's Basketball Championship - Elite 8
+401940304,2027-03-29,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,1,,,,,,,,NCAA Women's Basketball Championship - Elite 8
+401940305,2027-03-29,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,1,,,,,,,,NCAA Women's Basketball Championship - Elite 8
+401940306,2027-04-02,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,1,,,,,Nationwide Arena,Columbus,OH,NCAA Women's Basketball Championship - Final Four
+401940307,2027-04-02,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,1,,,,,Nationwide Arena,Columbus,OH,NCAA Women's Basketball Championship - Final Four
+401940308,2027-04-04,,2027,postseason,NCAA,scheduled,TBD,TBD,-1,-2,,,1,,,,,Nationwide Arena,Columbus,OH,NCAA Women's Basketball Championship - National Championship
