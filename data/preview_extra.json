@@ -1,51 +1,51 @@
 {
- "key": "279|5|2026-12-12",
- "updated": "2026-12-08T23:45Z",
- "start_utc": "2026-12-12T20:30Z",
+ "key": "279|65|2026-12-19",
+ "updated": "2026-12-12T22:41Z",
+ "start_utc": "2026-12-20T01:30Z",
  "espn": {
-  "event_id": "401906765",
-  "start_utc": "2026-12-12T20:30Z",
+  "event_id": "401920466",
+  "start_utc": "2026-12-20T01:30Z",
   "state": "pre",
   "tv": [
-   "ESPN"
+   "Peacock"
   ],
   "odds": null,
   "teams": {
-   "5": {
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
-    "abbr": "ALA",
-    "record": "6-3",
-    "rank": null,
-    "home_away": "home"
-   },
    "279": {
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2599.png",
     "abbr": "SJU",
-    "record": "9-1",
+    "record": "10-1",
     "rank": 7,
+    "home_away": "home"
+   },
+   "65": {
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/305.png",
+    "abbr": "DEP",
+    "record": "8-2",
+    "rank": null,
     "home_away": "away"
    }
   },
   "venue": {
-   "name": "Legacy Arena at BJCC",
-   "city": "Birmingham",
-   "state": "AL",
+   "name": "Madison Square Garden",
+   "city": "New York",
+   "state": "NY",
    "indoor": true
   }
  },
  "weather": null,
  "ai": {
-  "overview": "St. John's brings the belt into a neutral-site game against Alabama on 2026-12-12, carrying a 9-1 record. Alabama is 6-3 and has held the belt 7 times before, but the two teams have never met with the belt on the line. St. John's has defended the belt 0 times in this reign, so this is its first defense.",
+  "overview": "St. John's puts the belt on the line at home against DePaul on December 19, 2026. The Red Storm come in at 10-1 and have defended the belt 1 time in this reign, while DePaul, at 8-2, is chasing a belt it has held 3 times before. A win for the visitors would send the title to Chicago.",
   "key_matchups": [
-   "St. John's recent win streak of 3 games against Alabama's slide of 2 straight losses, the latest a L 68\u2013101 at Miami",
-   "Alabama's high-scoring offense (W 104\u201391 vs Kansas State, W 109\u201391 vs Kennesaw State) against a St. John's team that held Columbia to 57 in a 92\u201357 win",
-   "The rematch of 2025-11-08, when Alabama won 103\u201396 over St. John's"
+   "St. John's recent form against DePaul's inconsistency: the Red Storm have won their last 4 games, while DePaul have won their last 1 after a 57\u201361 loss to SMU.",
+   "The head-to-head history: St. John's lead the series 35-18 and won the last meeting 68-56 on 2026-02-03.",
+   "Scoring balance: St. John's scored 85 against Wagner and 92 against Columbia, while DePaul held Maine to 52 in its last game."
   ],
-  "betting_angles": "St. John's has the better form, with 3 straight wins and a 9-1 record, while Alabama has lost 2 in a row and is 6-3. Our Elo model makes St. John's the favorite. The head-to-head leans Alabama at 3 wins to 2, including the 103\u201396 win on 2025-11-08, so the history offers some resistance to the form picture.",
+  "betting_angles": "St. John's form is strong, with a 10-1 record and wins in each of its last 4 games, including 64\u201362 over Arizona. The head-to-head history also leans their way, as they have won the last 5 meetings listed, each by double digits. Our Elo model makes St. John's a clear favorite, though DePaul's 8-2 record suggests it is no pushover.",
   "predicted_winner": "St. John's",
-  "predicted_score": "St. John's 88, Alabama 82",
-  "prediction_writeup": "St. John's is the pick, mainly on form and the Elo edge. It has won 3 straight, including a 64\u201362 win over Arizona, and its only loss this season came 90\u201393 against Louisville. Alabama's offense can put up points, but it just lost 68\u2013101 at Miami and 81\u201387 vs Miami. Alabama beat St. John's 103\u201396 last November, so an upset is very possible. We still expect St. John's to hold the belt in its first defense.",
-  "written": "2026-12-08",
+  "predicted_score": "St. John's 79, DePaul 66",
+  "prediction_writeup": "St. John's looks like the right pick here. They are 10-1 and have won their last 4 games, including an 85\u201355 win over Wagner in their most recent outing. They have also dominated this series, leading 35-18 all-time and winning the last meeting 68-56. DePaul has shown it can score, with 102 against North Alabama, but its 57\u201361 loss to SMU and 64\u201371 loss to Pittsburgh show it can be held down. Expect St. John's to defend the belt at home with a comfortable margin.",
+  "written": "2026-12-12",
   "model": "claude-sonnet-5-5",
   "factcheck": {
    "attempts": 1,
