@@ -684,5 +684,81 @@
   ],
   "written": "2026-12-07",
   "model": "claude-sonnet-5-5"
+ },
+ "26|2934|2026-12-11": {
+  "date": "2026-12-11",
+  "holder": "26",
+  "opponent": "2934",
+  "outcome": "retained",
+  "headline": "UCLA Routs Cal State Bakersfield 85-40 at Pauley, Keeps the Belt",
+  "recap": [
+   "UCLA took the Women's College Basketball Belt into Pauley Pavilion and left no doubt about keeping it, beating Cal State Bakersfield 85-40. The Bruins jumped out with 20 points in the first quarter while holding the Roadrunners to 5, and the game never got close.",
+   "UCLA poured on 27 points in the second quarter and 26 in the third to build a huge lead, then coasted home with 12 in the fourth. KK Bransford led the way with 20 points, and Donovyn Hunter filled the stat sheet with 7 assists and 11 rebounds. Cal State Bakersfield scored 12, 15 and 8 in the final three quarters and could not find a way back in.",
+   "For Bakersfield, Elizabeth Johnson had 14 points and 10 rebounds, and Madison Johnson dished out 3 assists, but it was not enough to challenge the champions. The belt stays with UCLA, and the next team in line will have to take it from the Bruins."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "KK Bransford",
+    "line": "20"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Donovyn Hunter",
+    "line": "7"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Donovyn Hunter",
+    "line": "11"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Elizabeth Johnson",
+    "line": "14"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Madison Johnson",
+    "line": "3"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Elizabeth Johnson",
+    "line": "10"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "UCLA Bruins",
+    "home_away": "home",
+    "periods": [
+     "20",
+     "27",
+     "26",
+     "12"
+    ],
+    "score": "85"
+   },
+   {
+    "team": "Cal State Bakersfield Roadrunners",
+    "home_away": "away",
+    "periods": [
+     "5",
+     "12",
+     "15",
+     "8"
+    ],
+    "score": "40"
+   }
+  ],
+  "written": "2026-12-12",
+  "model": "claude-sonnet-5-5"
  }
 }
