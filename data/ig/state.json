@@ -33,6 +33,21 @@
   "2026-12-09 03:09 result cbb|St. John's|Wagner|2026-12-08 https://www.instagram.com/p/DguHdRHFbkF/"
  ],
  "pending": {
+  "cbb|St. John's|Alabama|2026-12-12": {
+   "belt_name": "The College Basketball Belt",
+   "date": "2026-12-12",
+   "defenses": 1,
+   "espn_id": "401906765",
+   "espn_path": "basketball/mens-college-basketball",
+   "game_no": 2552,
+   "holder": "St. John's",
+   "holder_short": "St. John's",
+   "lg": "cbb",
+   "opponent": "Alabama",
+   "opponent_short": "Alabama",
+   "reign_no": 8,
+   "since": "2026-12-05"
+  },
   "wcbb|UCLA|Cal State Bakersfield|2026-12-11": {
    "belt_name": "The Women's College Basketball Belt",
    "date": "2026-12-11",
