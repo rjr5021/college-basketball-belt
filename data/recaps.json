@@ -790,5 +790,77 @@
   ],
   "written": "2026-12-09",
   "model": "claude-sonnet-5-5"
+ },
+ "279|5|2026-12-12": {
+  "date": "2026-12-12",
+  "holder": "279",
+  "opponent": "5",
+  "outcome": "changed",
+  "headline": "Alabama Beats St. John's 90-83, Takes the Belt",
+  "recap": [
+   "Alabama took the College Basketball Belt with a 90-83 win over St. John's at Legacy Arena at BJCC, a neutral-site game with the lineal title on the line. The Crimson Tide beat the holder on the court, so the belt changes hands.",
+   "Alabama led 43-36 at halftime and then matched St. John's scoring in the second half, 47-47. That left the seven-point margin from the first half as the final gap. Keyshawn Hall led all scorers with 40 points, and Aden Holloway added 30. Quinn Ellis had 6 assists, Ruben Prey grabbed 11 rebounds, and Drew Fielder pulled down 9.",
+   "The belt now goes to Alabama, the newest link in the chain that began with Kentucky, the 1949 NCAA champion. St. John's gives up the title, and anyone who wants it will have to beat the Crimson Tide."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Aden Holloway",
+    "line": "30"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Aden Holloway",
+    "line": "3"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Drew Fielder",
+    "line": "9"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Keyshawn Hall",
+    "line": "40"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Quinn Ellis",
+    "line": "6"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Ruben Prey",
+    "line": "11"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Alabama Crimson Tide",
+    "home_away": "home",
+    "periods": [
+     "43",
+     "47"
+    ],
+    "score": "90"
+   },
+   {
+    "team": "St. John's Red Storm",
+    "home_away": "away",
+    "periods": [
+     "36",
+     "47"
+    ],
+    "score": "83"
+   }
+  ],
+  "written": "2026-12-13",
+  "model": "claude-sonnet-5-5"
  }
 }
