@@ -14214,6 +14214,24 @@
   "logos": null
  },
  {
+  "id": 1582,
+  "sourceId": "131614",
+  "school": "Bryant & Stratton-Syracuse",
+  "mascot": "Bobcats",
+  "abbreviation": "B&SS",
+  "displayName": "Bryant & Stratton-Syracuse Bobcats",
+  "shortDisplayName": "Bryant Str-Syr",
+  "primaryColor": null,
+  "secondaryColor": null,
+  "currentVenueId": null,
+  "currentVenue": null,
+  "currentCity": null,
+  "currentState": null,
+  "conferenceId": null,
+  "conference": null,
+  "logos": null
+ },
+ {
   "id": 1100,
   "sourceId": "173",
   "school": "Hartwick",
@@ -18369,7 +18387,7 @@
  },
  {
   "id": 1561,
-  "sourceId": "131640",
+  "sourceId": "124686",
   "school": "Penn State Berks",
   "mascot": "Nittany Lions",
   "abbreviation": "PSBK",
