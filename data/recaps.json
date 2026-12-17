@@ -862,5 +862,77 @@
   ],
   "written": "2026-12-13",
   "model": "claude-sonnet-5-5"
+ },
+ "5|271|2026-12-16": {
+  "date": "2026-12-16",
+  "holder": "5",
+  "opponent": "271",
+  "outcome": "retained",
+  "headline": "Alabama Beats South Florida 102-91, Keeps the College Basketball Belt",
+  "recap": [
+   "Alabama held onto the College Basketball Belt with a 102-91 win over South Florida at the Yuengling Center. The Crimson Tide led 42-36 at halftime and outscored the Bulls 60-55 in the second half to close it out.",
+   "Zayden High had a big night with 25 points, 11 rebounds and 5 assists. Drew Fielder added 24 points, Amari Allen led all playmakers with 7 assists, and Qayden Samuels grabbed 11 rebounds.",
+   "The belt stays with Alabama, and South Florida's attempt to take the title from the holder falls short. The Crimson Tide will carry it into their next defense."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Zayden High",
+    "line": "25"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Zayden High",
+    "line": "5"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Zayden High",
+    "line": "11"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Drew Fielder",
+    "line": "24"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Amari Allen",
+    "line": "7"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Qayden Samuels",
+    "line": "11"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "South Florida Bulls",
+    "home_away": "home",
+    "periods": [
+     "36",
+     "55"
+    ],
+    "score": "91"
+   },
+   {
+    "team": "Alabama Crimson Tide",
+    "home_away": "away",
+    "periods": [
+     "42",
+     "60"
+    ],
+    "score": "102"
+   }
+  ],
+  "written": "2026-12-17",
+  "model": "claude-sonnet-5-5"
  }
 }

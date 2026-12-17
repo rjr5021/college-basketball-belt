@@ -760,5 +760,82 @@
   ],
   "written": "2026-12-12",
   "model": "claude-sonnet-5-5"
+ },
+ "26|150|2026-12-16": {
+  "date": "2026-12-16",
+  "holder": "26",
+  "opponent": "150",
+  "outcome": "changed",
+  "headline": "Duke Beats UCLA 65-56 and Takes the Women's College Basketball Belt",
+  "recap": [
+   "Duke took the belt from UCLA with a 65-56 win at a neutral site, the Mortgage Matchup Center. The Blue Devils jumped out fast, scoring 20 in the first quarter against UCLA's 13 and adding another 20 in the second while the Bruins managed 8. That put Duke in command by halftime, 40-21.",
+   "UCLA fought back in the second half. The Bruins outscored Duke 15-7 in the third and 20-18 in the fourth, but the early deficit was too big to close.",
+   "Donovyn Hunter led the scoring with 21 points. Aaliyah Crump added 19 points and 4 assists, and Arianna Roberson pulled down 11 rebounds. For UCLA, Elina Aarnisalo grabbed 7 rebounds and Sienna Betts had 4 assists.",
+   "The belt, which has changed hands on the court since Texas won the 1986 NCAA title, now goes to Duke. The next team to beat the Blue Devils will take it."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Donovyn Hunter",
+    "line": "21"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Sienna Betts",
+    "line": "4"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Elina Aarnisalo",
+    "line": "7"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Aaliyah Crump",
+    "line": "19"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Aaliyah Crump",
+    "line": "4"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Arianna Roberson",
+    "line": "11"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "UCLA Bruins",
+    "home_away": "home",
+    "periods": [
+     "13",
+     "8",
+     "15",
+     "20"
+    ],
+    "score": "56"
+   },
+   {
+    "team": "Duke Blue Devils",
+    "home_away": "away",
+    "periods": [
+     "20",
+     "20",
+     "7",
+     "18"
+    ],
+    "score": "65"
+   }
+  ],
+  "written": "2026-12-17",
+  "model": "claude-sonnet-5-5"
  }
 }

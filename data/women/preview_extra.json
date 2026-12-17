@@ -1,28 +1,28 @@
 {
- "key": "26|2579|2026-12-19",
- "updated": "2026-12-17T01:54Z",
- "start_utc": "2026-12-20T01:30Z",
+ "key": "150|251|2026-12-19",
+ "updated": "2026-12-17T10:29Z",
+ "start_utc": "2026-12-19T23:00Z",
  "espn": {
-  "event_id": "401915936",
-  "start_utc": "2026-12-20T01:30Z",
+  "event_id": "401915935",
+  "start_utc": "2026-12-19T23:00Z",
   "state": "pre",
   "tv": [
-   "ESPN"
+   "ESPN2"
   ],
   "odds": null,
   "teams": {
-   "26": {
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
-    "abbr": "UCLA",
-    "record": "10-0",
-    "rank": 10,
+   "150": {
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
+    "abbr": "DUKE",
+    "record": "7-3",
+    "rank": 16,
     "home_away": "home"
    },
-   "2579": {
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
-    "abbr": "SC",
-    "record": "12-0",
-    "rank": 1,
+   "251": {
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+    "abbr": "TEX",
+    "record": "13-0",
+    "rank": 3,
     "home_away": "away"
    }
   },
@@ -35,20 +35,20 @@
  },
  "weather": null,
  "ai": {
-  "overview": "Unbeaten UCLA put the belt on the line against unbeaten South Carolina at a neutral site on 2026-12-19. UCLA are 10-0 and have defended the belt 10 times in this reign, while South Carolina are 12-0 and have held the belt 7 times before. One undefeated record will take a hit, and the belt goes with it.",
+  "overview": "Duke arrive as belt holders but have yet to defend the belt in this reign, and they now face a Texas team that began the lineage as the 1986 NCAA champion. Texas are 13-0 and Duke are 7-3, so the belt is in real danger of heading back to Austin. This is the first time the two have met with the belt on the line.",
   "key_matchups": [
-   "UCLA's 79-51 win on 2026-04-05 against South Carolina's 12-0 start: does the most recent meeting set the tone again?",
-   "South Carolina's scoring binge, with 116-49 over Wofford, 109-41 over Alabama A&M and 119-38 over Tennessee State, against a UCLA team that won 90-80 at Tennessee and 81-70 at Oregon.",
-   "Head-to-head history: South Carolina lead 4-2 all-time, but UCLA won the last two meetings, 79-51 and 77-62."
+   "Duke's recent form is uneven: a 65-56 win at UCLA followed losses of 64-69 vs Virginia Tech and 65-77 vs South Carolina, so which version shows up matters.",
+   "Texas have scored 99, 102 and 104 in recent wins, so can Duke slow a team that has won its last 5 games?",
+   "History leans Duke, who lead the all-time series 2-1, including an 80-52 win in 2006, but the last meeting was long ago."
   ],
-  "betting_angles": "Both teams have won their last 5 games, so form gives little separation, and our Elo model calls the game a toss-up. South Carolina hold the all-time head-to-head edge at 4-2, but UCLA took the two most recent meetings, 79-51 on 2026-04-05 and 77-62 on 2024-11-24. South Carolina's 77-65 win at Duke and 98-76 win over Oklahoma State show strong results against tougher opposition.",
-  "predicted_winner": "UCLA",
-  "predicted_score": "UCLA 72, South Carolina 68",
-  "prediction_writeup": "This looks like a coin flip, and the pick is UCLA by a narrow margin. They have beaten South Carolina in the last two meetings, including 79-51 on 2026-04-05, and they arrive 10-0 with 5 straight wins. South Carolina's 12-0 record and big scoring totals, such as 116-49 over Wofford, make them a real threat to take the belt. Still, UCLA have won on the road at Tennessee, Oregon and St. John's, and that tested form gives them a slight edge. This is a for-fun editorial call.",
+  "betting_angles": "Texas hold a clear edge in form, arriving 13-0 with 5 straight wins, while Duke have won only their last 1 game. Duke's 2-1 head-to-head lead is a nice historical note, but the most recent meeting was in 2006 and carries little weight now. Our Elo model makes Duke a clear underdog.",
+  "predicted_winner": "Texas",
+  "predicted_score": "Duke 61, Texas 74",
+  "prediction_writeup": "Texas look like the stronger side on the numbers, with a 13-0 record and 5 straight wins, including a 72-57 win over TCU and a 84-72 win over Louisville. Duke's 65-56 win at UCLA was encouraging, but it came after a 48-65 loss at UConn and a 65-77 loss to South Carolina. Duke lead the series 2-1, yet that history is old and the belt has never been at stake between them. We pick Texas to take the belt for a seventh reign, as a for-fun editorial call.",
   "written": "2026-12-17",
   "model": "claude-sonnet-5-5",
   "factcheck": {
-   "attempts": 1,
+   "attempts": 2,
    "dropped": []
   }
  }
