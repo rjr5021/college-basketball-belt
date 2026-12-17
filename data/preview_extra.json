@@ -1,20 +1,20 @@
 {
- "key": "5|271|2026-12-16",
- "updated": "2026-12-13T13:49Z",
- "start_utc": "2026-12-17T00:00Z",
+ "key": "5|124|2026-12-21",
+ "updated": "2026-12-17T01:54Z",
+ "start_utc": "2026-12-22T00:00Z",
  "espn": {
-  "event_id": "401906766",
-  "start_utc": "2026-12-17T00:00Z",
+  "event_id": "401906767",
+  "start_utc": "2026-12-22T00:00Z",
   "state": "pre",
   "tv": [
-   "ESPN2"
+   "Peacock"
   ],
   "odds": null,
   "teams": {
-   "271": {
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/58.png",
-    "abbr": "USF",
-    "record": "8-3",
+   "124": {
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+    "abbr": "IOWA",
+    "record": "7-4",
     "rank": null,
     "home_away": "home"
    },
@@ -27,30 +27,29 @@
    }
   },
   "venue": {
-   "name": "Yuengling Center",
-   "city": "Tampa",
-   "state": "FL",
+   "name": "Casey's Center",
+   "city": "Des Moines",
+   "state": "IA",
    "indoor": true
   }
  },
  "weather": null,
  "ai": {
-  "overview": "The two have never met with the belt on the line, and Alabama have defended it 0 times in this reign. South Florida have held the belt 2 times before and would add a third stint with a win.",
+  "overview": "Alabama have defended the belt 0 times in this reign, so this is their first chance to make a defense. Iowa have held the belt 10 times before and would add another chapter by winning.",
   "key_matchups": [
-   "Alabama's shaky recent form (W 90\u201383 vs St. John's after three straight losses) against South Florida's run of 5 straight wins",
-   "Alabama's scoring in the 104-93 win over South Florida last December against a South Florida team that put up 100\u201367 vs Stetson and 94\u201360 vs West Florida",
-   "Close finishes: South Florida won 81\u201377 at Dayton and 85\u201382 vs Jacksonville, while Alabama gave up 101 at Miami"
+   "Alabama's offense against Iowa's defense: Alabama scored 104 against Kansas State and 90 against St. John's, while Iowa held Western Illinois to 49 and Prairie View A&M to 47.",
+   "Alabama's defense against Iowa's rebound from a rough stretch: Alabama gave up 101 at Miami, while Iowa lost 61-73 to Iowa State and 71-91 to Indiana."
   ],
-  "betting_angles": "South Florida come in at 8-3 with 5 straight wins, while Alabama are 7-4 and have won only their last 1 game. Alabama lead the all-time head to head 2-1, including 104-93 in the most recent meeting on 2025-12-17, but our Elo model makes Alabama the underdog here. The form and the Elo read both point toward the home side.",
-  "predicted_winner": "South Florida",
-  "predicted_score": "Alabama 82, South Florida 86",
-  "prediction_writeup": "South Florida have won their last 5 games, including road wins at Dayton and Saint Louis, which shows they can win tight games away from home. Alabama have been inconsistent, going L 68\u2013101 at Miami before beating St. John's 90\u201383, and they have not yet defended the belt in this reign. The history favors Alabama at 2-1, but the most recent meetings are from other seasons and the current form leans toward South Florida. Our Elo model agrees, so we pick South Florida in a close, high-scoring game to take the belt. This is just a for-fun editorial call.",
-  "written": "2026-12-13",
+  "betting_angles": "Form is close to even: each team is 7-4 and each has won its last 1 game. Alabama's last five include losses to Houston and Miami, while Iowa's include a 67-66 win at Purdue and a loss to Iowa State. The head-to-head record is split 1-1, so the Elo model's lean toward Alabama is the clearest separator.",
+  "predicted_winner": "Alabama",
+  "predicted_score": "Alabama 82, Iowa 77",
+  "prediction_writeup": "This looks like a tight game between two 7-4 teams, but Alabama get the nod. Our Elo model makes them the favorite, and their 90-83 win over St. John's was a solid way to end a choppy stretch. Alabama's offense has hit 104 and 90 in two of its last five, which gives them a high ceiling. Iowa's defense has been strong in its wins, so this should not be easy. We'll pick Alabama to hold the belt for its first defense, as a for-fun editorial call.",
+  "written": "2026-12-17",
   "model": "claude-sonnet-5-5",
   "factcheck": {
    "attempts": 2,
    "dropped": [
-    "16"
+    "21"
    ]
   }
  }

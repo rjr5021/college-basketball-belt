@@ -1,13 +1,13 @@
 {
- "key": "26|150|2026-12-16",
- "updated": "2026-12-12T06:06Z",
- "start_utc": "2026-12-17T00:00Z",
+ "key": "26|2579|2026-12-19",
+ "updated": "2026-12-17T01:54Z",
+ "start_utc": "2026-12-20T01:30Z",
  "espn": {
-  "event_id": "401915912",
-  "start_utc": "2026-12-17T00:00Z",
+  "event_id": "401915936",
+  "start_utc": "2026-12-20T01:30Z",
   "state": "pre",
   "tv": [
-   "ION"
+   "ESPN"
   ],
   "odds": null,
   "teams": {
@@ -18,37 +18,37 @@
     "rank": 10,
     "home_away": "home"
    },
-   "150": {
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
-    "abbr": "DUKE",
-    "record": "6-3",
-    "rank": 15,
+   "2579": {
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
+    "abbr": "SC",
+    "record": "12-0",
+    "rank": 1,
     "home_away": "away"
    }
   },
   "venue": {
-   "name": "Mortgage Matchup Center",
-   "city": "Phoenix",
-   "state": "AZ",
+   "name": "Michelob ULTRA Arena",
+   "city": "Las Vegas",
+   "state": "NV",
    "indoor": true
   }
  },
  "weather": null,
  "ai": {
-  "overview": "UCLA put their unbeaten 10-0 record and the belt on the line against Duke at a neutral site on 2026-12-16. The Bruins have defended the belt 10 times in this reign, while Duke, who have held it 4 times before, are looking for a fifth turn as holder. The two have never met with the belt at stake.",
+  "overview": "Unbeaten UCLA put the belt on the line against unbeaten South Carolina at a neutral site on 2026-12-19. UCLA are 10-0 and have defended the belt 10 times in this reign, while South Carolina are 12-0 and have held the belt 7 times before. One undefeated record will take a hit, and the belt goes with it.",
   "key_matchups": [
-   "UCLA's five straight wins against Duke's three straight losses: the Bruins' form is far stronger coming in.",
-   "Duke's offense has had a wide range lately, from W 111-44 vs Fordham to L 48-65 at UConn, so which version shows up matters.",
-   "UCLA have beaten Duke twice before (70-58 and 89-59), so Duke need a different result in a third meeting."
+   "UCLA's 79-51 win on 2026-04-05 against South Carolina's 12-0 start: does the most recent meeting set the tone again?",
+   "South Carolina's scoring binge, with 116-49 over Wofford, 109-41 over Alabama A&M and 119-38 over Tennessee State, against a UCLA team that won 90-80 at Tennessee and 81-70 at Oregon.",
+   "Head-to-head history: South Carolina lead 4-2 all-time, but UCLA won the last two meetings, 79-51 and 77-62."
   ],
-  "betting_angles": "UCLA come in 10-0 and have won their last 5 games, including W 90-80 at Tennessee and W 81-70 at Oregon on the road. Duke are 6-3 and have lost their last 3, the latest being L 64-69 vs Virginia Tech. The head-to-head record is UCLA 2, Duke 0, and our Elo model makes UCLA a clear favorite.",
+  "betting_angles": "Both teams have won their last 5 games, so form gives little separation, and our Elo model calls the game a toss-up. South Carolina hold the all-time head-to-head edge at 4-2, but UCLA took the two most recent meetings, 79-51 on 2026-04-05 and 77-62 on 2024-11-24. South Carolina's 77-65 win at Duke and 98-76 win over Oklahoma State show strong results against tougher opposition.",
   "predicted_winner": "UCLA",
-  "predicted_score": "UCLA 76, Duke 62",
-  "prediction_writeup": "UCLA are the pick on form, record and history. They are 10-0 with five straight wins, including road victories at Tennessee and Oregon. Duke have lost their last 3, and their L 48-65 at UConn shows how scoring can dry up against strong opposition. UCLA won both earlier meetings, 70-58 and 89-59, and the Elo model also leans their way. Expect the Bruins to defend the belt again, though Duke's capable scoring nights keep it from being a lock.",
-  "written": "2026-12-12",
+  "predicted_score": "UCLA 72, South Carolina 68",
+  "prediction_writeup": "This looks like a coin flip, and the pick is UCLA by a narrow margin. They have beaten South Carolina in the last two meetings, including 79-51 on 2026-04-05, and they arrive 10-0 with 5 straight wins. South Carolina's 12-0 record and big scoring totals, such as 116-49 over Wofford, make them a real threat to take the belt. Still, UCLA have won on the road at Tennessee, Oregon and St. John's, and that tested form gives them a slight edge. This is a for-fun editorial call.",
+  "written": "2026-12-17",
   "model": "claude-sonnet-5-5",
   "factcheck": {
-   "attempts": 2,
+   "attempts": 1,
    "dropped": []
   }
  }
