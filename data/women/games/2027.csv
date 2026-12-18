@@ -2337,13 +2337,13 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401928024,2026-12-17,21:00,2027,regular,,final,UC Riverside,New Mexico State,27,166,33,61,,Big West,CUSA,,,SRC Arena,Riverside,CA,
 401915988,2026-12-17,22:00,2027,regular,,final,Stanford,Arizona State,24,9,53,74,,ACC,Big 12,,,Maples Pavilion,Stanford,CA,
 401917757,2026-12-17,22:00,2027,regular,,final,Washington,Santa Clara,264,2541,96,47,,Big Ten,WCC,,,Alaska Airlines Arena,Seattle,WA,
-401919880,2026-12-18,09:00,2027,regular,,scheduled,Chicago State,Eastern Washington,2130,331,,,1,NEC,Big Sky,,,Ruben Rodriguez Coliseum,Bayamon,Puerto Rico,Puerto Rico Clasico
-401919538,2026-12-18,10:00,2027,regular,,scheduled,Syracuse,Bucknell,183,2083,,,,ACC,Patriot,,,JMA Wireless Dome,Syracuse,NY,
-401916042,2026-12-18,11:00,2027,regular,,scheduled,Maryland,UMBC,120,2378,,,,Big Ten,Am. East,,,XFINITY Center,College Park,MD,
-401927984,2026-12-18,11:00,2027,regular,,scheduled,Pennsylvania,William & Mary,219,2729,,,,Ivy,CAA,,,The Palestra,Philadelphia,PA,
-401927988,2026-12-18,11:00,2027,regular,,scheduled,Florida International,Morgan State,2229,2415,,,,CUSA,MEAC,,,Ocean Bank Convocation Center,Miami,FL,FIU Christmas Classic
-401913673,2026-12-18,12:00,2027,regular,,scheduled,Northwestern,George Washington,77,45,,,,Big Ten,A10,,,Welsh-Ryan Arena,Evanston,IL,
-401918441,2026-12-18,13:00,2027,regular,,scheduled,Dallas Christian,Tarleton State,2937,2627,,,,,UAC,,,DCC Gymnasium,Farmers Branch,TX,
+401919880,2026-12-18,09:00,2027,regular,,final,Chicago State,Eastern Washington,2130,331,49,76,1,NEC,Big Sky,,,Ruben Rodriguez Coliseum,Bayamon,Puerto Rico,Puerto Rico Clasico
+401919538,2026-12-18,10:00,2027,regular,,final,Syracuse,Bucknell,183,2083,71,55,,ACC,Patriot,,,JMA Wireless Dome,Syracuse,NY,
+401916042,2026-12-18,11:00,2027,regular,,final,Maryland,UMBC,120,2378,83,54,,Big Ten,Am. East,,,XFINITY Center,College Park,MD,
+401927984,2026-12-18,11:00,2027,regular,,final,Pennsylvania,William & Mary,219,2729,73,57,,Ivy,CAA,,,The Palestra,Philadelphia,PA,
+401927988,2026-12-18,11:00,2027,regular,,final,Florida International,Morgan State,2229,2415,77,51,,CUSA,MEAC,,,Ocean Bank Convocation Center,Miami,FL,FIU Christmas Classic
+401913673,2026-12-18,12:00,2027,regular,,final,Northwestern,George Washington,77,45,76,65,,Big Ten,A10,,,Welsh-Ryan Arena,Evanston,IL,
+401918441,2026-12-18,13:00,2027,regular,,final,Dallas Christian,Tarleton State,2937,2627,38,107,,,UAC,,,DCC Gymnasium,Farmers Branch,TX,
 401925628,2026-12-18,13:30,2027,regular,,scheduled,North Carolina Central,Hampton,2428,2261,,,1,MEAC,CAA,,,Ocean Bank Convocation Center,Miami,FL,FIU Christmas Classic
 401921584,2026-12-18,16:00,2027,regular,,scheduled,California Baptist,Howard,2856,47,,,,Big West,MEAC,,,Dale E. and Sarah Ann Fowler Events Center,Riverside,CA,
 401912962,2026-12-18,18:00,2027,regular,,scheduled,Tennessee,Baylor,2633,239,,,1,SEC,Big 12,,,Bridgestone Arena,Nashville,TN,Bad Boy Mowers Series
@@ -2380,7 +2380,6 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401917193,2026-12-19,13:00,2027,regular,,scheduled,Yale,Western Kentucky,43,98,,,,Ivy,CUSA,,,John J. Lee Amphitheater,New Haven,CT,
 401919520,2026-12-19,13:00,2027,regular,,scheduled,Boston University,Vermont,104,261,,,,Patriot,Am. East,,,Case Gym,Boston,MA,
 401919557,2026-12-19,13:00,2027,regular,,scheduled,Le Moyne,Colgate,2330,2142,,,,NEC,Patriot,,,Ted Grant Court,Syracuse,NY,
-401919902,2026-12-19,13:00,2027,regular,,scheduled,Fairleigh Dickinson,Youngstown State,161,2754,,,,NEC,Horizon,,,Bogota Savings Bank Center,Hackensack,NJ,FDU Holiday Classic
 401921076,2026-12-19,13:00,2027,regular,,scheduled,Dayton,Purdue,2168,2509,,,,A10,Big Ten,,,UD Arena,Dayton,OH,
 401927964,2026-12-19,13:00,2027,regular,,scheduled,Morehead State,Davis & Elkins,2413,2167,,,,OVC,,,,Ellis T. Johnson Arena,Morehead,KY,
 401928538,2026-12-19,13:00,2027,regular,,scheduled,New Haven,Albertus Magnus,2441,109600,,,,NEC,,,,Jeffery P. Hazell Athletics Center,West Haven,CT,
@@ -2431,6 +2430,7 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401922856,2026-12-19,16:00,2027,regular,,scheduled,Arizona,BYU,12,252,,,,Big 12,Big 12,,,McKale Center at ALKEME Arena,Tucson,AZ,
 401925985,2026-12-19,16:00,2027,regular,,scheduled,Florida A&M,South Carolina State,50,2569,,,,SWAC,MEAC,,,Al Lawson Center,Tallahassee,FL,
 401925998,2026-12-19,16:00,2027,regular,,scheduled,Pennsylvania,Binghamton,219,2066,,,,Ivy,Am. East,,,The Palestra,Philadelphia,PA,
+401919902,2026-12-19,16:30,2027,regular,,scheduled,Fairleigh Dickinson,Youngstown State,161,2754,,,,NEC,Horizon,,,Bogota Savings Bank Center,Hackensack,NJ,FDU Holiday Classic
 401917762,2026-12-19,17:00,2027,regular,,scheduled,Portland,Wyoming,2501,2751,,,,WCC,Mountain West,,,Chiles Center,Portland,OR,
 401918908,2026-12-19,17:00,2027,regular,,scheduled,Oregon,Montana State,2483,147,,,,Big Ten,Big Sky,,,Matthew Knight Arena,Eugene,OR,
 401921500,2026-12-19,17:00,2027,regular,,scheduled,Cal State Bakersfield,San José State,2934,23,,,,Big West,Mountain West,,,Icardo Center,Bakersfield,CA,
