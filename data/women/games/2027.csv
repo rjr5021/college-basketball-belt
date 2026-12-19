@@ -2346,26 +2346,26 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401918441,2026-12-18,13:00,2027,regular,,final,Dallas Christian,Tarleton State,2937,2627,38,107,,,UAC,,,DCC Gymnasium,Farmers Branch,TX,
 401925628,2026-12-18,13:30,2027,regular,,final,North Carolina Central,Hampton,2428,2261,72,67,1,MEAC,CAA,,,Ocean Bank Convocation Center,Miami,FL,FIU Christmas Classic
 401921584,2026-12-18,16:00,2027,regular,,final,California Baptist,Howard,2856,47,78,60,,Big West,MEAC,,,Dale E. and Sarah Ann Fowler Events Center,Riverside,CA,
-401912962,2026-12-18,18:00,2027,regular,,scheduled,Tennessee,Baylor,2633,239,,,1,SEC,Big 12,,,Bridgestone Arena,Nashville,TN,Bad Boy Mowers Series
+401912962,2026-12-18,18:00,2027,regular,,final,Tennessee,Baylor,2633,239,88,86,1,SEC,Big 12,,,Bridgestone Arena,Nashville,TN,Bad Boy Mowers Series
 401915780,2026-12-18,18:00,2027,regular,,final,Rhode Island,Dartmouth,227,159,76,42,,A10,Ivy,,,Thomas M. Ryan Center,Kingston,RI,
-401922352,2026-12-18,18:00,2027,regular,,scheduled,Indiana State,Murray State,282,93,,,,MVC,MVC,,,Hulman Center,Terre Haute,IN,
+401922352,2026-12-18,18:00,2027,regular,,final,Indiana State,Murray State,282,93,84,110,,MVC,MVC,,,Hulman Center,Terre Haute,IN,
 401928196,2026-12-18,18:00,2027,regular,,final,Chattanooga,Tennessee State,236,2634,61,51,,SoCon,OVC,,,McKenzie Arena,Chattanooga,TN,
-401916104,2026-12-18,19:00,2027,regular,,scheduled,Sacred Heart,Marist,2529,2368,,,,Metro,Metro,,,William H. Pitt Center,Fairfield,CT,
-401918791,2026-12-18,19:00,2027,regular,,scheduled,Northern Illinois,Omaha,2459,2437,,,,Horizon,Summit,,,NIU Convocation Center,Dekalb,IL,
-401922351,2026-12-18,19:00,2027,regular,,scheduled,Drake,Evansville,2181,339,,,,MVC,MVC,,,Knapp Center,Des Moines,IA,
-401927065,2026-12-18,19:00,2027,regular,,scheduled,Illinois,Western Illinois,356,2710,,,,Big Ten,OVC,,,State Farm Center,Champaign,IL,
-401929105,2026-12-18,19:00,2027,regular,,scheduled,Purdue Fort Wayne,Eastern Michigan,2870,2199,,,,Horizon,MAC,,,Hilliard Gates Sports Center,Fort Wayne,IN,
-401929304,2026-12-18,19:00,2027,regular,,scheduled,UT Martin,Southern Arkansas,2630,2568,,,,OVC,,,,Kathleen and Tom Elam Center,Martin,TN,
-401915969,2026-12-18,19:30,2027,regular,,scheduled,SMU,Coppin State,2567,2154,,,,ACC,MEAC,,,Moody Coliseum (Dallas),Dallas,TX,
-401923439,2026-12-18,19:30,2027,regular,,scheduled,North Texas,Alcorn State,249,2016,,,,American,SWAC,,,The Super Pit,Denton,TX,
-401917759,2026-12-18,20:00,2027,regular,,scheduled,Pacific,Nevada,279,2440,,,,WCC,Mountain West,,,Alex G. Spanos Center,Stockton,CA,
-401918837,2026-12-18,20:30,2027,regular,,scheduled,Vanderbilt,Belmont,238,2057,,,1,SEC,MVC,,,Bridgestone Arena,Nashville,TN,Bad Boy Mowers Series
-401921527,2026-12-18,20:30,2027,regular,,scheduled,Southern Utah,Cal State Fullerton,253,2239,,,,Big Sky,Big West,,,America First Event Center,Cedar City,UT,
-401917758,2026-12-18,21:00,2027,regular,,scheduled,Seattle U,Portland State,2547,2502,,,,WCC,Big Sky,,,Redhawk Center,Seattle,WA,
-401920249,2026-12-18,21:00,2027,regular,,scheduled,Pepperdine,Air Force,2492,2005,,,,WCC,Mountain West,,,The Mountain at Mullin Park,Malibu,CA,
-401920278,2026-12-18,21:00,2027,regular,,scheduled,New Mexico,UC Irvine,167,300,,,,Mountain West,Big West,,,The Pit,Albuquerque,NM,
-401928314,2026-12-18,22:00,2027,regular,,scheduled,Idaho State,Oregon State,304,204,,,1,Big Sky,Pac-12,,,Seabury Hall,Makawao,HI,Maui Classic
-401917760,2026-12-19,00:30,2027,regular,,scheduled,Ball State,San Francisco,2050,2539,,,1,MAC,WCC,,,Seabury Hall,Makawao,HI,Maui Classic
+401916104,2026-12-18,19:00,2027,regular,,final,Sacred Heart,Marist,2529,2368,46,40,,Metro,Metro,,,William H. Pitt Center,Fairfield,CT,
+401918791,2026-12-18,19:00,2027,regular,,final,Northern Illinois,Omaha,2459,2437,58,61,,Horizon,Summit,,,NIU Convocation Center,Dekalb,IL,
+401922351,2026-12-18,19:00,2027,regular,,final,Drake,Evansville,2181,339,65,45,,MVC,MVC,,,Knapp Center,Des Moines,IA,
+401927065,2026-12-18,19:00,2027,regular,,final,Illinois,Western Illinois,356,2710,85,43,,Big Ten,OVC,,,State Farm Center,Champaign,IL,
+401929105,2026-12-18,19:00,2027,regular,,final,Purdue Fort Wayne,Eastern Michigan,2870,2199,71,61,,Horizon,MAC,,,Hilliard Gates Sports Center,Fort Wayne,IN,
+401929304,2026-12-18,19:00,2027,regular,,final,UT Martin,Southern Arkansas,2630,2568,75,67,,OVC,,,,Kathleen and Tom Elam Center,Martin,TN,
+401915969,2026-12-18,19:30,2027,regular,,final,SMU,Coppin State,2567,2154,78,48,,ACC,MEAC,,,Moody Coliseum (Dallas),Dallas,TX,
+401923439,2026-12-18,19:30,2027,regular,,final,North Texas,Alcorn State,249,2016,78,48,,American,SWAC,,,The Super Pit,Denton,TX,
+401917759,2026-12-18,20:00,2027,regular,,final,Pacific,Nevada,279,2440,64,55,,WCC,Mountain West,,,Alex G. Spanos Center,Stockton,CA,
+401918837,2026-12-18,20:30,2027,regular,,final,Vanderbilt,Belmont,238,2057,85,52,1,SEC,MVC,,,Bridgestone Arena,Nashville,TN,Bad Boy Mowers Series
+401921527,2026-12-18,20:30,2027,regular,,final,Southern Utah,Cal State Fullerton,253,2239,73,67,,Big Sky,Big West,,,America First Event Center,Cedar City,UT,
+401917758,2026-12-18,21:00,2027,regular,,final,Seattle U,Portland State,2547,2502,99,70,,WCC,Big Sky,,,Redhawk Center,Seattle,WA,
+401920249,2026-12-18,21:00,2027,regular,,final,Pepperdine,Air Force,2492,2005,68,55,,WCC,Mountain West,,,The Mountain at Mullin Park,Malibu,CA,
+401920278,2026-12-18,21:00,2027,regular,,final,New Mexico,UC Irvine,167,300,69,62,,Mountain West,Big West,,,The Pit,Albuquerque,NM,
+401928314,2026-12-18,22:00,2027,regular,,final,Idaho State,Oregon State,304,204,47,75,1,Big Sky,Pac-12,,,Seabury Hall,Makawao,HI,Maui Classic
+401917760,2026-12-19,00:30,2027,regular,,final,Ball State,San Francisco,2050,2539,84,76,1,MAC,WCC,,,Seabury Hall,Makawao,HI,Maui Classic
 401919881,2026-12-19,09:00,2027,regular,,scheduled,Chicago State,Cleveland State,2130,325,,,1,NEC,Horizon,,,Ruben Rodriguez Coliseum,Bayamon,Puerto Rico,Puerto Rico Clasico
 401915894,2026-12-19,11:00,2027,regular,,scheduled,IU Indianapolis,South Dakota State,85,2571,,,1,Horizon,Summit,,,Rubin Arena,Palm Beach,FL,West Palm Beach Classic
 401925629,2026-12-19,11:00,2027,regular,,scheduled,Florida International,North Carolina Central,2229,2428,,,,CUSA,MEAC,,,Ocean Bank Convocation Center,Miami,FL,FIU Christmas Classic
