@@ -2444,8 +2444,6 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401928315,2026-12-19,22:00,2027,regular,,scheduled,Ball State,Oregon State,2050,204,,,1,MAC,Pac-12,,,Seabury Hall,Makawao,HI,Maui Classic
 401915937,2026-12-19,23:00,2027,regular,,scheduled,Notre Dame,USC,87,30,,,1,ACC,Big Ten,,,Michelob ULTRA Arena,Las Vegas,NV,Players Era Showcase
 401929235,2026-12-20,,2027,regular,,scheduled,Tulane,Arkansas-Pine Bluff,2655,2029,,,,American,SWAC,,,Avron B. Fogelman Arena in the Devlin Fieldhouse,New Orleans,LA,Tulane Holiday Tournament
-401929633,2026-12-20,,2027,regular,,scheduled,TBD,TBD,-1,-2,,,1,,,,,Bogota Savings Bank Center,Hackensack,NJ,FDU Holiday Classic
-401929634,2026-12-20,,2027,regular,,scheduled,TBD,TBD,-1,-2,,,1,,,,,Bogota Savings Bank Center,Hackensack,NJ,FDU Holiday Classic
 401929639,2026-12-20,,2027,regular,,scheduled,TBD,TBD,-1,-2,,,1,,,,,Avron B. Fogelman Arena in the Devlin Fieldhouse,New Orleans,LA,Tulane Holiday Tournament
 401929640,2026-12-20,,2027,regular,,scheduled,TBD,TBD,-1,-2,,,1,,,,,Avron B. Fogelman Arena in the Devlin Fieldhouse,New Orleans,LA,Tulane Holiday Tournament
 401926956,2026-12-20,09:00,2027,regular,,scheduled,Eastern Washington,Cleveland State,331,325,,,1,Big Sky,Horizon,,,Ruben Rodriguez Coliseum,Bayamon,Puerto Rico,Puerto Rico Clasico
@@ -2490,6 +2488,7 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401926039,2026-12-20,14:00,2027,regular,,scheduled,Florida Atlantic,Kent State,2226,2309,,,,American,MAC,,,Abessinio Court at Eleanor R. Baldwin Arena,Boca Raton,FL,
 401927044,2026-12-20,14:00,2027,regular,,scheduled,Jacksonville State,Presbyterian,55,2506,,,,CUSA,Big South,,,Pete Mathews Coliseum,Jacksonville,AL,
 401929169,2026-12-20,14:00,2027,regular,,scheduled,Eastern Michigan,Defiance,2199,5793,,,,MAC,,,,Gervin GameAbove Center,Ypsilanti,MI,
+401929633,2026-12-20,14:00,2027,regular,,scheduled,TBD,TBD,-1,-2,,,1,,,,,Bogota Savings Bank Center,Hackensack,NJ,FDU Holiday Classic - Consolation
 401913841,2026-12-20,15:00,2027,regular,,scheduled,Rice,Prairie View A&M,242,2504,,,,American,SWAC,,,Tudor Fieldhouse,Houston,TX,
 401922353,2026-12-20,15:00,2027,regular,,scheduled,Murray State,Bradley,93,71,,,,MVC,MVC,,,CFSB Center,Murray,KY,
 401922354,2026-12-20,15:00,2027,regular,,scheduled,Northern Iowa,Evansville,2460,339,,,,MVC,MVC,,,McLeod Center,Cedar Falls,IA,
@@ -2512,6 +2511,7 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401921602,2026-12-20,16:00,2027,regular,,scheduled,Sacramento State,Simpson (CA),16,109604,,,,Big West,,,,Hornet Pavilion,Sacramento,CA,
 401923192,2026-12-20,16:00,2027,regular,,scheduled,Pepperdine,Hawai'i,2492,62,,,,WCC,Mountain West,,,The Mountain at Mullin Park,Malibu,CA,
 401928246,2026-12-20,16:00,2027,regular,,scheduled,Boise State,UC Riverside,68,27,,,,Pac-12,Big West,,,ExtraMile Arena,Boise,ID,
+401929634,2026-12-20,16:30,2027,regular,,scheduled,TBD,TBD,-1,-2,,,1,,,,,Bogota Savings Bank Center,Hackensack,NJ,FDU Holiday Classic - Championship
 401913014,2026-12-20,17:00,2027,regular,,scheduled,Rutgers,Lafayette,164,322,,,,Big Ten,Patriot,,,Jersey Mike’s Arena,Piscataway,NJ,
 401915938,2026-12-20,17:00,2027,regular,,scheduled,Texas,UCLA,251,26,,,1,SEC,Big Ten,,,Michelob ULTRA Arena,Las Vegas,NV,Players Era Showcase
 401920445,2026-12-20,17:00,2027,regular,,scheduled,Fresno State,Texas A&M-Corpus Christi,278,357,,,,Pac-12,Southland,,,Save Mart Center,Fresno,CA,
@@ -3785,7 +3785,6 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401915681,2027-01-21,11:00,2027,regular,,scheduled,Iona,Quinnipiac,314,2514,,,,Metro,Metro,,,Hynes Athletics Center,New Rochelle,NY,
 401919130,2027-01-21,12:00,2027,regular,,scheduled,Milwaukee,Northern Illinois,270,2459,,,,Horizon,Horizon,,,Klotsche Center,Milwaukee,WI,
 401921588,2027-01-21,14:00,2027,regular,,scheduled,California Baptist,Utah Valley,2856,3084,,,,Big West,Big West,,,Dale E. and Sarah Ann Fowler Events Center,Riverside,CA,
-401914393,2027-01-21,16:00,2027,regular,,scheduled,Northern Arizona,Portland State,2464,2502,,,,Big Sky,Big Sky,,,Rolle Activity Center,Flagstaff,AZ,
 401919364,2027-01-21,17:15,2027,regular,,scheduled,Morehead State,Western Illinois,2413,2710,,,,OVC,OVC,,,Ellis T. Johnson Arena,Morehead,KY,
 401905471,2027-01-21,18:00,2027,regular,,scheduled,Queens University,Jacksonville,2511,294,,,,Atlantic Sun,Atlantic Sun,,,Curry Arena,Charlotte,NC,
 401912128,2027-01-21,18:00,2027,regular,,scheduled,Louisiana,Louisiana Tech,309,2348,,,,Sun Belt,Sun Belt,,,Cajundome,Lafayette,LA,
@@ -3849,6 +3848,7 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401905768,2027-01-21,20:00,2027,regular,,scheduled,North Dakota State,South Dakota State,2449,2571,,,,Summit,Summit,,,Scheels Center,Fargo,ND,
 401905769,2027-01-21,20:00,2027,regular,,scheduled,St. Thomas,Oral Roberts,2900,198,,,,Summit,Summit,,,Lee & Penny Anderson Arena,Saint Paul,MN,
 401912874,2027-01-21,20:00,2027,regular,,scheduled,Kentucky,Tennessee,96,2633,,,,SEC,SEC,,,Memorial Coliseum (KY),Lexington,KY,
+401914393,2027-01-21,20:00,2027,regular,,scheduled,Northern Arizona,Portland State,2464,2502,,,,Big Sky,Big Sky,,,Rolle Activity Center,Flagstaff,AZ,
 401918336,2027-01-21,20:00,2027,regular,,scheduled,California,North Carolina,25,153,,,,ACC,ACC,,,Haas Pavilion,Berkeley,CA,
 401922118,2027-01-21,20:30,2027,regular,,scheduled,Minnesota,Wisconsin,135,275,,,,Big Ten,Big Ten,,,The Barn by Blue Cross and Blue Shield of Minnesota,Minneapolis,MN,
 401912872,2027-01-21,21:00,2027,regular,,scheduled,Texas A&M,Texas,245,251,,,,SEC,SEC,,,Reed Arena,College Station,TX,
@@ -4131,6 +4131,7 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401918354,2027-01-28,18:00,2027,regular,,scheduled,North Carolina,Notre Dame,153,87,,,,ACC,ACC,,,Carmichael Arena,Chapel Hill,NC,
 401919369,2027-01-28,18:00,2027,regular,,scheduled,Lindenwood,Morehead State,2815,2413,,,,OVC,OVC,,,Hyland Arena,Saint Charles,MO,
 401919370,2027-01-28,18:00,2027,regular,,scheduled,Western Illinois,Southeast Missouri State,2710,2546,,,,OVC,OVC,,,Western Hall,Macomb,IL,
+401919435,2027-01-28,18:00,2027,regular,,scheduled,Sacred Heart,Rider,2529,2520,,,,Metro,Metro,,,William H. Pitt Center,Fairfield,CT,
 401919957,2027-01-28,18:00,2027,regular,,scheduled,New Haven,Stonehill,2441,284,,,,NEC,NEC,,,Jeffery P. Hazell Athletics Center,West Haven,CT,
 401912137,2027-01-28,18:30,2027,regular,,scheduled,App State,Georgia Southern,2026,290,,,,Sun Belt,Sun Belt,,,Holmes Convocation Center,Boone,NC,
 401912888,2027-01-28,18:30,2027,regular,,scheduled,Tennessee,South Carolina,2633,2579,,,,SEC,SEC,,,Food City Center,Knoxville,TN,
@@ -4148,7 +4149,6 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401918570,2027-01-28,19:00,2027,regular,,scheduled,Southern,Jackson State,2582,2296,,,,SWAC,SWAC,,,F.G. Clark Activity Center,Baton Rouge,LA,
 401918598,2027-01-28,19:00,2027,regular,,scheduled,Bethune-Cookman,Alabama A&M,2065,2010,,,,SWAC,SWAC,,,Moore Gymnasium (FL),Daytona Beach,FL,
 401919146,2027-01-28,19:00,2027,regular,,scheduled,Northern Illinois,Youngstown State,2459,2754,,,,Horizon,Horizon,,,NIU Convocation Center,Dekalb,IL,
-401919435,2027-01-28,19:00,2027,regular,,scheduled,Sacred Heart,Rider,2529,2520,,,,Metro,Metro,,,William H. Pitt Center,Fairfield,CT,
 401919864,2027-01-28,19:00,2027,regular,,scheduled,Long Island University,Central Connecticut,112358,2115,,,,NEC,NEC,,,Brooklyn Athletic Center,Brooklyn,NY,
 401919889,2027-01-28,19:00,2027,regular,,scheduled,Chicago State,Le Moyne,2130,2330,,,,NEC,NEC,,,Jones Convocation Center,Chicago,IL,
 401919908,2027-01-28,19:00,2027,regular,,scheduled,Wagner,Fairleigh Dickinson,2681,161,,,,NEC,NEC,,,Spiro Sports Center,Staten Island,NY,
