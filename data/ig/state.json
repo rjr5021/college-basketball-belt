@@ -35,25 +35,10 @@
   "2026-12-12 23:58 result cbb|St. John's|Alabama|2026-12-12 https://www.instagram.com/p/Dg4Ey5Klee_/",
   "2026-12-16 16:27 preview wcbb|UCLA|Duke|2026-12-16 https://www.instagram.com/p/DhBkZbyD8rl/",
   "2026-12-16 22:39 result wcbb|UCLA|Duke|2026-12-16 https://www.instagram.com/p/DhCO_QXkTfL/",
-  "2026-12-19 12:24 preview wcbb|Duke|Texas|2026-12-19 https://www.instagram.com/p/DhI25OmCXyX/"
+  "2026-12-19 12:24 preview wcbb|Duke|Texas|2026-12-19 https://www.instagram.com/p/DhI25OmCXyX/",
+  "2026-12-19 20:55 result wcbb|Duke|Texas|2026-12-19 https://www.instagram.com/p/DhJxc0ljCBf/"
  ],
- "pending": {
-  "wcbb|Duke|Texas|2026-12-19": {
-   "belt_name": "The Women's College Basketball Belt",
-   "date": "2026-12-19",
-   "defenses": 0,
-   "espn_id": "401915935",
-   "espn_path": "basketball/womens-college-basketball",
-   "game_no": 1431,
-   "holder": "Duke",
-   "holder_short": "Duke",
-   "lg": "wcbb",
-   "opponent": "Texas",
-   "opponent_short": "Texas",
-   "reign_no": 5,
-   "since": "2026-12-16"
-  }
- },
+ "pending": {},
  "previews": [
   "wcbb|UCLA|UC Irvine|2026-11-05",
   "cbb|Michigan|UConn|2026-11-06",
@@ -92,7 +77,8 @@
   "cbb|St. John's|Wagner|2026-12-08",
   "wcbb|UCLA|Cal State Bakersfield|2026-12-11",
   "cbb|St. John's|Alabama|2026-12-12",
-  "wcbb|UCLA|Duke|2026-12-16"
+  "wcbb|UCLA|Duke|2026-12-16",
+  "wcbb|Duke|Texas|2026-12-19"
  ],
  "token_expires": "2027-02-13",
  "token_refreshed": "2026-12-15"
