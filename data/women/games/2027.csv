@@ -2433,16 +2433,15 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401919902,2026-12-19,16:30,2027,regular,,final,Fairleigh Dickinson,Youngstown State,161,2754,66,47,,NEC,Horizon,,,Bogota Savings Bank Center,Hackensack,NJ,FDU Holiday Classic
 401917762,2026-12-19,17:00,2027,regular,,final,Portland,Wyoming,2501,2751,88,58,,WCC,Mountain West,,,Chiles Center,Portland,OR,
 401918908,2026-12-19,17:00,2027,regular,,final,Oregon,Montana State,2483,147,49,54,,Big Ten,Big Sky,,,Matthew Knight Arena,Eugene,OR,
-401921500,2026-12-19,17:00,2027,regular,,scheduled,Cal State Bakersfield,San José State,2934,23,,,,Big West,Mountain West,,,Icardo Center,Bakersfield,CA,
-401922857,2026-12-19,17:00,2027,regular,,scheduled,Kansas State,Iowa State,2306,66,,,,Big 12,Big 12,,,Bramlage Coliseum,Manhattan,KS,
-401915646,2026-12-19,18:00,2027,regular,,scheduled,Manhattan,Fairfield,2363,2217,,,,Metro,Metro,,,Draddy Gymnasium,Riverdale,NY,
-401915935,2026-12-19,18:00,2027,regular,,scheduled,Duke,Texas,150,251,,,1,ACC,SEC,,,Michelob ULTRA Arena,Las Vegas,NV,Players Era Showcase
-401919459,2026-12-19,18:00,2027,regular,,scheduled,Merrimack,Siena,2771,2561,,,,Metro,Metro,,,Hammel Court,North Andover,MA,
-401917763,2026-12-19,19:30,2027,regular,,scheduled,San Francisco,Idaho State,2539,304,,,1,WCC,Big Sky,,,Seabury Hall,Makawao,HI,Maui Classic
-401927021,2026-12-19,20:00,2027,regular,,scheduled,Weber State,La Sierra,2692,111960,,,,Big Sky,,,,Dee Events Center,Ogden,UT,
-401915936,2026-12-19,20:30,2027,regular,,scheduled,UCLA,South Carolina,26,2579,,,1,Big Ten,SEC,,,Michelob ULTRA Arena,Las Vegas,NV,Players Era Showcase
-401928315,2026-12-19,22:00,2027,regular,,scheduled,Ball State,Oregon State,2050,204,,,1,MAC,Pac-12,,,Seabury Hall,Makawao,HI,Maui Classic
-401915937,2026-12-19,23:00,2027,regular,,scheduled,Notre Dame,USC,87,30,,,1,ACC,Big Ten,,,Michelob ULTRA Arena,Las Vegas,NV,Players Era Showcase
+401921500,2026-12-19,17:00,2027,regular,,final,Cal State Bakersfield,San José State,2934,23,50,58,,Big West,Mountain West,,,Icardo Center,Bakersfield,CA,
+401922857,2026-12-19,17:00,2027,regular,,final,Kansas State,Iowa State,2306,66,66,59,,Big 12,Big 12,,,Bramlage Coliseum,Manhattan,KS,
+401915646,2026-12-19,18:00,2027,regular,,final,Manhattan,Fairfield,2363,2217,51,97,,Metro,Metro,,,Draddy Gymnasium,Riverdale,NY,
+401915935,2026-12-19,18:00,2027,regular,,final,Duke,Texas,150,251,80,84,1,ACC,SEC,,,Michelob ULTRA Arena,Las Vegas,NV,Players Era Showcase
+401919459,2026-12-19,18:00,2027,regular,,final,Merrimack,Siena,2771,2561,43,54,,Metro,Metro,,,Lawler Arena,North Andover,MA,
+401917763,2026-12-19,19:30,2027,regular,,final,San Francisco,Idaho State,2539,304,65,61,1,WCC,Big Sky,,,Seabury Hall,Makawao,HI,Maui Classic
+401927021,2026-12-19,20:00,2027,regular,,final,Weber State,La Sierra,2692,111960,86,31,,Big Sky,,,,Dee Events Center,Ogden,UT,
+401915936,2026-12-19,20:30,2027,regular,,final,UCLA,South Carolina,26,2579,65,80,1,Big Ten,SEC,,,Michelob ULTRA Arena,Las Vegas,NV,Players Era Showcase
+401928315,2026-12-19,22:00,2027,regular,,final,Ball State,Oregon State,2050,204,46,60,1,MAC,Pac-12,,,Seabury Hall,Makawao,HI,Maui Classic
 401929235,2026-12-20,,2027,regular,,scheduled,Tulane,Arkansas-Pine Bluff,2655,2029,,,,American,SWAC,,,Avron B. Fogelman Arena in the Devlin Fieldhouse,New Orleans,LA,Tulane Holiday Tournament
 401926956,2026-12-20,09:00,2027,regular,,scheduled,Eastern Washington,Cleveland State,331,325,,,1,Big Sky,Horizon,,,Coliseo Guillermo Angulo,Carolina,Puerto Rico,Puerto Rico Clasico
 401915895,2026-12-20,11:00,2027,regular,,scheduled,North Dakota State,Saint Louis,2449,139,,,1,Summit,A10,,,Rubin Arena,Palm Beach,FL,West Palm Beach Classic
@@ -2487,8 +2486,8 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401926039,2026-12-20,14:00,2027,regular,,scheduled,Florida Atlantic,Kent State,2226,2309,,,,American,MAC,,,Abessinio Court at Eleanor R. Baldwin Arena,Boca Raton,FL,
 401927044,2026-12-20,14:00,2027,regular,,scheduled,Jacksonville State,Presbyterian,55,2506,,,,CUSA,Big South,,,Pete Mathews Coliseum,Jacksonville,AL,
 401929169,2026-12-20,14:00,2027,regular,,scheduled,Eastern Michigan,Defiance,2199,5793,,,,MAC,,,,Gervin GameAbove Center,Ypsilanti,MI,
-401929633,2026-12-20,14:00,2027,regular,,scheduled,TBD,UC San Diego,-1,28,,,1,,Big West,,,Bogota Savings Bank Center,Hackensack,NJ,FDU Holiday Classic - Consolation
-401929640,2026-12-20,14:30,2027,regular,,scheduled,Tulane,TBD,2655,-2,,,,American,,,,Avron B. Fogelman Arena in the Devlin Fieldhouse,New Orleans,LA,Tulane Holiday Tournament - Championship
+401929633,2026-12-20,14:00,2027,regular,,scheduled,UC San Diego,Youngstown State,28,2754,,,1,Big West,Horizon,,,Bogota Savings Bank Center,Hackensack,NJ,FDU Holiday Classic - Consolation
+401929640,2026-12-20,14:30,2027,regular,,scheduled,Tulane,Texas State,2655,326,,,,American,Pac-12,,,Avron B. Fogelman Arena in the Devlin Fieldhouse,New Orleans,LA,Tulane Holiday Tournament - Championship
 401913841,2026-12-20,15:00,2027,regular,,scheduled,Rice,Prairie View A&M,242,2504,,,,American,SWAC,,,Tudor Fieldhouse,Houston,TX,
 401922353,2026-12-20,15:00,2027,regular,,scheduled,Murray State,Bradley,93,71,,,,MVC,MVC,,,CFSB Center,Murray,KY,
 401922354,2026-12-20,15:00,2027,regular,,scheduled,Northern Iowa,Evansville,2460,339,,,,MVC,MVC,,,McLeod Center,Cedar Falls,IA,
@@ -2504,14 +2503,14 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401929058,2026-12-20,15:00,2027,regular,,scheduled,Tennessee Tech,Cumberlands,2635,511,,,,SoCon,,,,Hooper Eblen Center,Cookeville,TN,
 401929216,2026-12-20,15:00,2027,regular,,scheduled,Southern,Mobile,2582,2920,,,,SWAC,,,,F.G. Clark Activity Center,Baton Rouge,LA,
 401915897,2026-12-20,15:30,2027,regular,,scheduled,San Diego State,IU Indianapolis,21,85,,,1,Pac-12,Horizon,,,Rubin Arena,Palm Beach,FL,West Palm Beach Classic
-401916012,2026-12-20,15:30,2027,regular,,scheduled,Virginia,Kentucky,258,96,,,1,ACC,SEC,,,Bridgestone Arena,Nashville,TN,Sprouts Farmers Market ESPNW Invitational
+401916012,2026-12-20,15:30,2027,regular,,scheduled,Kentucky,Virginia,96,258,,,1,SEC,ACC,,,Bridgestone Arena,Nashville,TN,Sprouts Farmers Market ESPNW Invitational
 401915970,2026-12-20,16:00,2027,regular,,scheduled,SMU,UTSA,2567,2636,,,,ACC,American,,,Moody Coliseum (Dallas),Dallas,TX,
 401917764,2026-12-20,16:00,2027,regular,,scheduled,Loyola Marymount,Howard,2351,47,,,,WCC,MEAC,,,Gersten Pavilion,Los Angeles,CA,
 401920495,2026-12-20,16:00,2027,regular,,scheduled,UNLV,Vanguard,2439,2585,,,,Mountain West,,,,The Pavilion,Las Vegas,NV,
 401921602,2026-12-20,16:00,2027,regular,,scheduled,Sacramento State,Simpson (CA),16,109604,,,,Big West,,,,Hornet Pavilion,Sacramento,CA,
 401923192,2026-12-20,16:00,2027,regular,,scheduled,Pepperdine,Hawai'i,2492,62,,,,WCC,Mountain West,,,The Mountain at Mullin Park,Malibu,CA,
 401928246,2026-12-20,16:00,2027,regular,,scheduled,Boise State,UC Riverside,68,27,,,,Pac-12,Big West,,,ExtraMile Arena,Boise,ID,
-401929634,2026-12-20,16:30,2027,regular,,scheduled,La Salle,TBD,2325,-2,,,1,A10,,,,Bogota Savings Bank Center,Hackensack,NJ,FDU Holiday Classic - Championship
+401929634,2026-12-20,16:30,2027,regular,,scheduled,Fairleigh Dickinson,La Salle,161,2325,,,1,NEC,A10,,,Bogota Savings Bank Center,Hackensack,NJ,FDU Holiday Classic - Championship
 401913014,2026-12-20,17:00,2027,regular,,scheduled,Rutgers,Lafayette,164,322,,,,Big Ten,Patriot,,,Jersey Mike’s Arena,Piscataway,NJ,
 401915938,2026-12-20,17:00,2027,regular,,scheduled,Texas,UCLA,251,26,,,1,SEC,Big Ten,,,Michelob ULTRA Arena,Las Vegas,NV,Players Era Showcase
 401920445,2026-12-20,17:00,2027,regular,,scheduled,Fresno State,Texas A&M-Corpus Christi,278,357,,,,Pac-12,Southland,,,Save Mart Center,Fresno,CA,
@@ -2839,7 +2838,7 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401915331,2027-01-01,13:00,2027,regular,,scheduled,Princeton,Oregon State,163,204,,,,Ivy,Pac-12,,,Jadwin Gymnasium,Princeton,NJ,
 401915604,2027-01-01,13:00,2027,regular,,scheduled,Canisius,Marist,2099,2368,,,,Metro,Metro,,,Koessler Athletic Center,Buffalo,NY,
 401915677,2027-01-01,13:00,2027,regular,,scheduled,Iona,Siena,314,2561,,,,Metro,Metro,,,Hynes Athletics Center,New Rochelle,NY,
-401915699,2027-01-01,13:00,2027,regular,,scheduled,Merrimack,Manhattan,2771,2363,,,,Metro,Metro,,,Hammel Court,North Andover,MA,
+401915699,2027-01-01,13:00,2027,regular,,scheduled,Merrimack,Manhattan,2771,2363,,,,Metro,Metro,,,Lawler Arena,North Andover,MA,
 401916201,2027-01-01,13:00,2027,regular,,scheduled,Niagara,Sacred Heart,315,2529,,,,Metro,Metro,,,Gallagher Center,Niagara Falls,NY,
 401903580,2027-01-01,14:00,2027,regular,,scheduled,Stony Brook,Towson,2619,119,,,,CAA,CAA,,,Stony Brook Arena,Stony Brook,NY,
 401903584,2027-01-01,14:00,2027,regular,,scheduled,North Carolina A&T,Hampton,2448,2261,,,,CAA,CAA,,,Ellis Corbett Sports Center,Greensboro,NC,
@@ -3241,7 +3240,7 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401914152,2027-01-09,14:00,2027,regular,,scheduled,Western Carolina,Wofford,2717,2747,,,,SoCon,SoCon,,,Ramsey Center,Cullowhee,NC,
 401915315,2027-01-09,14:00,2027,regular,,scheduled,Cornell,Dartmouth,172,159,,,,Ivy,Ivy,,,Newman Arena,Ithaca,NY,
 401915332,2027-01-09,14:00,2027,regular,,scheduled,Princeton,Yale,163,43,,,,Ivy,Ivy,,,Jadwin Gymnasium,Princeton,NJ,
-401915651,2027-01-09,14:00,2027,regular,,scheduled,Merrimack,Fairfield,2771,2217,,,,Metro,Metro,,,Hammel Court,North Andover,MA,
+401915651,2027-01-09,14:00,2027,regular,,scheduled,Merrimack,Fairfield,2771,2217,,,,Metro,Metro,,,Lawler Arena,North Andover,MA,
 401916173,2027-01-09,14:00,2027,regular,,scheduled,Siena,Mount St. Mary's,2561,116,,,,Metro,Metro,,,UHY Center,Loudonville,NY,
 401916202,2027-01-09,14:00,2027,regular,,scheduled,Saint Peter's,Niagara,2612,315,,,,Metro,Metro,,,Yanitelli Center,Jersey City,NJ,
 401918565,2027-01-09,14:00,2027,regular,,scheduled,Jackson State,Alabama State,2296,2011,,,,SWAC,SWAC,,,Lee E. Williams Athletics and Assembly Center,Jackson,MS,
@@ -3418,7 +3417,7 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401915703,2027-01-13,19:00,2027,regular,,scheduled,Manhattan,Marist,2363,2368,,,,Metro,Metro,,,Draddy Gymnasium,Riverdale,NY,
 401916174,2027-01-13,19:00,2027,regular,,scheduled,Mount St. Mary's,Sacred Heart,116,2529,,,,Metro,Metro,,,Knott Arena,Emmitsburg,MD,
 401919121,2027-01-13,19:00,2027,regular,,scheduled,Northern Illinois,Wright State,2459,2750,,,,Horizon,Horizon,,,NIU Convocation Center,Dekalb,IL,
-401919453,2027-01-13,19:00,2027,regular,,scheduled,Merrimack,Saint Peter's,2771,2612,,,,Metro,Metro,,,Hammel Court,North Andover,MA,
+401919453,2027-01-13,19:00,2027,regular,,scheduled,Merrimack,Saint Peter's,2771,2612,,,,Metro,Metro,,,Lawler Arena,North Andover,MA,
 401922097,2027-01-13,19:00,2027,regular,,scheduled,Nebraska,Michigan,158,130,,,,Big Ten,Big Ten,,,Pinnacle Bank Arena,Lincoln,NE,
 401923046,2027-01-13,19:00,2027,regular,,scheduled,Villanova,Butler,222,2086,,,,Big East,Big East,,,Finneran Pavilion,Villanova,PA,
 401923048,2027-01-13,19:00,2027,regular,,scheduled,UConn,Marquette,41,269,,,,Big East,Big East,,,PeoplesBank Arena,Hartford,CT,
