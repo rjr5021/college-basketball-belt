@@ -2592,7 +2592,7 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 376027,2026-12-19,21:00,2027,regular,,final,Cincinnati,Clemson,51,52,63,50,1,Big 12,ACC,,,Heritage Bank Center,Cincinnati,OH,
 376045,2026-12-19,21:00,2027,regular,,final,Tulsa,Utah State,304,329,69,80,1,American,Pac-12,,,Comerica Center,Frisco,TX,
 376048,2026-12-19,21:00,2027,regular,,final,Loyola Marymount,Cal State Bakersfield,153,36,59,73,,WCC,Big West,,,Gersten Pavilion,Los Angeles,CA,
-373215,2026-12-19,22:00,2027,regular,,final,Washington,Baylor,343,20,70,79,,Big Ten,Big 12,,,Alaska Airlines Arena,Seattle,WA,
+373215,2026-12-19,22:00,2027,regular,,final,Washington,Baylor,343,20,70,79,1,Big Ten,Big 12,,,Climate Pledge Arena,Seattle,WA,
 376046,2026-12-19,22:00,2027,regular,,final,San Diego State,BYU,257,18,70,69,1,Pac-12,Big 12,,,Acrisure Arena,Palm Springs,CA,Acrisure Series
 376047,2026-12-19,22:00,2027,regular,,final,Cal State Northridge,La Sierra,38,670,123,65,,Big West,,,,Premier America Credit Union Arena,Northridge,CA,
 373225,2026-12-20,12:00,2027,regular,,scheduled,Rutgers,Army,245,15,0,0,,Big Ten,Patriot,,,Jersey Mike’s Arena,Piscataway,NJ,
