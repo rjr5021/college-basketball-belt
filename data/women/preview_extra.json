@@ -1,28 +1,28 @@
 {
- "key": "150|251|2026-12-19",
- "updated": "2026-12-17T10:29Z",
- "start_utc": "2026-12-19T23:00Z",
+ "key": "251|26|2026-12-20",
+ "updated": "2026-12-20T05:35Z",
+ "start_utc": "2026-12-20T22:00Z",
  "espn": {
-  "event_id": "401915935",
-  "start_utc": "2026-12-19T23:00Z",
+  "event_id": "401915938",
+  "start_utc": "2026-12-20T22:00Z",
   "state": "pre",
   "tv": [
-   "ESPN2"
+   "ESPN"
   ],
   "odds": null,
   "teams": {
-   "150": {
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
-    "abbr": "DUKE",
-    "record": "7-3",
-    "rank": 16,
-    "home_away": "home"
-   },
    "251": {
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
     "abbr": "TEX",
-    "record": "13-0",
+    "record": "14-0",
     "rank": 3,
+    "home_away": "home"
+   },
+   "26": {
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+    "abbr": "UCLA",
+    "record": "10-2",
+    "rank": 10,
     "home_away": "away"
    }
   },
@@ -35,20 +35,20 @@
  },
  "weather": null,
  "ai": {
-  "overview": "Duke arrive as belt holders but have yet to defend the belt in this reign, and they now face a Texas team that began the lineage as the 1986 NCAA champion. Texas are 13-0 and Duke are 7-3, so the belt is in real danger of heading back to Austin. This is the first time the two have met with the belt on the line.",
+  "overview": "Texas bring a 14-0 record and the belt into a neutral-site meeting with UCLA on 2026-12-20. UCLA are 10-2 and have held the belt 4 times before, so a win would add another chapter to their history with it. The belt has been on the line between these teams once before.",
   "key_matchups": [
-   "Duke's recent form is uneven: a 65-56 win at UCLA followed losses of 64-69 vs Virginia Tech and 65-77 vs South Carolina, so which version shows up matters.",
-   "Texas have scored 99, 102 and 104 in recent wins, so can Duke slow a team that has won its last 5 games?",
-   "History leans Duke, who lead the all-time series 2-1, including an 80-52 win in 2006, but the last meeting was long ago."
+   "Texas's five-game winning streak against UCLA's two straight losses, the latest L 65\u201380 vs South Carolina",
+   "Texas's scoring surge (104\u201342 vs Arkansas State, 102\u201351 vs UT Rio Grande Valley) against a UCLA team that managed just 56 vs Duke",
+   "Common opponent Duke: Texas won 84\u201380 at Duke, while UCLA lost 56\u201365 to the Blue Devils"
   ],
-  "betting_angles": "Texas hold a clear edge in form, arriving 13-0 with 5 straight wins, while Duke have won only their last 1 game. Duke's 2-1 head-to-head lead is a nice historical note, but the most recent meeting was in 2006 and carries little weight now. Our Elo model makes Duke a clear underdog.",
+  "betting_angles": "Texas arrive with the stronger form, having won 5 straight, including 84\u201380 at Duke, while UCLA have lost their last 2. The head-to-head is tight at Texas 5, UCLA 4, and UCLA took the last meeting 51-44. Our Elo model calls it a toss-up, so the form edge is offset by the rivalry's competitive history.",
   "predicted_winner": "Texas",
-  "predicted_score": "Duke 61, Texas 74",
-  "prediction_writeup": "Texas look like the stronger side on the numbers, with a 13-0 record and 5 straight wins, including a 72-57 win over TCU and a 84-72 win over Louisville. Duke's 65-56 win at UCLA was encouraging, but it came after a 48-65 loss at UConn and a 65-77 loss to South Carolina. Duke lead the series 2-1, yet that history is old and the belt has never been at stake between them. We pick Texas to take the belt for a seventh reign, as a for-fun editorial call.",
-  "written": "2026-12-17",
+  "predicted_score": "Texas 74, UCLA 68",
+  "prediction_writeup": "Texas are 14-0 and have won their last 5, including a road win at Duke, a team that beat UCLA 65\u201356 in UCLA's last-but-one game. UCLA are 10-2 but have dropped two straight, the latest 65\u201380 vs South Carolina. The Elo model sees a toss-up and UCLA won the last meeting 51-44, so this should be close. Still, Texas's current form and unbeaten record give them a slight edge to hold the belt. This is a for-fun editorial call, not betting advice.",
+  "written": "2026-12-20",
   "model": "claude-sonnet-5-5",
   "factcheck": {
-   "attempts": 2,
+   "attempts": 1,
    "dropped": []
   }
  }

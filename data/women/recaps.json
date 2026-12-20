@@ -837,5 +837,81 @@
   ],
   "written": "2026-12-17",
   "model": "claude-sonnet-5-5"
+ },
+ "150|251|2026-12-19": {
+  "date": "2026-12-19",
+  "holder": "150",
+  "opponent": "251",
+  "outcome": "changed",
+  "headline": "Texas Beats Duke 84-80 and Takes the Women's College Basketball Belt",
+  "recap": [
+   "Texas beat Duke 84-80 at Michelob ULTRA Arena in a neutral-site game and took the belt from the Blue Devils. The Longhorns now hold the lineal title that has been passed on the court since Texas won the 1986 NCAA championship.",
+   "The third quarter decided it. Texas trailed 37-36 at halftime after quarters of 20 and 16, then scored 31 in the third while Duke managed 14. Duke came back with 29 in the fourth against Texas's 17, but the Longhorns held on.",
+   "Madison Booker led Texas with 37 points, 9 rebounds and 4 assists. For Duke, Arianna Roberson had 16 points and 8 rebounds, and Emilee Skinner handed out 9 assists. Texas is now the champion, and the next team to beat the Longhorns will take the belt."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Arianna Roberson",
+    "line": "16"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Emilee Skinner",
+    "line": "9"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Arianna Roberson",
+    "line": "8"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Madison Booker",
+    "line": "37"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Madison Booker",
+    "line": "4"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Madison Booker",
+    "line": "9"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Duke Blue Devils",
+    "home_away": "home",
+    "periods": [
+     "17",
+     "20",
+     "14",
+     "29"
+    ],
+    "score": "80"
+   },
+   {
+    "team": "Texas Longhorns",
+    "home_away": "away",
+    "periods": [
+     "20",
+     "16",
+     "31",
+     "17"
+    ],
+    "score": "84"
+   }
+  ],
+  "written": "2026-12-20",
+  "model": "claude-sonnet-5-5"
  }
 }
