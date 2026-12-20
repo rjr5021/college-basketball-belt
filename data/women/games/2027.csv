@@ -2444,22 +2444,22 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401928315,2026-12-19,22:00,2027,regular,,final,Ball State,Oregon State,2050,204,46,60,1,MAC,Pac-12,,,Seabury Hall,Makawao,HI,Maui Classic
 401915937,2026-12-19,23:12,2027,regular,,final,Notre Dame,USC,87,30,75,86,1,ACC,Big Ten,,,Michelob ULTRA Arena,Las Vegas,NV,Players Era Showcase
 401929235,2026-12-20,,2027,regular,,scheduled,Tulane,Arkansas-Pine Bluff,2655,2029,,,,American,SWAC,,,Avron B. Fogelman Arena in the Devlin Fieldhouse,New Orleans,LA,Tulane Holiday Tournament
-401926956,2026-12-20,09:00,2027,regular,,scheduled,Eastern Washington,Cleveland State,331,325,,,1,Big Sky,Horizon,,,Coliseo Guillermo Angulo,Carolina,Puerto Rico,Puerto Rico Clasico
-401915895,2026-12-20,11:00,2027,regular,,scheduled,North Dakota State,Saint Louis,2449,139,,,1,Summit,A10,,,Rubin Arena,Palm Beach,FL,West Palm Beach Classic
-401918914,2026-12-20,11:00,2027,regular,,scheduled,Minnesota,Grambling,135,2755,,,,Big Ten,SWAC,,,The Barn by Blue Cross and Blue Shield of Minnesota,Minneapolis,MN,
-401919946,2026-12-20,11:00,2027,regular,,scheduled,Robert Morris,Mercyhurst,2523,2385,,,,Horizon,NEC,,,UPMC Events Center,Moon Township,PA,
-401918590,2026-12-20,11:30,2027,regular,,scheduled,Bethune-Cookman,Towson,2065,119,,,1,SWAC,CAA,,,Insight Credit Union Arena at Edmunds Center,DeLand,FL,Holiday Hoops
-401906900,2026-12-20,12:00,2027,regular,,scheduled,Florida,Charleston Southern,57,2127,,,,SEC,Big South,,,Tower Hill Arena,Gainesville,FL,
-401911752,2026-12-20,12:00,2027,regular,,scheduled,Penn State,Fordham,213,2230,,,,Big Ten,A10,,,Rec Hall,University Park,PA,
-401913703,2026-12-20,12:00,2027,regular,,scheduled,Charleston,Richmond,232,257,,,,CAA,A10,,,TD Arena,Charleston,SC,
-401913743,2026-12-20,12:00,2027,regular,,scheduled,NC State,Navy,152,2426,,,,ACC,Patriot,,,Reynolds Coliseum,Raleigh,NC,
-401913753,2026-12-20,12:00,2027,regular,,scheduled,Pittsburgh,Duquesne,221,2184,,,,ACC,A10,,,Petersen Events Center,Pittsburgh,PA,
-401913925,2026-12-20,12:00,2027,regular,,scheduled,Harvard,UC Davis,108,302,,,,Ivy,Mountain West,,,Lavietes Pavilion,Cambridge,MA,
-401918792,2026-12-20,12:00,2027,regular,,scheduled,Wisconsin,Omaha,275,2437,,,,Big Ten,Summit,,,Kohl Center,Madison,WI,
-401920146,2026-12-20,12:00,2027,regular,,scheduled,Saint Joseph's,Holy Cross,2603,107,,,,A10,Patriot,,,Michael J. Hagan '85 Arena,Philadelphia,PA,Hawk Classic
-401927051,2026-12-20,12:00,2027,regular,,scheduled,SIU Edwardsville,North Florida,2565,2454,,,1,OVC,Atlantic Sun,,,Abessinio Court at Eleanor R. Baldwin Arena,Boca Raton,FL,
-401929142,2026-12-20,12:00,2027,regular,,scheduled,Akron,Lake Erie,2006,437,,,,MAC,,,,James A. Rhodes Arena,Akron,OH,
-401929639,2026-12-20,12:00,2027,regular,,scheduled,Arkansas-Pine Bluff,Stonehill,2029,284,,,1,SWAC,NEC,,,Avron B. Fogelman Arena in the Devlin Fieldhouse,New Orleans,LA,Tulane Holiday Tournament - Consolation
+401926956,2026-12-20,09:00,2027,regular,,final,Eastern Washington,Cleveland State,331,325,54,39,1,Big Sky,Horizon,,,Coliseo Guillermo Angulo,Carolina,Puerto Rico,Puerto Rico Clasico
+401915895,2026-12-20,11:00,2027,regular,,final,Saint Louis,North Dakota State,139,2449,65,74,1,A10,Summit,,,Rubin Arena,Palm Beach,FL,West Palm Beach Classic
+401918914,2026-12-20,11:00,2027,regular,,final,Minnesota,Grambling,135,2755,122,52,,Big Ten,SWAC,,,The Barn by Blue Cross and Blue Shield of Minnesota,Minneapolis,MN,
+401919946,2026-12-20,11:00,2027,regular,,final,Robert Morris,Mercyhurst,2523,2385,58,52,,Horizon,NEC,,,UPMC Events Center,Moon Township,PA,
+401918590,2026-12-20,11:30,2027,regular,,final,Bethune-Cookman,Towson,2065,119,58,73,1,SWAC,CAA,,,Insight Credit Union Arena at Edmunds Center,DeLand,FL,Holiday Hoops
+401906900,2026-12-20,12:00,2027,regular,,final,Florida,Charleston Southern,57,2127,98,47,,SEC,Big South,,,Tower Hill Arena,Gainesville,FL,
+401911752,2026-12-20,12:00,2027,regular,,final,Penn State,Fordham,213,2230,68,66,,Big Ten,A10,,,Rec Hall,University Park,PA,
+401913703,2026-12-20,12:00,2027,regular,,final,Charleston,Richmond,232,257,52,63,,CAA,A10,,,TD Arena,Charleston,SC,
+401913743,2026-12-20,12:00,2027,regular,,final,NC State,Navy,152,2426,96,57,,ACC,Patriot,,,Reynolds Coliseum,Raleigh,NC,
+401913753,2026-12-20,12:00,2027,regular,,final,Pittsburgh,Duquesne,221,2184,86,50,,ACC,A10,,,Petersen Events Center,Pittsburgh,PA,
+401913925,2026-12-20,12:00,2027,regular,,final,Harvard,UC Davis,108,302,59,49,,Ivy,Mountain West,,,Lavietes Pavilion,Cambridge,MA,
+401918792,2026-12-20,12:00,2027,regular,,final,Wisconsin,Omaha,275,2437,102,38,,Big Ten,Summit,,,Kohl Center,Madison,WI,
+401920146,2026-12-20,12:00,2027,regular,,final,Saint Joseph's,Holy Cross,2603,107,62,50,,A10,Patriot,,,Michael J. Hagan '85 Arena,Philadelphia,PA,Hawk Classic
+401927051,2026-12-20,12:00,2027,regular,,final,North Florida,SIU Edwardsville,2454,2565,55,74,1,Atlantic Sun,OVC,,,Abessinio Court at Eleanor R. Baldwin Arena,Boca Raton,FL,
+401929142,2026-12-20,12:00,2027,regular,,final,Akron,Lake Erie,2006,437,86,67,,MAC,,,,James A. Rhodes Arena,Akron,OH,
+401929639,2026-12-20,12:00,2027,regular,,final,Stonehill,Arkansas-Pine Bluff,284,2029,59,79,1,NEC,SWAC,,,Avron B. Fogelman Arena in the Devlin Fieldhouse,New Orleans,LA,Tulane Holiday Tournament - Consolation
 401911786,2026-12-20,13:00,2027,regular,,scheduled,LSU,UConn,99,41,,,1,SEC,Big East,,,Bridgestone Arena,Nashville,TN,Sprouts Farmers Market ESPNW Invitational
 401913001,2026-12-20,13:00,2027,regular,,scheduled,Alabama,Chattanooga,333,236,,,,SEC,SoCon,,,Coleman Coliseum,Tuscaloosa,AL,
 401913713,2026-12-20,13:00,2027,regular,,scheduled,Indiana,Florida State,84,52,,,,Big Ten,ACC,,,Simon Skjodt Assembly Hall,Bloomington,IN,
