@@ -2524,9 +2524,9 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401919973,2026-12-20,20:30,2027,regular,,final,Iowa,Northern Illinois,2294,2459,83,46,,Big Ten,Horizon,,,Carver-Hawkeye Arena,Iowa City,IA,
 401913871,2026-12-20,21:00,2027,regular,,final,Auburn,South Florida,2,58,65,75,1,SEC,American,,,Harrah's Cherokee Center,Asheville,NC,Cherokee Invitational
 401915940,2026-12-20,22:00,2027,regular,,final,USC,Duke,30,150,82,75,1,Big Ten,ACC,,,Michelob ULTRA Arena,Las Vegas,NV,Players Era Showcase
-401915898,2026-12-21,11:00,2027,regular,,scheduled,Temple,North Dakota State,218,2449,,,1,American,Summit,,,Rubin Arena,Palm Beach,FL,West Palm Beach Classic
+401915898,2026-12-21,11:00,2027,regular,,scheduled,North Dakota State,Temple,2449,218,,,1,Summit,American,,,Rubin Arena,Palm Beach,FL,West Palm Beach Classic
 401916217,2026-12-21,11:00,2027,regular,,scheduled,Siena,Quinnipiac,2561,2514,,,,Metro,Metro,,,UHY Center,Loudonville,NY,
-401925999,2026-12-21,11:00,2027,regular,,scheduled,Saint Francis,Binghamton,2598,2066,,,,NEC,Am. East,,,DeGol Arena,Loretto,PA,
+401925999,2026-12-21,11:00,2027,regular,,scheduled,Saint Francis,Binghamton,2598,2066,,,,,Am. East,,,DeGol Arena,Loretto,PA,
 401929630,2026-12-21,11:00,2027,regular,,scheduled,Hofstra,Delaware State,2275,2169,,,,CAA,MEAC,,,David S. Mack Sports and Exhibition Complex,Hempstead,NY,
 401930117,2026-12-21,11:00,2027,regular,,scheduled,Holy Cross,Washington State,107,265,,,1,Patriot,Pac-12,,,Michael J. Hagan '85 Arena,Philadelphia,PA,Hawk Classic - Consolation
 401919443,2026-12-21,11:30,2027,regular,,scheduled,Sacred Heart,Saint Peter's,2529,2612,,,,Metro,Metro,,,William H. Pitt Center,Fairfield,CT,
