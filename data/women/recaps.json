@@ -913,5 +913,81 @@
   ],
   "written": "2026-12-20",
   "model": "claude-sonnet-5-5"
+ },
+ "251|26|2026-12-20": {
+  "date": "2026-12-20",
+  "holder": "251",
+  "opponent": "26",
+  "outcome": "retained",
+  "headline": "Texas Beats UCLA 63-52 and Keeps the Women's College Basketball Belt",
+  "recap": [
+   "Texas held onto the belt with a 63-52 win over UCLA at Michelob ULTRA Arena, a neutral site. UCLA led after the first quarter, 11-10, and stretched that to 29-23 at halftime after an 18-point second quarter.",
+   "The Longhorns took control after the break. They scored 21 in the third quarter to UCLA's 13, then added 19 in the fourth while holding the Bruins to 10. Madison Booker led the way with 22 points and 4 assists, and Breya Cunningham grabbed 6 rebounds.",
+   "For UCLA, Timea Gardiner scored 12 points, Sienna Betts had 7 rebounds, and Elina Aarnisalo handed out 3 assists. It was not enough to take the belt. Texas stays on top as the lineal champion."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Madison Booker",
+    "line": "22"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Madison Booker",
+    "line": "4"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Breya Cunningham",
+    "line": "6"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Timea Gardiner",
+    "line": "12"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Elina Aarnisalo",
+    "line": "3"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Sienna Betts",
+    "line": "7"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Texas Longhorns",
+    "home_away": "home",
+    "periods": [
+     "10",
+     "13",
+     "21",
+     "19"
+    ],
+    "score": "63"
+   },
+   {
+    "team": "UCLA Bruins",
+    "home_away": "away",
+    "periods": [
+     "11",
+     "18",
+     "13",
+     "10"
+    ],
+    "score": "52"
+   }
+  ],
+  "written": "2026-12-21",
+  "model": "claude-sonnet-5-5"
  }
 }

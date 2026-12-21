@@ -1,55 +1,57 @@
 {
- "key": "251|26|2026-12-20",
- "updated": "2026-12-20T05:35Z",
- "start_utc": "2026-12-20T22:00Z",
+ "key": "251|108|2026-12-28",
+ "updated": "2026-12-21T00:41Z",
+ "start_utc": "2026-12-29T01:00Z",
  "espn": {
-  "event_id": "401915938",
-  "start_utc": "2026-12-20T22:00Z",
+  "event_id": "401913926",
+  "start_utc": "2026-12-29T01:00Z",
   "state": "pre",
   "tv": [
-   "ESPN"
+   "SECN+"
   ],
   "odds": null,
   "teams": {
    "251": {
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
     "abbr": "TEX",
-    "record": "14-0",
+    "record": "15-0",
     "rank": 3,
     "home_away": "home"
    },
-   "26": {
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
-    "abbr": "UCLA",
-    "record": "10-2",
-    "rank": 10,
+   "108": {
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/108.png",
+    "abbr": "HARV",
+    "record": "9-5",
+    "rank": null,
     "home_away": "away"
    }
   },
   "venue": {
-   "name": "Michelob ULTRA Arena",
-   "city": "Las Vegas",
-   "state": "NV",
+   "name": "Moody Center",
+   "city": "Austin",
+   "state": "TX",
    "indoor": true
   }
  },
  "weather": null,
  "ai": {
-  "overview": "Texas bring a 14-0 record and the belt into a neutral-site meeting with UCLA on 2026-12-20. UCLA are 10-2 and have held the belt 4 times before, so a win would add another chapter to their history with it. The belt has been on the line between these teams once before.",
+  "overview": "Texas come in 15-0 and Harvard are 9-5. Harvard have never held the belt and have never met Texas with it at stake.",
   "key_matchups": [
-   "Texas's five-game winning streak against UCLA's two straight losses, the latest L 65\u201380 vs South Carolina",
-   "Texas's scoring surge (104\u201342 vs Arkansas State, 102\u201351 vs UT Rio Grande Valley) against a UCLA team that managed just 56 vs Duke",
-   "Common opponent Duke: Texas won 84\u201380 at Duke, while UCLA lost 56\u201365 to the Blue Devils"
+   "Texas's recent scoring: 104\u201342 vs Arkansas State, 102\u201351 vs UT Rio Grande Valley and 99\u201349 vs Little Rock, against a Harvard side that gave up 81 at West Virginia and 82 vs Pittsburgh.",
+   "Harvard's form: back-to-back wins, 68\u201358 at Marshall and 59\u201349 vs UC Davis, after losses at Lehigh and West Virginia.",
+   "Texas have recently won tighter games, 84\u201380 at Duke and 63\u201352 vs UCLA. Can Harvard keep it close enough to threaten that?"
   ],
-  "betting_angles": "Texas arrive with the stronger form, having won 5 straight, including 84\u201380 at Duke, while UCLA have lost their last 2. The head-to-head is tight at Texas 5, UCLA 4, and UCLA took the last meeting 51-44. Our Elo model calls it a toss-up, so the form edge is offset by the rivalry's competitive history.",
+  "betting_angles": "Texas have won their last 5 games and are 15-0, while Harvard are 9-5 with a mixed recent run. The teams have never met with the belt at stake, so there is no head-to-head history to lean on. Our Elo model makes Texas a clear favorite, which matches the form.",
   "predicted_winner": "Texas",
-  "predicted_score": "Texas 74, UCLA 68",
-  "prediction_writeup": "Texas are 14-0 and have won their last 5, including a road win at Duke, a team that beat UCLA 65\u201356 in UCLA's last-but-one game. UCLA are 10-2 but have dropped two straight, the latest 65\u201380 vs South Carolina. The Elo model sees a toss-up and UCLA won the last meeting 51-44, so this should be close. Still, Texas's current form and unbeaten record give them a slight edge to hold the belt. This is a for-fun editorial call, not betting advice.",
-  "written": "2026-12-20",
+  "predicted_score": "Texas 76, Harvard 54",
+  "prediction_writeup": "Texas are 15-0 and have won their last 5 games, including road and high-profile wins at Duke and vs UCLA. Harvard have won their last 2, but they also lost 60\u201381 at West Virginia and 48\u201361 at Lehigh, which suggests trouble against stronger opponents. Our Elo model also sees Texas as a clear favorite. We expect Texas to defend the belt for the second time in this reign, with Harvard staying competitive for stretches before Texas pulls away. This is a for-fun editorial call.",
+  "written": "2026-12-21",
   "model": "claude-sonnet-5-5",
   "factcheck": {
-   "attempts": 1,
-   "dropped": []
+   "attempts": 2,
+   "dropped": [
+    "28"
+   ]
   }
  }
 }
