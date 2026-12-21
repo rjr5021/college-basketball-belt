@@ -2443,7 +2443,6 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401915936,2026-12-19,20:30,2027,regular,,final,UCLA,South Carolina,26,2579,65,80,1,Big Ten,SEC,,,Michelob ULTRA Arena,Las Vegas,NV,Players Era Showcase
 401928315,2026-12-19,22:00,2027,regular,,final,Ball State,Oregon State,2050,204,46,60,1,MAC,Pac-12,,,Seabury Hall,Makawao,HI,Maui Classic
 401915937,2026-12-19,23:12,2027,regular,,final,Notre Dame,USC,87,30,75,86,1,ACC,Big Ten,,,Michelob ULTRA Arena,Las Vegas,NV,Players Era Showcase
-401929235,2026-12-20,,2027,regular,,scheduled,Tulane,Arkansas-Pine Bluff,2655,2029,,,,American,SWAC,,,Avron B. Fogelman Arena in the Devlin Fieldhouse,New Orleans,LA,Tulane Holiday Tournament
 401926956,2026-12-20,09:00,2027,regular,,final,Eastern Washington,Cleveland State,331,325,54,39,1,Big Sky,Horizon,,,Coliseo Guillermo Angulo,Carolina,Puerto Rico,Puerto Rico Clasico
 401915895,2026-12-20,11:00,2027,regular,,final,Saint Louis,North Dakota State,139,2449,65,74,1,A10,Summit,,,Rubin Arena,Palm Beach,FL,West Palm Beach Classic
 401918914,2026-12-20,11:00,2027,regular,,final,Minnesota,Grambling,135,2755,122,52,,Big Ten,SWAC,,,The Barn by Blue Cross and Blue Shield of Minnesota,Minneapolis,MN,
@@ -2517,14 +2516,14 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401920445,2026-12-20,17:00,2027,regular,,final,Fresno State,Texas A&M-Corpus Christi,278,357,78,53,,Pac-12,Southland,,,Save Mart Center,Fresno,CA,
 401927005,2026-12-20,17:00,2027,regular,,final,Washington,Portland State,264,2502,91,36,,Big Ten,Big Sky,,,Alaska Airlines Arena,Seattle,WA,
 401918267,2026-12-20,17:30,2027,regular,,final,Louisville,Clemson,97,228,69,46,,ACC,ACC,,,KFC Yum! Center,Louisville,KY,
-401906071,2026-12-20,18:00,2027,regular,,scheduled,California,Nebraska,25,158,,,1,ACC,Big Ten,,,Chase Center,San Francisco,CA,Bay Area Women's Classic
-401918537,2026-12-20,18:00,2027,regular,,scheduled,Missouri,Austin Peay,142,2046,,,,SEC,UAC,,,Mizzou Arena,Columbia,MO,
-401923740,2026-12-20,18:30,2027,regular,,scheduled,Tulsa,Middle Tennessee,202,2393,,,1,American,CUSA,,,Harrah's Cherokee Resort,Cherokee,NC,Cherokee Invitational
-401915939,2026-12-20,19:30,2027,regular,,scheduled,South Carolina,Notre Dame,2579,87,,,1,SEC,ACC,,,Michelob ULTRA Arena,Las Vegas,NV,Players Era Showcase
-401915989,2026-12-20,20:30,2027,regular,,scheduled,Stanford,Ohio State,24,194,,,1,ACC,Big Ten,,,Chase Center,San Francisco,CA,Bay Area Women's Classic
-401919973,2026-12-20,20:30,2027,regular,,scheduled,Iowa,Northern Illinois,2294,2459,,,,Big Ten,Horizon,,,Carver-Hawkeye Arena,Iowa City,IA,
-401913871,2026-12-20,21:00,2027,regular,,scheduled,South Florida,Auburn,58,2,,,1,American,SEC,,,Harrah's Cherokee Center,Asheville,NC,Cherokee Invitational
-401915940,2026-12-20,22:00,2027,regular,,scheduled,USC,Duke,30,150,,,1,Big Ten,ACC,,,Michelob ULTRA Arena,Las Vegas,NV,Players Era Showcase
+401906071,2026-12-20,18:00,2027,regular,,final,California,Nebraska,25,158,49,77,1,ACC,Big Ten,,,Chase Center,San Francisco,CA,Bay Area Women's Classic
+401918537,2026-12-20,18:00,2027,regular,,final,Missouri,Austin Peay,142,2046,64,43,,SEC,UAC,,,Mizzou Arena,Columbia,MO,
+401923740,2026-12-20,18:30,2027,regular,,final,Tulsa,Middle Tennessee,202,2393,70,75,1,American,CUSA,,,Harrah's Cherokee Resort,Cherokee,NC,Cherokee Invitational
+401915939,2026-12-20,19:30,2027,regular,,final,South Carolina,Notre Dame,2579,87,114,81,1,SEC,ACC,,,Michelob ULTRA Arena,Las Vegas,NV,Players Era Showcase
+401915989,2026-12-20,20:30,2027,regular,,final,Stanford,Ohio State,24,194,63,77,1,ACC,Big Ten,,,Chase Center,San Francisco,CA,Bay Area Women's Classic
+401919973,2026-12-20,20:30,2027,regular,,final,Iowa,Northern Illinois,2294,2459,83,46,,Big Ten,Horizon,,,Carver-Hawkeye Arena,Iowa City,IA,
+401913871,2026-12-20,21:00,2027,regular,,final,Auburn,South Florida,2,58,65,75,1,SEC,American,,,Harrah's Cherokee Center,Asheville,NC,Cherokee Invitational
+401915940,2026-12-20,22:00,2027,regular,,final,USC,Duke,30,150,82,75,1,Big Ten,ACC,,,Michelob ULTRA Arena,Las Vegas,NV,Players Era Showcase
 401915898,2026-12-21,11:00,2027,regular,,scheduled,Temple,North Dakota State,218,2449,,,1,American,Summit,,,Rubin Arena,Palm Beach,FL,West Palm Beach Classic
 401916217,2026-12-21,11:00,2027,regular,,scheduled,Siena,Quinnipiac,2561,2514,,,,Metro,Metro,,,UHY Center,Loudonville,NY,
 401925999,2026-12-21,11:00,2027,regular,,scheduled,Saint Francis,Binghamton,2598,2066,,,,NEC,Am. East,,,DeGol Arena,Loretto,PA,
