@@ -2524,49 +2524,49 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401919973,2026-12-20,20:30,2027,regular,,final,Iowa,Northern Illinois,2294,2459,83,46,,Big Ten,Horizon,,,Carver-Hawkeye Arena,Iowa City,IA,
 401913871,2026-12-20,21:00,2027,regular,,final,Auburn,South Florida,2,58,65,75,1,SEC,American,,,Harrah's Cherokee Center,Asheville,NC,Cherokee Invitational
 401915940,2026-12-20,22:00,2027,regular,,final,USC,Duke,30,150,82,75,1,Big Ten,ACC,,,Michelob ULTRA Arena,Las Vegas,NV,Players Era Showcase
-401915898,2026-12-21,11:00,2027,regular,,scheduled,North Dakota State,Temple,2449,218,,,1,Summit,American,,,Rubin Arena,Palm Beach,FL,West Palm Beach Classic
-401916217,2026-12-21,11:00,2027,regular,,scheduled,Siena,Quinnipiac,2561,2514,,,,Metro,Metro,,,UHY Center,Loudonville,NY,
-401925999,2026-12-21,11:00,2027,regular,,scheduled,Saint Francis,Binghamton,2598,2066,,,,,Am. East,,,DeGol Arena,Loretto,PA,
-401929630,2026-12-21,11:00,2027,regular,,scheduled,Hofstra,Delaware State,2275,2169,,,,CAA,MEAC,,,David S. Mack Sports and Exhibition Complex,Hempstead,NY,
-401930117,2026-12-21,11:00,2027,regular,,scheduled,Holy Cross,Washington State,107,265,,,1,Patriot,Pac-12,,,Michael J. Hagan '85 Arena,Philadelphia,PA,Hawk Classic - Consolation
-401919443,2026-12-21,11:30,2027,regular,,scheduled,Sacred Heart,Saint Peter's,2529,2612,,,,Metro,Metro,,,William H. Pitt Center,Fairfield,CT,
-401927092,2026-12-21,11:30,2027,regular,,scheduled,Stetson,Towson,56,119,,,,Atlantic Sun,CAA,,,Insight Credit Union Arena at Edmunds Center,DeLand,FL,Holiday Hoops
-401911516,2026-12-21,12:00,2027,regular,,scheduled,Virginia Tech,Radford,259,2515,,,,ACC,Big South,,,Cassell Coliseum,Blacksburg,VA,
-401916043,2026-12-21,12:00,2027,regular,,scheduled,UMBC,American University,2378,44,,,,Am. East,Patriot,,,Chesapeake Employers Insurance Arena,Baltimore,MD,
-401927074,2026-12-21,12:00,2027,regular,,scheduled,Michigan,Detroit Mercy,130,2174,,,,Big Ten,Horizon,,,Crisler Center,Ann Arbor,MI,
-401929158,2026-12-21,12:00,2027,regular,,scheduled,Western Carolina,Columbia (SC),2717,112102,,,,SoCon,,,,Ramsey Center,Cullowhee,NC,
-401909680,2026-12-21,13:00,2027,regular,,scheduled,East Carolina,Winthrop,151,2737,,,,American,Big South,,,Williams Arena at Minges Coliseum,Greenville,NC,
-401911775,2026-12-21,13:00,2027,regular,,scheduled,St. Bonaventure,Le Moyne,179,2330,,,,A10,NEC,,,Reilly Center,Saint Bonaventure,NY,
-401913674,2026-12-21,13:00,2027,regular,,scheduled,George Washington,Maine,45,311,,,,A10,Am. East,,,Charles E. Smith Center,Washington,DC,
-401913722,2026-12-21,13:00,2027,regular,,scheduled,Georgia Tech,West Georgia,59,2698,,,,ACC,UAC,,,McCamish Pavilion,Atlanta,GA,
-401915603,2026-12-21,13:00,2027,regular,,scheduled,Mount St. Mary's,Canisius,116,2099,,,,Metro,Metro,,,Knott Arena,Emmitsburg,MD,
-401915790,2026-12-21,13:00,2027,regular,,scheduled,VCU,Southern Miss,2670,2572,,,,A10,Sun Belt,,,Siegel Center,Richmond,VA,
-401918549,2026-12-21,13:00,2027,regular,,scheduled,Abilene Christian,Florida Gulf Coast,2000,526,,,,UAC,Atlantic Sun,,,Moody Coliseum (Abilene),Abilene,TX,
-401918838,2026-12-21,13:00,2027,regular,,scheduled,Vanderbilt,Tennessee State,238,2634,,,,SEC,OVC,,,Memorial Gymnasium (TN),Nashville,TN,
-401927924,2026-12-21,13:00,2027,regular,,scheduled,Drexel,Buffalo,2182,2084,,,,CAA,MAC,,,Daskalakis Athletic Center,Philadelphia,PA,
-401930118,2026-12-21,13:00,2027,regular,,scheduled,Saint Joseph's,Liberty,2603,2335,,,,A10,CUSA,,,Michael J. Hagan '85 Arena,Philadelphia,PA,Hawk Classic - Championship
+401915898,2026-12-21,11:00,2027,regular,,final,North Dakota State,Temple,2449,218,63,67,1,Summit,American,,,Rubin Arena,Palm Beach,FL,West Palm Beach Classic
+401916217,2026-12-21,11:00,2027,regular,,final,Siena,Quinnipiac,2561,2514,61,88,,Metro,Metro,,,UHY Center,Loudonville,NY,
+401925999,2026-12-21,11:00,2027,regular,,final,Saint Francis,Binghamton,2598,2066,19,90,,NEC,Am. East,,,DeGol Arena,Loretto,PA,
+401929630,2026-12-21,11:00,2027,regular,,final,Hofstra,Delaware State,2275,2169,79,52,,CAA,MEAC,,,David S. Mack Sports and Exhibition Complex,Hempstead,NY,
+401930117,2026-12-21,11:00,2027,regular,,final,Holy Cross,Washington State,107,265,43,44,1,Patriot,Pac-12,,,Michael J. Hagan '85 Arena,Philadelphia,PA,Hawk Classic - Consolation
+401919443,2026-12-21,11:30,2027,regular,,final,Sacred Heart,Saint Peter's,2529,2612,47,40,,Metro,Metro,,,William H. Pitt Center,Fairfield,CT,
+401927092,2026-12-21,11:30,2027,regular,,final,Stetson,Towson,56,119,61,69,,Atlantic Sun,CAA,,,Insight Credit Union Arena at Edmunds Center,DeLand,FL,Holiday Hoops
+401911516,2026-12-21,12:00,2027,regular,,final,Virginia Tech,Radford,259,2515,89,46,,ACC,Big South,,,Cassell Coliseum,Blacksburg,VA,
+401916043,2026-12-21,12:00,2027,regular,,final,UMBC,American University,2378,44,66,57,,Am. East,Patriot,,,Chesapeake Employers Insurance Arena,Baltimore,MD,
+401927074,2026-12-21,12:00,2027,regular,,final,Michigan,Detroit Mercy,130,2174,81,44,,Big Ten,Horizon,,,Crisler Center,Ann Arbor,MI,
+401929158,2026-12-21,12:00,2027,regular,,final,Western Carolina,Columbia (SC),2717,112102,86,37,,SoCon,,,,Ramsey Center,Cullowhee,NC,
+401909680,2026-12-21,13:00,2027,regular,,final,East Carolina,Winthrop,151,2737,74,59,,American,Big South,,,Williams Arena at Minges Coliseum,Greenville,NC,
+401911775,2026-12-21,13:00,2027,regular,,final,St. Bonaventure,Le Moyne,179,2330,63,55,,A10,NEC,,,Reilly Center,Saint Bonaventure,NY,
+401913674,2026-12-21,13:00,2027,regular,,final,George Washington,Maine,45,311,74,54,,A10,Am. East,,,Charles E. Smith Center,Washington,DC,
+401913722,2026-12-21,13:00,2027,regular,,final,Georgia Tech,West Georgia,59,2698,75,60,,ACC,UAC,,,McCamish Pavilion,Atlanta,GA,
+401915603,2026-12-21,13:00,2027,regular,,final,Mount St. Mary's,Canisius,116,2099,49,62,,Metro,Metro,,,Knott Arena,Emmitsburg,MD,
+401915790,2026-12-21,13:00,2027,regular,,final,VCU,Southern Miss,2670,2572,63,58,,A10,Sun Belt,,,Siegel Center,Richmond,VA,
+401918549,2026-12-21,13:00,2027,regular,,final,Abilene Christian,Florida Gulf Coast,2000,526,79,62,,UAC,Atlantic Sun,,,Moody Coliseum (Abilene),Abilene,TX,
+401918838,2026-12-21,13:00,2027,regular,,final,Vanderbilt,Tennessee State,238,2634,117,51,,SEC,OVC,,,Memorial Gymnasium (TN),Nashville,TN,
+401927924,2026-12-21,13:00,2027,regular,,final,Drexel,Buffalo,2182,2084,63,42,,CAA,MAC,,,Daskalakis Athletic Center,Philadelphia,PA,
 401915899,2026-12-21,13:15,2027,regular,,scheduled,South Dakota State,Ole Miss,2571,145,,,1,Summit,SEC,,,Rubin Arena,Palm Beach,FL,West Palm Beach Classic
-401929335,2026-12-21,13:15,2027,regular,,scheduled,South Dakota State,Ole Miss,2571,145,,,1,Summit,SEC,,,Rubin Arena,Palm Beach,FL,West Palm Beach Classic
-401913809,2026-12-21,13:30,2027,regular,,scheduled,Massachusetts,UAlbany,113,399,,,,MAC,Am. East,,,Mullins Center,Amherst,MA,
-401912963,2026-12-21,14:00,2027,regular,,scheduled,Tennessee,Morehead State,2633,2413,,,,SEC,OVC,,,Food City Center,Knoxville,TN,
-401912986,2026-12-21,14:00,2027,regular,,scheduled,Georgia,Alabama State,61,2011,,,,SEC,SWAC,,,Stegeman Coliseum,Athens,GA,
-401917766,2026-12-21,14:00,2027,regular,,scheduled,New Mexico,Portland,167,2501,,,,Mountain West,WCC,,,The Pit,Albuquerque,NM,
-401918525,2026-12-21,14:00,2027,regular,,scheduled,Central Arkansas,Southeast Missouri State,2110,2546,,,,UAC,OVC,,,Farris Center,Conway,AR,
-401918591,2026-12-21,14:00,2027,regular,,scheduled,Bethune-Cookman,Longwood,2065,2344,,,1,SWAC,Big South,,,Insight Credit Union Arena at Edmunds Center,DeLand,FL,Holiday Hoops
-401918653,2026-12-21,14:00,2027,regular,,scheduled,Oklahoma,UL Monroe,201,2433,,,,SEC,Sun Belt,,,Lloyd Noble Center,Norman,OK,
-401919539,2026-12-21,14:00,2027,regular,,scheduled,Bucknell,Delaware,2083,48,,,,Patriot,CUSA,,,Sojka Pavilion,Lewisburg,PA,
-401913002,2026-12-21,15:00,2027,regular,,scheduled,Alabama,Coastal Carolina,333,324,,,,SEC,Sun Belt,,,Coleman Coliseum,Tuscaloosa,AL,
-401922863,2026-12-21,15:00,2027,regular,,scheduled,Arizona State,Utah,9,254,,,,Big 12,Big 12,,,Desert Financial Arena,Tempe,AZ,
-401927016,2026-12-21,15:00,2027,regular,,scheduled,Utah Tech,La Sierra,3101,111960,,,,Big Sky,,,,Burns Arena,St. George,UT,
-401915900,2026-12-21,15:30,2027,regular,,scheduled,Saint Louis,San Diego State,139,21,,,1,A10,Pac-12,,,Rubin Arena,Palm Beach,FL,West Palm Beach Classic
-401906100,2026-12-21,16:00,2027,regular,,scheduled,North Carolina,Norfolk State,153,2450,,,,ACC,MEAC,,,Carmichael Arena,Chapel Hill,NC,
-401916200,2026-12-21,16:00,2027,regular,,scheduled,Rider,Niagara,2520,315,,,,Metro,Metro,,,Canastra Hammer Arena,Lawrenceville,NJ,
-401917767,2026-12-21,16:00,2027,regular,,scheduled,Santa Clara,Montana State,2541,147,,,,WCC,Big Sky,,,Leavey Center,Santa Clara,CA,
-401917768,2026-12-21,16:00,2027,regular,,scheduled,San Diego,San José State,301,23,,,,WCC,Mountain West,,,Jenny Craig Pavilion,San Diego,CA,
-401923741,2026-12-21,16:00,2027,regular,,scheduled,Tulsa,Auburn,202,2,,,1,American,SEC,,,Harrah's Cherokee Resort,Cherokee,NC,Cherokee Invitational
-401917765,2026-12-21,17:00,2027,regular,,scheduled,Idaho,Seattle U,70,2547,,,,Big Sky,WCC,,,ICCU Arena,Moscow,ID,
-401927842,2026-12-21,17:00,2027,regular,,scheduled,Long Beach State,Northern Arizona,299,2464,,,,Big West,Big Sky,,,LBS Financial Credit Union Pyramid,Long Beach,CA,
-401911667,2026-12-21,18:00,2027,regular,,scheduled,Bryant,Brown,2803,225,,,,Am. East,Ivy,,,Chace Athletic Center,Smithfield,RI,
+401929335,2026-12-21,13:15,2027,regular,,final,Ole Miss,South Dakota State,145,2571,61,69,1,SEC,Summit,,,Rubin Arena,Palm Beach,FL,West Palm Beach Classic
+401930118,2026-12-21,13:25,2027,regular,,final,Saint Joseph's,Liberty,2603,2335,58,51,,A10,CUSA,,,Michael J. Hagan '85 Arena,Philadelphia,PA,Hawk Classic - Championship
+401913809,2026-12-21,13:30,2027,regular,,final,Massachusetts,UAlbany,113,399,72,64,,MAC,Am. East,,,Mullins Center,Amherst,MA,
+401912963,2026-12-21,14:00,2027,regular,,final,Tennessee,Morehead State,2633,2413,127,55,,SEC,OVC,,,Food City Center,Knoxville,TN,
+401912986,2026-12-21,14:00,2027,regular,,final,Georgia,Alabama State,61,2011,54,28,,SEC,SWAC,,,Stegeman Coliseum,Athens,GA,
+401917766,2026-12-21,14:00,2027,regular,,final,New Mexico,Portland,167,2501,83,96,,Mountain West,WCC,,,The Pit,Albuquerque,NM,
+401918525,2026-12-21,14:00,2027,regular,,final,Central Arkansas,Southeast Missouri State,2110,2546,68,52,,UAC,OVC,,,Farris Center,Conway,AR,
+401918591,2026-12-21,14:00,2027,regular,,final,Bethune-Cookman,Longwood,2065,2344,65,59,1,SWAC,Big South,,,Insight Credit Union Arena at Edmunds Center,DeLand,FL,Holiday Hoops
+401918653,2026-12-21,14:00,2027,regular,,final,Oklahoma,UL Monroe,201,2433,96,49,,SEC,Sun Belt,,,Lloyd Noble Center,Norman,OK,
+401919539,2026-12-21,14:00,2027,regular,,final,Bucknell,Delaware,2083,48,46,55,,Patriot,CUSA,,,Sojka Pavilion,Lewisburg,PA,
+401913002,2026-12-21,15:00,2027,regular,,final,Alabama,Coastal Carolina,333,324,89,52,,SEC,Sun Belt,,,Coleman Coliseum,Tuscaloosa,AL,
+401922863,2026-12-21,15:00,2027,regular,,final,Arizona State,Utah,9,254,63,56,,Big 12,Big 12,,,Desert Financial Arena,Tempe,AZ,
+401927016,2026-12-21,15:00,2027,regular,,final,Utah Tech,La Sierra,3101,111960,107,46,,Big Sky,,,,Burns Arena,St. George,UT,
+401915900,2026-12-21,15:30,2027,regular,,final,Saint Louis,San Diego State,139,21,59,71,1,A10,Pac-12,,,Rubin Arena,Palm Beach,FL,West Palm Beach Classic
+401906100,2026-12-21,16:00,2027,regular,,final,North Carolina,Norfolk State,153,2450,91,39,,ACC,MEAC,,,Carmichael Arena,Chapel Hill,NC,
+401916200,2026-12-21,16:00,2027,regular,,final,Rider,Niagara,2520,315,76,46,,Metro,Metro,,,Canastra Hammer Arena,Lawrenceville,NJ,
+401917767,2026-12-21,16:00,2027,regular,,final,Santa Clara,Montana State,2541,147,49,71,,WCC,Big Sky,,,Leavey Center,Santa Clara,CA,
+401917768,2026-12-21,16:00,2027,regular,,final,San Diego,San José State,301,23,66,65,,WCC,Mountain West,,,Jenny Craig Pavilion,San Diego,CA,
+401923741,2026-12-21,16:00,2027,regular,,final,Tulsa,Auburn,202,2,87,63,1,American,SEC,,,Harrah's Cherokee Resort,Cherokee,NC,Cherokee Invitational
+401917765,2026-12-21,17:00,2027,regular,,final,Idaho,Seattle U,70,2547,74,64,,Big Sky,WCC,,,ICCU Arena,Moscow,ID,
+401927842,2026-12-21,17:00,2027,regular,,final,Long Beach State,Northern Arizona,299,2464,70,75,,Big West,Big Sky,,,LBS Financial Credit Union Pyramid,Long Beach,CA,
+401911667,2026-12-21,18:00,2027,regular,,final,Bryant,Brown,2803,225,42,55,,Am. East,Ivy,,,Chace Athletic Center,Smithfield,RI,
 401913872,2026-12-21,18:30,2027,regular,,scheduled,South Florida,Middle Tennessee,58,2393,,,1,American,CUSA,,,Harrah's Cherokee Center,Asheville,NC,Cherokee Invitational
 401918516,2026-12-21,18:30,2027,regular,,scheduled,Bellarmine,Eastern Kentucky,91,2198,,,,Atlantic Sun,UAC,,,Knights Hall,Louisville,KY,
 401913909,2026-12-21,19:00,2027,regular,,scheduled,West Florida,North Alabama,2697,2453,,,,Atlantic Sun,UAC,,,UWF Field House,Pensacola,FL,
