@@ -1,50 +1,50 @@
 {
- "key": "5|256|2026-12-29",
- "updated": "2026-12-22T00:59Z",
- "start_utc": "2026-12-30T03:00Z",
+ "key": "124|269|2026-12-29",
+ "updated": "2026-12-22T10:43Z",
+ "start_utc": "2026-12-30T01:30Z",
  "espn": {
-  "event_id": "401906768",
-  "start_utc": "2026-12-30T03:00Z",
+  "event_id": "401920731",
+  "start_utc": "2026-12-30T01:30Z",
   "state": "pre",
   "tv": [
-   "SEC Network"
+   "BTN"
   ],
   "odds": null,
   "teams": {
-   "5": {
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
-    "abbr": "ALA",
-    "record": "8-4",
+   "124": {
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+    "abbr": "IOWA",
+    "record": "9-4",
     "rank": null,
     "home_away": "home"
    },
-   "256": {
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2535.png",
-    "abbr": "SAM",
-    "record": "7-5",
+   "269": {
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/233.png",
+    "abbr": "SDAK",
+    "record": "8-8",
     "rank": null,
     "home_away": "away"
    }
   },
   "venue": {
-   "name": "Coleman Coliseum",
-   "city": "Tuscaloosa",
-   "state": "AL",
+   "name": "Carver-Hawkeye Arena",
+   "city": "Iowa City",
+   "state": "IA",
    "indoor": true
   }
  },
  "weather": null,
  "ai": {
-  "overview": "Alabama put the College Basketball Belt on the line at home against Samford on December 29. The Crimson Tide have defended the belt once in this reign, while Samford have never held it and are looking for a first. The two have never met with the belt at stake.",
+  "overview": "Iowa puts the belt on the line at home against South Dakota on 2026-12-29. The Hawkeyes have yet to defend the belt in this reign, so this is their first chance to do it. South Dakota have never held the belt and would be taking it for the first time with a win.",
   "key_matchups": [
-   "Alabama's recent scoring: the Tide put up 102 at South Florida and 90 against St. John's, and now face a Samford team that gave up 108 at Tennessee Tech.",
-   "Samford's slide: the Bulldogs have lost 3 straight, most recently 72-74 vs Wofford, and need to snap that skid on the road against the belt holder.",
-   "Alabama's defense: the Tide allowed 101 at Miami and 91 at South Florida, while Samford scored 92 at Georgia Tech and 85 at UAB earlier in their last five."
+   "Iowa's recent form: wins over Alabama, Bethune-Cookman and Western Illinois, after losses to Iowa State and Indiana.",
+   "South Dakota's road record: a 65-58 win at Montana, a 78-67 win at North Florida and a 79-58 loss at San Francisco.",
+   "History: Iowa lead the all-time series 3-0, including a 96-77 win on 2024-11-12, and this is the first meeting with the belt at stake."
   ],
-  "betting_angles": "Our Elo model makes Alabama a clear favorite, and the Tide are 8-4 against Samford's 4-5 with a 2-game winning streak against Samford's 3-game losing streak. Alabama lead the all-time series 3-1, including a 105-87 win in 2019, though Samford won the 1999 meeting 79-67. Alabama's defensive lapses and Samford's capacity to score keep the margin from being a sure thing.",
-  "predicted_winner": "Alabama",
-  "predicted_score": "Alabama 94, Samford 82",
-  "prediction_writeup": "Alabama come in with 2 straight wins, including 102-91 at South Florida, and they are at home. Samford have lost 3 in a row and scored only 57 at Presbyterian before narrowly falling 72-74 to Wofford. The Elo model sees a clear Alabama edge, and the Tide hold a 3-1 series lead that includes a 105-87 win in 2019. Samford showed they can score with 92 at Georgia Tech, so this should not be a stroll, but Alabama's offense should be enough to keep the belt.",
+  "betting_angles": "Iowa come in with three straight wins and a 9-4 record, against South Dakota's 5-8 and a single win in their last game. Iowa have won all three previous meetings, by scores of 96-77, 87-75 and 87-63. Our Elo model makes Iowa a clear favorite, which fits the form and the head-to-head record.",
+  "predicted_winner": "Iowa",
+  "predicted_score": "Iowa 81, South Dakota 66",
+  "prediction_writeup": "Iowa are the pick, and the numbers all lean their way. They have won three in a row, including a 76-69 win at Alabama, and they are playing at home. South Dakota are 5-8 and their recent results are mixed, with a 71-53 win over Chicago State sitting alongside an 82-89 loss to North Florida. Iowa have also won all three meetings between the teams, and the Elo model agrees. We expect the Hawkeyes to hold the belt in their first defense. This is a for-fun editorial call.",
   "written": "2026-12-22",
   "model": "claude-sonnet-5-5",
   "factcheck": {

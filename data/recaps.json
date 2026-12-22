@@ -934,5 +934,77 @@
   ],
   "written": "2026-12-17",
   "model": "claude-sonnet-5-5"
+ },
+ "5|124|2026-12-21": {
+  "date": "2026-12-21",
+  "holder": "5",
+  "opponent": "124",
+  "outcome": "changed",
+  "headline": "Iowa Beats Alabama 76-69, Takes the College Basketball Belt",
+  "recap": [
+   "Iowa took the College Basketball Belt from Alabama with a 76-69 win at Casey's Center, a neutral-site game. The Hawkeyes beat the holder and now own the lineal title.",
+   "Iowa came out strong and led 40-29 at halftime. Alabama outscored Iowa 40-36 in the second half, but the Crimson Tide could not make up the early deficit.",
+   "Amari Allen led Alabama with 23 points and 4 assists, and Brandon Garrison pulled down 5 rebounds. For Iowa, Cooper Koch scored 18 points, Kael Combs had 4 assists, and Isaia Howard grabbed 10 rebounds. The belt now goes to Iowa, and the next team to beat the Hawkeyes will take it."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Cooper Koch",
+    "line": "18"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Kael Combs",
+    "line": "4"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Isaia Howard",
+    "line": "10"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Amari Allen",
+    "line": "23"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Amari Allen",
+    "line": "4"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Brandon Garrison",
+    "line": "5"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Iowa Hawkeyes",
+    "home_away": "home",
+    "periods": [
+     "40",
+     "36"
+    ],
+    "score": "76"
+   },
+   {
+    "team": "Alabama Crimson Tide",
+    "home_away": "away",
+    "periods": [
+     "29",
+     "40"
+    ],
+    "score": "69"
+   }
+  ],
+  "written": "2026-12-22",
+  "model": "claude-sonnet-5-5"
  }
 }
