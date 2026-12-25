@@ -2526,7 +2526,7 @@ id,date,start_et,season,season_type,tournament,status,home,away,home_id,away_id,
 401915940,2026-12-20,22:00,2027,regular,,final,USC,Duke,30,150,82,75,1,Big Ten,ACC,,,Michelob ULTRA Arena,Las Vegas,NV,Players Era Showcase
 401915898,2026-12-21,11:00,2027,regular,,final,North Dakota State,Temple,2449,218,63,67,1,Summit,American,,,Rubin Arena,Palm Beach,FL,West Palm Beach Classic
 401916217,2026-12-21,11:00,2027,regular,,final,Siena,Quinnipiac,2561,2514,61,88,,Metro,Metro,,,UHY Center,Loudonville,NY,
-401925999,2026-12-21,11:00,2027,regular,,final,Saint Francis,Binghamton,2598,2066,19,90,,NEC,Am. East,,,DeGol Arena,Loretto,PA,
+401925999,2026-12-21,11:00,2027,regular,,final,Saint Francis,Binghamton,2598,2066,19,90,,,Am. East,,,DeGol Arena,Loretto,PA,
 401929630,2026-12-21,11:00,2027,regular,,final,Hofstra,Delaware State,2275,2169,79,52,,CAA,MEAC,,,David S. Mack Sports and Exhibition Complex,Hempstead,NY,
 401930117,2026-12-21,11:00,2027,regular,,final,Holy Cross,Washington State,107,265,43,44,1,Patriot,Pac-12,,,Michael J. Hagan '85 Arena,Philadelphia,PA,Hawk Classic - Consolation
 401919443,2026-12-21,11:30,2027,regular,,final,Sacred Heart,Saint Peter's,2529,2612,47,40,,Metro,Metro,,,William H. Pitt Center,Fairfield,CT,
