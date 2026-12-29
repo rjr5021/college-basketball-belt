@@ -1,56 +1,56 @@
 {
- "key": "251|108|2026-12-28",
- "updated": "2026-12-21T00:41Z",
- "start_utc": "2026-12-29T01:00Z",
+ "key": "251|61|2026-12-31",
+ "updated": "2026-12-29T07:38Z",
+ "start_utc": "2026-12-31T19:00Z",
  "espn": {
-  "event_id": "401913926",
-  "start_utc": "2026-12-29T01:00Z",
+  "event_id": "401912828",
+  "start_utc": "2026-12-31T19:00Z",
   "state": "pre",
   "tv": [
    "SECN+"
   ],
   "odds": null,
   "teams": {
+   "61": {
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
+    "abbr": "UGA",
+    "record": "12-3",
+    "rank": null,
+    "home_away": "home"
+   },
    "251": {
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
     "abbr": "TEX",
-    "record": "15-0",
+    "record": "16-0",
     "rank": 3,
-    "home_away": "home"
-   },
-   "108": {
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/108.png",
-    "abbr": "HARV",
-    "record": "9-5",
-    "rank": null,
     "home_away": "away"
    }
   },
   "venue": {
-   "name": "Moody Center",
-   "city": "Austin",
-   "state": "TX",
+   "name": "Stegeman Coliseum",
+   "city": "Athens",
+   "state": "GA",
    "indoor": true
   }
  },
  "weather": null,
  "ai": {
-  "overview": "Texas come in 15-0 and Harvard are 9-5. Harvard have never held the belt and have never met Texas with it at stake.",
+  "overview": "Georgia, 12-3, has also won its last 5 and gets a chance to take the belt for the first time in this matchup, since the two teams have never met with the belt on the line. Texas has defended the belt 2 times in this reign, and Georgia has held it 1 times before.",
   "key_matchups": [
-   "Texas's recent scoring: 104\u201342 vs Arkansas State, 102\u201351 vs UT Rio Grande Valley and 99\u201349 vs Little Rock, against a Harvard side that gave up 81 at West Virginia and 82 vs Pittsburgh.",
-   "Harvard's form: back-to-back wins, 68\u201358 at Marshall and 59\u201349 vs UC Davis, after losses at Lehigh and West Virginia.",
-   "Texas have recently won tighter games, 84\u201380 at Duke and 63\u201352 vs UCLA. Can Harvard keep it close enough to threaten that?"
+   "Texas's unbeaten 16-0 record against Georgia's 12-3 mark, with both teams arriving on 5-game winning streaks.",
+   "Georgia's defense, which held Alabama State to 28 and Georgia Southern to 44, against a Texas offense that scored 102 against UT Rio Grande Valley and 99 against Little Rock.",
+   "Texas's tougher road tests, a 84-80 win at Duke and a 63-52 win over UCLA, against Georgia's 53-47 win at SMU."
   ],
-  "betting_angles": "Texas have won their last 5 games and are 15-0, while Harvard are 9-5 with a mixed recent run. The teams have never met with the belt at stake, so there is no head-to-head history to lean on. Our Elo model makes Texas a clear favorite, which matches the form.",
+  "betting_angles": "Both teams are in strong form, each with 5 straight wins, but Texas's 16-0 record and a clear Elo edge point to the favorite. Texas leads the all-time head to head 4-2, including a 79-50 win on 2026-02-26 and a 57-26 win on 2025-02-24 as the visitor's score line reads. Georgia's last win in the series came back on 2005-03-21, when it won 70-68.",
   "predicted_winner": "Texas",
-  "predicted_score": "Texas 76, Harvard 54",
-  "prediction_writeup": "Texas are 15-0 and have won their last 5 games, including road and high-profile wins at Duke and vs UCLA. Harvard have won their last 2, but they also lost 60\u201381 at West Virginia and 48\u201361 at Lehigh, which suggests trouble against stronger opponents. Our Elo model also sees Texas as a clear favorite. We expect Texas to defend the belt for the second time in this reign, with Harvard staying competitive for stretches before Texas pulls away. This is a for-fun editorial call.",
-  "written": "2026-12-21",
+  "predicted_score": "Texas 74, Georgia 61",
+  "prediction_writeup": "Texas is the pick. The Longhorns are 16-0 and have won their last 5, including a 84-80 win at Duke that shows they can handle a close road game. Georgia has been dominant against weaker opponents, but Texas has beaten the better competition, with a 63-52 win over UCLA, and won the last meeting 79-50. Georgia should keep it competitive at home, but Texas's depth of form and the Elo edge should let it keep the belt. This is a for-fun editorial call.",
+  "written": "2026-12-29",
   "model": "claude-sonnet-5-5",
   "factcheck": {
    "attempts": 2,
    "dropped": [
-    "28"
+    "31"
    ]
   }
  }

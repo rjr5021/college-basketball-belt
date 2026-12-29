@@ -989,5 +989,81 @@
   ],
   "written": "2026-12-21",
   "model": "claude-sonnet-5-5"
+ },
+ "251|108|2026-12-28": {
+  "date": "2026-12-28",
+  "holder": "251",
+  "opponent": "108",
+  "outcome": "retained",
+  "headline": "Texas Tops Harvard 76-60 at Moody Center, Keeps the Belt",
+  "recap": [
+   "Texas put the game away early and held the Women's College Basketball Belt with a 76-60 win over Harvard at Moody Center. The Longhorns raced to a 24-11 first quarter and were never seriously threatened after that.",
+   "Madison Booker led Texas with 18 points, and Jayda Clark filled the stat sheet with 7 rebounds and 5 assists. Texas outscored Harvard 16-15 in the second quarter and 23-15 in the third, stretching the lead to a comfortable margin.",
+   "Harvard did not stop competing. The Crimson won the fourth quarter 19-13, led by Abigail Wright's 16 points, Karlee White's 6 assists and Lydia Chatira's 6 rebounds. It was too little too late, though. Texas, the belt's original 1986 champion, remains the holder and waits for its next challenger."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Madison Booker",
+    "line": "18"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Jayda Clark",
+    "line": "5"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Jayda Clark",
+    "line": "7"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Abigail Wright",
+    "line": "16"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Karlee White",
+    "line": "6"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Lydia Chatira",
+    "line": "6"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Texas Longhorns",
+    "home_away": "home",
+    "periods": [
+     "24",
+     "16",
+     "23",
+     "13"
+    ],
+    "score": "76"
+   },
+   {
+    "team": "Harvard Crimson",
+    "home_away": "away",
+    "periods": [
+     "11",
+     "15",
+     "15",
+     "19"
+    ],
+    "score": "60"
+   }
+  ],
+  "written": "2026-12-29",
+  "model": "claude-sonnet-5-5"
  }
 }
