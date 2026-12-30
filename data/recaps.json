@@ -1006,5 +1006,77 @@
   ],
   "written": "2026-12-22",
   "model": "claude-sonnet-5-5"
+ },
+ "124|269|2026-12-29": {
+  "date": "2026-12-29",
+  "holder": "124",
+  "opponent": "269",
+  "outcome": "retained",
+  "headline": "Iowa Routs South Dakota 72-45 to Keep the Belt at Carver-Hawkeye",
+  "recap": [
+   "Iowa held onto The College Basketball Belt with a 72-45 win over South Dakota at Carver-Hawkeye Arena. The Hawkeyes put up 36 points in each half and never let the Coyotes get close, while South Dakota managed 21 in the first half and 24 in the second.",
+   "Isaia Howard led Iowa with 16 points, and Cam Manyawu pulled down 9 rebounds. Trevin Jirak added 3 assists. For South Dakota, Vince Buzelis scored 10 points, Kajus Kublickas handed out 5 assists, and Josh Townley-Thomas grabbed 5 rebounds.",
+   "The belt stays with Iowa, which now waits for its next challenger. South Dakota's bid to take the title ended with a 27-point loss."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Isaia Howard",
+    "line": "16"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Trevin Jirak",
+    "line": "3"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Cam Manyawu",
+    "line": "9"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Vince Buzelis",
+    "line": "10"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Kajus Kublickas",
+    "line": "5"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Josh Townley-Thomas",
+    "line": "5"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Iowa Hawkeyes",
+    "home_away": "home",
+    "periods": [
+     "36",
+     "36"
+    ],
+    "score": "72"
+   },
+   {
+    "team": "South Dakota Coyotes",
+    "home_away": "away",
+    "periods": [
+     "21",
+     "24"
+    ],
+    "score": "45"
+   }
+  ],
+  "written": "2026-12-30",
+  "model": "claude-sonnet-5-5"
  }
 }

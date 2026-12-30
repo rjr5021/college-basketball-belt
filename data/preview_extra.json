@@ -1,27 +1,27 @@
 {
- "key": "124|269|2026-12-29",
- "updated": "2026-12-22T10:43Z",
- "start_utc": "2026-12-30T01:30Z",
+ "key": "124|216|2027-01-02",
+ "updated": "2026-12-30T07:10Z",
+ "start_utc": "2027-01-02T17:00Z",
  "espn": {
-  "event_id": "401920731",
-  "start_utc": "2026-12-30T01:30Z",
+  "event_id": "401921893",
+  "start_utc": "2027-01-02T17:00Z",
   "state": "pre",
   "tv": [
-   "BTN"
+   "NBCSN"
   ],
   "odds": null,
   "teams": {
    "124": {
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
     "abbr": "IOWA",
-    "record": "9-4",
+    "record": "10-4",
     "rank": null,
     "home_away": "home"
    },
-   "269": {
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/233.png",
-    "abbr": "SDAK",
-    "record": "8-8",
+   "216": {
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+    "abbr": "OSU",
+    "record": "8-6",
     "rank": null,
     "home_away": "away"
    }
@@ -35,17 +35,17 @@
  },
  "weather": null,
  "ai": {
-  "overview": "Iowa puts the belt on the line at home against South Dakota on 2026-12-29. The Hawkeyes have yet to defend the belt in this reign, so this is their first chance to do it. South Dakota have never held the belt and would be taking it for the first time with a win.",
+  "overview": "Iowa put the College Basketball Belt on the line at home against Ohio State on January 2, 2027. The Hawkeyes have defended the belt 1 times in this reign, and a loss would send it to an Ohio State program that has held it 9 times before. The two sides have met 4 times with the belt at stake.",
   "key_matchups": [
-   "Iowa's recent form: wins over Alabama, Bethune-Cookman and Western Illinois, after losses to Iowa State and Indiana.",
-   "South Dakota's road record: a 65-58 win at Montana, a 78-67 win at North Florida and a 79-58 loss at San Francisco.",
-   "History: Iowa lead the all-time series 3-0, including a 96-77 win on 2024-11-12, and this is the first meeting with the belt at stake."
+   "Iowa's form against Ohio State's: the Hawkeyes have won their last 4 games, while the Buckeyes have won their last 1 game after losses at Kansas, at Notre Dame and to Maryland.",
+   "Ohio State has beaten Iowa 72-69 on 2026-03-12, but Iowa answered earlier that season with a 74-57 win on 2026-02-25, so the recent series has been split.",
+   "Scoring balance: Iowa won 72-45 vs South Dakota and 76-49 vs Western Illinois, while Ohio State allowed 90 at Kansas and 88 at Notre Dame."
   ],
-  "betting_angles": "Iowa come in with three straight wins and a 9-4 record, against South Dakota's 5-8 and a single win in their last game. Iowa have won all three previous meetings, by scores of 96-77, 87-75 and 87-63. Our Elo model makes Iowa a clear favorite, which fits the form and the head-to-head record.",
+  "betting_angles": "Iowa's 4-game winning run and 10-4 record compare well with Ohio State's 8-6 mark, and our Elo model makes Iowa a clear favorite. The all-time series is close, with Iowa up 71 to 67 over 138 games, and recent meetings have gone back and forth. Ohio State's defensive results in losses at Kansas and Notre Dame are the main concern for the visitors.",
   "predicted_winner": "Iowa",
-  "predicted_score": "Iowa 81, South Dakota 66",
-  "prediction_writeup": "Iowa are the pick, and the numbers all lean their way. They have won three in a row, including a 76-69 win at Alabama, and they are playing at home. South Dakota are 5-8 and their recent results are mixed, with a 71-53 win over Chicago State sitting alongside an 82-89 loss to North Florida. Iowa have also won all three meetings between the teams, and the Elo model agrees. We expect the Hawkeyes to hold the belt in their first defense. This is a for-fun editorial call.",
-  "written": "2026-12-22",
+  "predicted_score": "Iowa 77, Ohio State 70",
+  "prediction_writeup": "We like Iowa to hold the belt. The Hawkeyes have won their last 4 games, including a 76-69 road win at Alabama, and they have a better record at 10-4 versus 8-6. Ohio State has shown it can score, with 99-76 vs Stony Brook, but it gave up 90 at Kansas and 88 at Notre Dame. Ohio State did win the most recent meeting 72-69, so this should not be a blowout, but home court and the Elo edge tilt it toward Iowa. This is a for-fun editorial call.",
+  "written": "2026-12-30",
   "model": "claude-sonnet-5-5",
   "factcheck": {
    "attempts": 1,
