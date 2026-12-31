@@ -1065,5 +1065,81 @@
   ],
   "written": "2026-12-29",
   "model": "claude-sonnet-5-5"
+ },
+ "251|61|2026-12-31": {
+  "date": "2026-12-31",
+  "holder": "251",
+  "opponent": "61",
+  "outcome": "retained",
+  "headline": "Texas Routs Georgia 70-50 and Keeps the Women's College Basketball Belt",
+  "recap": [
+   "Texas took the belt game at Stegeman Coliseum with a 70-50 win over Georgia and held onto the title. The Longhorns raced out to a 20-6 lead after the first quarter and never let the Lady Bulldogs back in it.",
+   "Madison Booker led Texas with 21 points, and Breya Cunningham grabbed 10 rebounds. Bryanna Preston added 4 assists. Georgia was held to 10 points in the second quarter and got a big third quarter of 21, but Texas answered with 13 of its own to keep control.",
+   "For Georgia, Dakota Howard had 13 points and 6 rebounds, and Milan Brown dished out 3 assists. Texas closed the game with a 21-13 fourth quarter to seal it. The Longhorns stay the holders of the belt, which has traveled from team to team since Texas won the 1986 NCAA title."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Dakota Howard",
+    "line": "13"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Milan Brown",
+    "line": "3"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Dakota Howard",
+    "line": "6"
+   },
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Madison Booker",
+    "line": "21"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Bryanna Preston",
+    "line": "4"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Breya Cunningham",
+    "line": "10"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Georgia Lady Bulldogs",
+    "home_away": "home",
+    "periods": [
+     "6",
+     "10",
+     "21",
+     "13"
+    ],
+    "score": "50"
+   },
+   {
+    "team": "Texas Longhorns",
+    "home_away": "away",
+    "periods": [
+     "20",
+     "16",
+     "13",
+     "21"
+    ],
+    "score": "70"
+   }
+  ],
+  "written": "2026-12-31",
+  "model": "claude-sonnet-5-5"
  }
 }
