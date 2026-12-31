@@ -42,7 +42,23 @@
   "2026-12-28 18:06 preview wcbb|Texas|Harvard|2026-12-28 https://www.instagram.com/p/DhgpO3DD2lE/",
   "2026-12-28 23:37 result wcbb|Texas|Harvard|2026-12-28 https://www.instagram.com/p/DhhPKafkfwm/"
  ],
- "pending": {},
+ "pending": {
+  "wcbb|Texas|Georgia|2026-12-31": {
+   "belt_name": "The Women's College Basketball Belt",
+   "date": "2026-12-31",
+   "defenses": 2,
+   "espn_id": "401912828",
+   "espn_path": "basketball/womens-college-basketball",
+   "game_no": 1434,
+   "holder": "Texas",
+   "holder_short": "Texas",
+   "lg": "wcbb",
+   "opponent": "Georgia",
+   "opponent_short": "Georgia",
+   "reign_no": 7,
+   "since": "2026-12-19"
+  }
+ },
  "previews": [
   "wcbb|UCLA|UC Irvine|2026-11-05",
   "cbb|Michigan|UConn|2026-11-06",
